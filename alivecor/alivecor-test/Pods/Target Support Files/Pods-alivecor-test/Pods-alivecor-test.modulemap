@@ -1,0 +1,6 @@
+framework module Pods_alivecor_test {
+  umbrella header "Pods-alivecor-test-umbrella.h"
+
+  export *
+  module * { export * }
+}

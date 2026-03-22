@@ -1,0 +1,2355 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 46;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		00BEA7792391C4A06401B2FAF62277D6 /* AFURLRequestSerialization.h in Headers */ = {isa = PBXBuildFile; fileRef = B1BBBADB3D4EB15437070AB8F5BFA8CE /* AFURLRequestSerialization.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		0153EDE25EB67B4B94B181D88537DABC /* AFURLSessionManager.h in Headers */ = {isa = PBXBuildFile; fileRef = EDE2F3142B91B21F465DC59F1F77BBCE /* AFURLSessionManager.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		0315EF1157446EEF6CD1B1AB3F6901F5 /* NSNotificationCenter+OCMAdditions.h in Headers */ = {isa = PBXBuildFile; fileRef = BD928FD8C27BE1528591ECC2F5B28170 /* NSNotificationCenter+OCMAdditions.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		0523DB9BCD89E03D0A7A6837D17DFAC6 /* OCMInvocationExpectation.h in Headers */ = {isa = PBXBuildFile; fileRef = 0D46BAEDFFE842210532CA1B8777F60D /* OCMInvocationExpectation.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		052B8BD45407FD3CB075E603E8B21D18 /* NSMethodSignature+OCMAdditions.m in Sources */ = {isa = PBXBuildFile; fileRef = 56622DB3E9E0799109A747247BD82D59 /* NSMethodSignature+OCMAdditions.m */; settings = {COMPILER_FLAGS = "-fno-objc-arc"; }; };
+		075F5F09D614746513DA64F9F7E2075B /* NSString+MagicalDataImport.h in Headers */ = {isa = PBXBuildFile; fileRef = A2EB63F418285A13AA8259DCE2DB0FB8 /* NSString+MagicalDataImport.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		092B0E79F7B4BFF553C816EEDC1B1A79 /* OCMArg.h in Headers */ = {isa = PBXBuildFile; fileRef = DDAC7034B8DB128886CB52F72D2ECE02 /* OCMArg.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		0B08156934A79FC91079513BBE432294 /* NSObject+OCMAdditions.m in Sources */ = {isa = PBXBuildFile; fileRef = 85718906C2409B7CC1BDB407A3AE6FEE /* NSObject+OCMAdditions.m */; settings = {COMPILER_FLAGS = "-fno-objc-arc"; }; };
+		0BB3E14A03D79769F46D23F47E9630A4 /* OCMPassByRefSetter.m in Sources */ = {isa = PBXBuildFile; fileRef = 9AE0AC6E0305ED99BEDA37D09BE2FBB3 /* OCMPassByRefSetter.m */; settings = {COMPILER_FLAGS = "-fno-objc-arc"; }; };
+		10FB15FA734D7E2833F025E2FAC39F7B /* MagicalRecord+Actions.h in Headers */ = {isa = PBXBuildFile; fileRef = 688BAA456901D6F83327B3694F783742 /* MagicalRecord+Actions.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		12FA9E063630C3981BDD371D1FF6EC0F /* OCMRecorder.m in Sources */ = {isa = PBXBuildFile; fileRef = D0ABB3AD9D179EE124B4700EA7837833 /* OCMRecorder.m */; settings = {COMPILER_FLAGS = "-fno-objc-arc"; }; };
+		139DB3B9719293AC61FDB3949F281002 /* NSObject+MagicalDataImport.m in Sources */ = {isa = PBXBuildFile; fileRef = 925D57C5E9207A16CE1CC518A4058239 /* NSObject+MagicalDataImport.m */; };
+		1431A47F5DDB56F1C9BCBCCE09AD1BD1 /* NSArray+LinqExtensions.m in Sources */ = {isa = PBXBuildFile; fileRef = 13CF0A70F272D79106FE07D1B10E3FE2 /* NSArray+LinqExtensions.m */; settings = {COMPILER_FLAGS = "-DOS_OBJECT_USE_OBJC=0"; }; };
+		14F3C9C65ACD6638430AA9CA9059A305 /* NSManagedObject+MagicalDataImport.m in Sources */ = {isa = PBXBuildFile; fileRef = 2C3E14631F6E371FC3FB81FBCA519AD0 /* NSManagedObject+MagicalDataImport.m */; };
+		1873F5AAA6988866216DF70DD6364D61 /* UIImageView+AFNetworking.h in Headers */ = {isa = PBXBuildFile; fileRef = E2D5432106EF864168C210F3DD0B5E24 /* UIImageView+AFNetworking.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		1CF19E1349DDA42E48F1859935AE64CD /* NSInvocation+OCMAdditions.h in Headers */ = {isa = PBXBuildFile; fileRef = 50CDD9C04767CCE1C59EDF04BC652B3C /* NSInvocation+OCMAdditions.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		1E3E285CA1C981C7AB68136065D668BE /* LinqToObjectiveC-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 49585E0AA5245F0801EB3BF55611FCD1 /* LinqToObjectiveC-dummy.m */; };
+		1E77F5D6D5D2648167D2D95A975D066F /* OCClassMockObject.h in Headers */ = {isa = PBXBuildFile; fileRef = B5A5053A9B2004420D647317131782DC /* OCClassMockObject.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		1EED14C0B17C786D37DA44B85C26B4C6 /* OCMockObject.h in Headers */ = {isa = PBXBuildFile; fileRef = 884D5535BE1D67D6CFD83094BBD28D71 /* OCMockObject.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		1FBF5DE35F352B3BC396268E9CB8D887 /* NSNotificationCenter+OCMAdditions.m in Sources */ = {isa = PBXBuildFile; fileRef = 57295D096C2F3EEC4A3A5A7F75C57C62 /* NSNotificationCenter+OCMAdditions.m */; settings = {COMPILER_FLAGS = "-fno-objc-arc"; }; };
+		21AACC7AF0754FCD871A3D989FE543CC /* MagicalRecord+iCloud.m in Sources */ = {isa = PBXBuildFile; fileRef = BC149DA4EC8985007879B904418DFAB1 /* MagicalRecord+iCloud.m */; };
+		21C5741E3A38B07BB84837C4F92105D0 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 3A4BCA051F6F2ECA16F941230C76AC1D /* Foundation.framework */; };
+		22D248FB2D9A07079BE81C55FBC34FCF /* OCMExceptionReturnValueProvider.h in Headers */ = {isa = PBXBuildFile; fileRef = ABECCB759CC9801A28563E3C8F2309EC /* OCMExceptionReturnValueProvider.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		22DE39F7CD3877C3CA834363BFD1AC9D /* OCMNotificationPoster.h in Headers */ = {isa = PBXBuildFile; fileRef = 1E25A9D2B205B3BBB7ED9D7C575D58BC /* OCMNotificationPoster.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		236512583271F9C730106D182FCAAB17 /* MagicalRecordInternal.m in Sources */ = {isa = PBXBuildFile; fileRef = 87816BAF1EB8490459AEF2EC315A5990 /* MagicalRecordInternal.m */; };
+		23F8700E2D9CCD66DAFE45D967B7C421 /* AFURLResponseSerialization.m in Sources */ = {isa = PBXBuildFile; fileRef = 8298809BCE2D1C205571A6DCC1C224A3 /* AFURLResponseSerialization.m */; };
+		2420E2111AD4047EEA42D586845E31B8 /* OCMVerifier.m in Sources */ = {isa = PBXBuildFile; fileRef = 9EE2569EFE409B9DE925EE016F8DE545 /* OCMVerifier.m */; settings = {COMPILER_FLAGS = "-fno-objc-arc"; }; };
+		25238CE86597B52C2EBA2C5EBFCDD1FF /* OCMIndirectReturnValueProvider.m in Sources */ = {isa = PBXBuildFile; fileRef = 30F9D5B3E64EF9EF5D822C04A4B31A59 /* OCMIndirectReturnValueProvider.m */; settings = {COMPILER_FLAGS = "-fno-objc-arc"; }; };
+		259E46DC73D5D6D4CB53FD4A2A75AB8A /* NSPersistentStoreCoordinator+MagicalRecord.h in Headers */ = {isa = PBXBuildFile; fileRef = 1E3D608A9A309AD0E271A2D12DAB234C /* NSPersistentStoreCoordinator+MagicalRecord.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		25D14A3BD22EDBC8CFEF8D03B90E5D90 /* MagicalRecord.h in Headers */ = {isa = PBXBuildFile; fileRef = D1B049CBC1FF6B0B73DFCF0F4A338097 /* MagicalRecord.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		26DA6E6DB9348F11948DB69056E7022D /* NSManagedObjectModel+MagicalRecord.h in Headers */ = {isa = PBXBuildFile; fileRef = 8B19782CD2A1949416A4A108DF0682CD /* NSManagedObjectModel+MagicalRecord.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		28070412ACDB5D0D5FF5C23843B38BDF /* NSManagedObjectContext+MagicalChainSave.m in Sources */ = {isa = PBXBuildFile; fileRef = 84485AB2EACBE6298EA60397E1BEFD2A /* NSManagedObjectContext+MagicalChainSave.m */; };
+		2916CD6DE834A21EE865E3E8DFE2A2ED /* OCMExpectationRecorder.h in Headers */ = {isa = PBXBuildFile; fileRef = 7C95CFFA66770C428B62E51CD97A1201 /* OCMExpectationRecorder.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		292983EAC417E3508841686E38AC6576 /* OCMObserverRecorder.h in Headers */ = {isa = PBXBuildFile; fileRef = 99C28D717932E4E772B0777B3E4A74DE /* OCMObserverRecorder.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		2A35FCCA5AB846259E6D727C6C3254C2 /* NSRelationshipDescription+MagicalDataImport.m in Sources */ = {isa = PBXBuildFile; fileRef = 9F42987EA4189E341B6F80C2433B0CB9 /* NSRelationshipDescription+MagicalDataImport.m */; };
+		2A7DF21B5D51743FED8A7AD4B977B357 /* NSRelationshipDescription+MagicalDataImport.h in Headers */ = {isa = PBXBuildFile; fileRef = F014AC6ACDE11E299C8695E50E179D5F /* NSRelationshipDescription+MagicalDataImport.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		2C7B31B59B707F731CC1929211E40939 /* OCMArg.m in Sources */ = {isa = PBXBuildFile; fileRef = 6646C7EFAC69D63F0A038EDB4C9F14FB /* OCMArg.m */; settings = {COMPILER_FLAGS = "-fno-objc-arc"; }; };
+		2C857328E10C80326F721D40D12525FC /* NSMethodSignature+OCMAdditions.h in Headers */ = {isa = PBXBuildFile; fileRef = 3AA13163CDB289DD9F6629344F6A0D29 /* NSMethodSignature+OCMAdditions.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		308AF20F5A94A0D019DE9768C244236E /* NSManagedObject+MagicalRecord.m in Sources */ = {isa = PBXBuildFile; fileRef = 89DCADA72B83AB48BF0C7216A7D73B51 /* NSManagedObject+MagicalRecord.m */; };
+		309369698CB25A2D71505ABD3C91E4E1 /* OCMMacroState.m in Sources */ = {isa = PBXBuildFile; fileRef = D07652D9715192E3AD67543C28952C9C /* OCMMacroState.m */; settings = {COMPILER_FLAGS = "-fno-objc-arc"; }; };
+		322B0CC70AFCD8BB899E3CE7B567F999 /* NSEntityDescription+MagicalDataImport.m in Sources */ = {isa = PBXBuildFile; fileRef = EAC3BDEC3EDFC9D86C64280EC684707E /* NSEntityDescription+MagicalDataImport.m */; };
+		32D9F4F594BC53A3724D4C139722D83E /* MagicalRecord+ShorthandMethods.m in Sources */ = {isa = PBXBuildFile; fileRef = E9B7B2D7A4472540FBE2153811BA3F9F /* MagicalRecord+ShorthandMethods.m */; };
+		33A89DD7C765DEF471D574F1775754D7 /* OCMBlockCaller.m in Sources */ = {isa = PBXBuildFile; fileRef = C2438EA6362769750D2CBF6CDBD5C78E /* OCMBlockCaller.m */; settings = {COMPILER_FLAGS = "-fno-objc-arc"; }; };
+		34496CB20FCA6BCA714BE911CB8D0FC1 /* AFNetworking.h in Headers */ = {isa = PBXBuildFile; fileRef = 11A3EFFACBE4B181209B941AB4A4471E /* AFNetworking.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		34A2B0A92A1DFCF79814521F4376BB51 /* MagicalRecord+ErrorHandling.m in Sources */ = {isa = PBXBuildFile; fileRef = 4DA4F23D86D57070D47063FA4A089D73 /* MagicalRecord+ErrorHandling.m */; };
+		35AA6D55E5D2B24F860D2DA216F51991 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 3A4BCA051F6F2ECA16F941230C76AC1D /* Foundation.framework */; };
+		361117FED6D87DA8A4B652B75AD87CCB /* AFNetworkReachabilityManager.h in Headers */ = {isa = PBXBuildFile; fileRef = 3FC77B10D0F5FCC9B80A447A24D9673B /* AFNetworkReachabilityManager.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3619B0649F081A6750B0A387F97719C7 /* NSValue+OCMAdditions.m in Sources */ = {isa = PBXBuildFile; fileRef = FC26803E9430C8146CD720AACFC4EC1D /* NSValue+OCMAdditions.m */; settings = {COMPILER_FLAGS = "-fno-objc-arc"; }; };
+		3653DF19447CBA611D8FBBB817D63780 /* SystemConfiguration.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 94940D904BD39047CF0E010C75B1650F /* SystemConfiguration.framework */; };
+		37B4C67A5944CA266DF27717D561FB83 /* MagicalImportFunctions.h in Headers */ = {isa = PBXBuildFile; fileRef = FBD1C7ACADAB4F14F6973DCC18B61AD3 /* MagicalImportFunctions.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		37F0C1F9D24B6C4250640A3305B3FEFD /* UIButton+AFNetworking.m in Sources */ = {isa = PBXBuildFile; fileRef = 56B54F31B2D2FE2936332BD77F006127 /* UIButton+AFNetworking.m */; };
+		39EEE84DB54940A94094B463E1280914 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 3A4BCA051F6F2ECA16F941230C76AC1D /* Foundation.framework */; };
+		3A74492ABAEA7A9B19E208E98E1F2B71 /* OCMRealObjectForwarder.h in Headers */ = {isa = PBXBuildFile; fileRef = 5948EC17B3DE29B31F6565718B544716 /* OCMRealObjectForwarder.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		3AD4054097C8F2B00B85739F21CD8238 /* OCMockObject.m in Sources */ = {isa = PBXBuildFile; fileRef = 00077C6F5E8C2541B22FB1A97A3524EF /* OCMockObject.m */; settings = {COMPILER_FLAGS = "-fno-objc-arc"; }; };
+		3C8F96403A49055D2A9001927DC28D39 /* NSArray+LinqExtensions.h in Headers */ = {isa = PBXBuildFile; fileRef = CF0BE32B17A4F6894D954DF3DC7EDF9D /* NSArray+LinqExtensions.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3CB891696A5CD269C5E24082A3751C04 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 3A4BCA051F6F2ECA16F941230C76AC1D /* Foundation.framework */; };
+		3CEE1DBFF7E314B4E931AA8B44C6767B /* UIImageView+AFNetworking.m in Sources */ = {isa = PBXBuildFile; fileRef = 6EBD0D4E9504EE443B82219CA9398C6C /* UIImageView+AFNetworking.m */; };
+		3EBAB06C355216E969792D37230CE187 /* NSManagedObjectContext+MagicalRecord.h in Headers */ = {isa = PBXBuildFile; fileRef = 8CA67CF846FE99B5AC2ADA9C5B903145 /* NSManagedObjectContext+MagicalRecord.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3F203A89D9CFB192AD60AFFAA1C95BAF /* sqlite3.h in Headers */ = {isa = PBXBuildFile; fileRef = EAFD8478DA6C9C8C35FA4FD4E7A73405 /* sqlite3.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3FB0A872CE8079E035A040E656C3454C /* NSManagedObjectContext+MagicalChainSave.h in Headers */ = {isa = PBXBuildFile; fileRef = 20786B5205D3D5DEDE98757D2D7351C2 /* NSManagedObjectContext+MagicalChainSave.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		4412D7B226CA64C6D54E3D93B5521A39 /* MagicalRecord+Actions.m in Sources */ = {isa = PBXBuildFile; fileRef = 97AF733DFA941F4281AF0395DA9926E7 /* MagicalRecord+Actions.m */; };
+		452E16F7CC30073D9527DC70DCCA4A70 /* OCMStubRecorder.m in Sources */ = {isa = PBXBuildFile; fileRef = A361B93EC71F797D644728C2438D3BA7 /* OCMStubRecorder.m */; settings = {COMPILER_FLAGS = "-fno-objc-arc"; }; };
+		4C7778A6031D25FCF43F6319F8C96A1D /* AFAutoPurgingImageCache.h in Headers */ = {isa = PBXBuildFile; fileRef = 889A14F8472D1A2D2B646D65F76BE741 /* AFAutoPurgingImageCache.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		4C779D18BE43128220FEDA28BCF07F77 /* MagicalRecordDeprecationMacros.h in Headers */ = {isa = PBXBuildFile; fileRef = FC478D88E35366563A7FEEDC4B277642 /* MagicalRecordDeprecationMacros.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		4D0F305C1B1F7B2F6E69766F0017E4A2 /* MagicalRecord+Setup.h in Headers */ = {isa = PBXBuildFile; fileRef = A0BD6E0629E8788B2E3D25DC40D52C76 /* MagicalRecord+Setup.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		4E8CA79A420615AC4E4766729E365474 /* OCMBlockCaller.h in Headers */ = {isa = PBXBuildFile; fileRef = CFC947AE41CAF343C7DC539CB9A748DC /* OCMBlockCaller.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		4F73F6D53BB3435E647273A0F95F8254 /* AFImageDownloader.h in Headers */ = {isa = PBXBuildFile; fileRef = A51D7008754AA217CBA2E7CEDBCB692C /* AFImageDownloader.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		5328A4B7C59795CC464FB42C95D26FA9 /* MagicalImportFunctions.m in Sources */ = {isa = PBXBuildFile; fileRef = 8F10C0E749C73EF36EA293669BDC14C0 /* MagicalImportFunctions.m */; };
+		54BC691789FFB38DC7625ABB99FC7ABD /* AFHTTPSessionManager.h in Headers */ = {isa = PBXBuildFile; fileRef = 1C2C9BDF44D57B397B11B4F3D120CFCD /* AFHTTPSessionManager.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		56703CEE5FC76702889C147A6636BC93 /* OCMLocation.m in Sources */ = {isa = PBXBuildFile; fileRef = 6A00F00207F0B46E746F924CEC362B3E /* OCMLocation.m */; settings = {COMPILER_FLAGS = "-fno-objc-arc"; }; };
+		56C28F99C0A3A3DA49372B7376FFFFAD /* SSKeychainQuery.h in Headers */ = {isa = PBXBuildFile; fileRef = 43BBDF012E81262979A431B467E6FCBA /* SSKeychainQuery.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		57D9F66F4EA370587164348E3465EC22 /* SSKeychainQuery.m in Sources */ = {isa = PBXBuildFile; fileRef = A52ED350B01E010665667F60DB9AB81D /* SSKeychainQuery.m */; settings = {COMPILER_FLAGS = "-DOS_OBJECT_USE_OBJC=0"; }; };
+		592AE8C622C7A27EB886CDE6E470DB9C /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 3A4BCA051F6F2ECA16F941230C76AC1D /* Foundation.framework */; };
+		59B29E09B08865334B990756B18EEFAF /* LinqToObjectiveC.h in Headers */ = {isa = PBXBuildFile; fileRef = EF8C75BCE44D374D37FD954201025DB7 /* LinqToObjectiveC.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		59CAC986492D43131565C386851A6696 /* OCProtocolMockObject.m in Sources */ = {isa = PBXBuildFile; fileRef = D1666F3ECA859D7FA1C6D5D3CD173565 /* OCProtocolMockObject.m */; settings = {COMPILER_FLAGS = "-fno-objc-arc"; }; };
+		5C4588739C69DB8C1F45CCF43BE92658 /* Pods-CIAppliance-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 4B8FBCCA44D92FBB08E7A434666B034C /* Pods-CIAppliance-dummy.m */; };
+		5FC0515D4AA130CC55002AA27314F4BF /* MagicalRecord+Options.m in Sources */ = {isa = PBXBuildFile; fileRef = 338B0B7187637765201ED4A23FB1EAD4 /* MagicalRecord+Options.m */; };
+		60A57651D96E2D9E8A2245C9B4AFE8FC /* OCMInvocationStub.m in Sources */ = {isa = PBXBuildFile; fileRef = CC6BBE9A20A4EF9E2CF707C1C494C9D5 /* OCMInvocationStub.m */; settings = {COMPILER_FLAGS = "-fno-objc-arc"; }; };
+		618CB9E7A91FACFEAA623920F393AF86 /* MagicalRecord+ErrorHandling.h in Headers */ = {isa = PBXBuildFile; fileRef = 710290F98301C10D210202E3C746F2C8 /* MagicalRecord+ErrorHandling.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		62EC7C6924FB95C9FB24EF2C417730AD /* OCMMacroState.h in Headers */ = {isa = PBXBuildFile; fileRef = F6D48B46617C9680FCCC0BF593BF9C8C /* OCMMacroState.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		65894E1184146935B534FDFEE6441EF9 /* UIButton+AFNetworking.h in Headers */ = {isa = PBXBuildFile; fileRef = 40AF9F8402C6B9CDDEC967C13ADE171F /* UIButton+AFNetworking.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		65E45413CAB8DB377564E572C22DE0E9 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 3A4BCA051F6F2ECA16F941230C76AC1D /* Foundation.framework */; };
+		66A0C65515A94299D66F870CB622A97F /* AFNetworkReachabilityManager.m in Sources */ = {isa = PBXBuildFile; fileRef = 8148EDFE95686638947B6D2BE7436121 /* AFNetworkReachabilityManager.m */; };
+		66A1DFF6B784C363E95C45EB5F99151C /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 3A4BCA051F6F2ECA16F941230C76AC1D /* Foundation.framework */; };
+		66AEDC0377FDB046C1EEC908C857F78F /* OCMExceptionReturnValueProvider.m in Sources */ = {isa = PBXBuildFile; fileRef = F5626F12A65223E1401EB07C12848D87 /* OCMExceptionReturnValueProvider.m */; settings = {COMPILER_FLAGS = "-fno-objc-arc"; }; };
+		6713954687303DBA35681FB8AA37CB18 /* OCMock-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = ABAF2911DD1FB5D9C81E1A32F6CBAE29 /* OCMock-dummy.m */; };
+		67933AD7C66B0EE2C3861BD8E1B55895 /* OCProtocolMockObject.h in Headers */ = {isa = PBXBuildFile; fileRef = 4C732954268B17A6CC8F9F6C1525EA4C /* OCProtocolMockObject.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		69B56771B3542F56EC9B249E1B3D5BA2 /* AFURLSessionManager.m in Sources */ = {isa = PBXBuildFile; fileRef = 824C823D8BD8A3E6236C27372E05730F /* AFURLSessionManager.m */; };
+		6A67A4CF4F95B7AB3FAE7819EF99AA74 /* NSManagedObjectContext+MagicalThreading.m in Sources */ = {isa = PBXBuildFile; fileRef = 5B468E80984E4ADBE98B96F18C5CECF3 /* NSManagedObjectContext+MagicalThreading.m */; };
+		6A90FE733882EB160C879295EBAE9A0E /* AFNetworking-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 29381E0BE306596A4D9A631DF8AC498B /* AFNetworking-dummy.m */; };
+		6B9EC5B579E347B72055812F2A427875 /* SSKeychain-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = CD84EFC4DE4EE241A51C05C09FB12C84 /* SSKeychain-dummy.m */; };
+		6D24C37431A1EFB0C3A1FF83D8A781D8 /* NSPersistentStoreCoordinator+MagicalRecord.m in Sources */ = {isa = PBXBuildFile; fileRef = B7C77709C67F73C6D2CFDD66ADC50557 /* NSPersistentStoreCoordinator+MagicalRecord.m */; };
+		707A9583179C2F844F206CB7E8975870 /* MagicalRecordInternal.h in Headers */ = {isa = PBXBuildFile; fileRef = BE6D524DBC75781E34BA609276FE3AEC /* MagicalRecordInternal.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		70C2BFB3B07E80934DF54D115CE5A085 /* OCMFunctions.m in Sources */ = {isa = PBXBuildFile; fileRef = 08DA7A16F7641A72096AD7AA79A71D0D /* OCMFunctions.m */; settings = {COMPILER_FLAGS = "-fno-objc-arc"; }; };
+		710073066521FAC441E8ADCB03A23CD6 /* NSAttributeDescription+MagicalDataImport.m in Sources */ = {isa = PBXBuildFile; fileRef = 0F4BFAA07206E5059A7879FF4BDA349F /* NSAttributeDescription+MagicalDataImport.m */; };
+		754D7C851288E0EFAD7E65BD98EC74B0 /* UIWebView+AFNetworking.m in Sources */ = {isa = PBXBuildFile; fileRef = 5AA78299B42362D5D5D5B813F92B0C42 /* UIWebView+AFNetworking.m */; };
+		76143014399270EE5A1104AD0DA0113F /* NSPersistentStore+MagicalRecord.m in Sources */ = {isa = PBXBuildFile; fileRef = CCCE7F2CC7BF4985363287AB0EC342B5 /* NSPersistentStore+MagicalRecord.m */; };
+		7672F823B5375F5F844A82369087F8F9 /* OCMInvocationMatcher.h in Headers */ = {isa = PBXBuildFile; fileRef = B7F9AA309D89898D2CBA1E8382C95EDE /* OCMInvocationMatcher.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		78D55A5B7F83A1142D6E898DD32DC5CE /* OCMPassByRefSetter.h in Headers */ = {isa = PBXBuildFile; fileRef = FF901D748639E2347C5EAF80B4F488A0 /* OCMPassByRefSetter.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		7C4F0254AAA5A0C1EFAD4AB297973770 /* NSManagedObject+MagicalAggregation.m in Sources */ = {isa = PBXBuildFile; fileRef = 6A109057A52D6512137689F90C6F7E9D /* NSManagedObject+MagicalAggregation.m */; };
+		7C74EC2E812BE08AEFC8297539AFACC3 /* NSNumber+MagicalDataImport.m in Sources */ = {isa = PBXBuildFile; fileRef = 3AE7ABD133A6559D8572D0D98D15BD0C /* NSNumber+MagicalDataImport.m */; };
+		7E19D02B5A2FB6D13A0BB8F3F41747A0 /* NSManagedObject+MagicalRequests.m in Sources */ = {isa = PBXBuildFile; fileRef = 223A9C7E96D7CB4B1258CDF42CA80561 /* NSManagedObject+MagicalRequests.m */; };
+		7E8C5C92F6BF3750D7A6B1C4242EE036 /* UIImage+AFNetworking.h in Headers */ = {isa = PBXBuildFile; fileRef = 6FF3FF523C745FE6C438245811F7F5CF /* UIImage+AFNetworking.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		806ED0A9F6FC2C735344BA0B7E077815 /* AFHTTPSessionManager.m in Sources */ = {isa = PBXBuildFile; fileRef = F9A6E0A58403BE06ECE99E5C663D0687 /* AFHTTPSessionManager.m */; };
+		8114F2A95AF735DDF8AAD1E6702E7DA3 /* NSPersistentStore+MagicalRecord.h in Headers */ = {isa = PBXBuildFile; fileRef = 61A1F5B9DB9CD88475DC033019EBE333 /* NSPersistentStore+MagicalRecord.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		814542A183F9C347EF3C06D0159F2961 /* OCMNotificationPoster.m in Sources */ = {isa = PBXBuildFile; fileRef = F0D06F0C9180A9A2ECD0F45C73E234E6 /* OCMNotificationPoster.m */; settings = {COMPILER_FLAGS = "-fno-objc-arc"; }; };
+		8751C62F0A88A61CBDD593762206AB26 /* OCMStubRecorder.h in Headers */ = {isa = PBXBuildFile; fileRef = 2347F59DCB111C983F6B631A89E474E4 /* OCMStubRecorder.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		87DA3101C698975554AF745756F62A71 /* AFNetworkActivityIndicatorManager.m in Sources */ = {isa = PBXBuildFile; fileRef = 1E039598AE5AAF7CD611E1F7726EE63F /* AFNetworkActivityIndicatorManager.m */; };
+		8B1FA56C22048CFF48E8EBEA79F7A7EA /* OCMBlockArgCaller.m in Sources */ = {isa = PBXBuildFile; fileRef = 7B177C994C8EEB1A679549D495BB4263 /* OCMBlockArgCaller.m */; settings = {COMPILER_FLAGS = "-fno-objc-arc"; }; };
+		8D696C8E385D1DD1605B792654ECBB7F /* CoreGraphics.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 6FC3D48B1C34F3B351EBD95DF2B64F05 /* CoreGraphics.framework */; };
+		8DB2008C1A30449EF71FF0E316C1E7AB /* OCPartialMockObject.m in Sources */ = {isa = PBXBuildFile; fileRef = 30F8BDFE6DAC0B54B048B1CDD993E420 /* OCPartialMockObject.m */; settings = {COMPILER_FLAGS = "-fno-objc-arc"; }; };
+		8E4FB5AA621AEB0EA7AD6F24AB2B46A4 /* OCClassMockObject.m in Sources */ = {isa = PBXBuildFile; fileRef = 8B6E745AFA9BA69C90A0357C78F54598 /* OCClassMockObject.m */; settings = {COMPILER_FLAGS = "-fno-objc-arc"; }; };
+		8FF8990B94ED454A4EBECEF553FA2866 /* NSManagedObject+MagicalRequests.h in Headers */ = {isa = PBXBuildFile; fileRef = 132C2E410383BD8F293DD8E5D3ACAD83 /* NSManagedObject+MagicalRequests.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		90994CE34A094E1EE92834118158174D /* UIProgressView+AFNetworking.m in Sources */ = {isa = PBXBuildFile; fileRef = 4689BC84B5AB5473634B02C72337E220 /* UIProgressView+AFNetworking.m */; };
+		90B03DFFC597AE11FC7640CDC29668DA /* UIKit+AFNetworking.h in Headers */ = {isa = PBXBuildFile; fileRef = A478513071474159EE3CD5BEB257AF1E /* UIKit+AFNetworking.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		90D2883519848A9F495DA430B446912F /* AFURLRequestSerialization.m in Sources */ = {isa = PBXBuildFile; fileRef = A6D29D17E847A8268D3BBB956CDBC9FD /* AFURLRequestSerialization.m */; };
+		932F8B165F1FCD0AD09A269FBE298391 /* NSManagedObjectContext+MagicalRecord.m in Sources */ = {isa = PBXBuildFile; fileRef = 1019B9FF413407AEDD306C9465B2EE72 /* NSManagedObjectContext+MagicalRecord.m */; };
+		95F0C0B0F135C21C29F0B5C3127D72FB /* OCObserverMockObject.m in Sources */ = {isa = PBXBuildFile; fileRef = 993A75D14F7EA5B46A59601EA8E15614 /* OCObserverMockObject.m */; settings = {COMPILER_FLAGS = "-fno-objc-arc"; }; };
+		9738B91249D9E7F7E2436ABB86CD81F3 /* NSManagedObject+MagicalRecord.h in Headers */ = {isa = PBXBuildFile; fileRef = AE639D7B46FBC8DD37B5DE63E4D1D01A /* NSManagedObject+MagicalRecord.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		9805AA3F4F7734CC7622838244188CA9 /* NSString+MagicalDataImport.m in Sources */ = {isa = PBXBuildFile; fileRef = B3FEC580CB9DB8CBC7F9C0782FD96887 /* NSString+MagicalDataImport.m */; };
+		98B6E9138FD13BBD9BA7E58B975CAAEE /* AFSecurityPolicy.h in Headers */ = {isa = PBXBuildFile; fileRef = CE2950A0AC6D53FBA93F134CF3354CB1 /* AFSecurityPolicy.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		99878AE1B6210E4E461AEDB20EDF0F8B /* MagicalRecordXcode7CompatibilityMacros.h in Headers */ = {isa = PBXBuildFile; fileRef = F4EB6A34BF5494D3F7C42DD48D938CC6 /* MagicalRecordXcode7CompatibilityMacros.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		9A937ED0646D18BA25CF1A579BEBA96F /* CoreData.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 14B896212D558D43FAD18A7D2B573AD4 /* CoreData.framework */; };
+		9BB6CDCFAAE483C434BBBA088D7A4F41 /* OCMArgAction.h in Headers */ = {isa = PBXBuildFile; fileRef = 2728A53F6AC8BD924B8C8C4B40C10CB1 /* OCMArgAction.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		9D1FA50B259EFE5C8935B082FCD55589 /* NSManagedObjectContext+MagicalObserving.m in Sources */ = {isa = PBXBuildFile; fileRef = B48E53132137D6F46764D07071F5D728 /* NSManagedObjectContext+MagicalObserving.m */; };
+		A0F86F6E0E1C8BBF526BAD5BE0824C21 /* OCMConstraint.h in Headers */ = {isa = PBXBuildFile; fileRef = 1E9491AEC94DF7DA3E2C768F4E0C6A6A /* OCMConstraint.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		A1D55B8E73CE912C6464B96DA48253DF /* OCMInvocationMatcher.m in Sources */ = {isa = PBXBuildFile; fileRef = E6E13D68F96809605F366062FB2B6912 /* OCMInvocationMatcher.m */; settings = {COMPILER_FLAGS = "-fno-objc-arc"; }; };
+		A4B1ED810F188087C848162C3D4845F0 /* Security.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = F57506B2A2762451A9C2E076B8ADBE8E /* Security.framework */; };
+		A64BB3EBC17D4FA9D9BB9C6647955432 /* AFURLResponseSerialization.h in Headers */ = {isa = PBXBuildFile; fileRef = 76EE331B5363A01AAFE11E1BDBE03E13 /* AFURLResponseSerialization.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		A75FB135A7C56DE46D2D655ABCD7C148 /* OCMInvocationExpectation.m in Sources */ = {isa = PBXBuildFile; fileRef = 0A8E07DCFAEEA436798A504156966BA6 /* OCMInvocationExpectation.m */; settings = {COMPILER_FLAGS = "-fno-objc-arc"; }; };
+		A862794AF4A60EE3F3B6B5EFF903768A /* NSManagedObjectContext+MagicalThreading.h in Headers */ = {isa = PBXBuildFile; fileRef = 9B9A98807C1DFA9F743208D648BD3937 /* NSManagedObjectContext+MagicalThreading.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		A8EC18F2D83F61FD12E699D0AB761B30 /* OCMFunctions.h in Headers */ = {isa = PBXBuildFile; fileRef = A23B9DC90C89699575AD678D2E548481 /* OCMFunctions.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		A923EA5CAD8F6B405B99E137041F9237 /* NSInvocation+OCMAdditions.m in Sources */ = {isa = PBXBuildFile; fileRef = 95C6066D8B4842A3F51C0E2C0F453A05 /* NSInvocation+OCMAdditions.m */; settings = {COMPILER_FLAGS = "-fno-objc-arc"; }; };
+		AB401BD64DFCDFC4759C33CBB59DCFAB /* OCMObserverRecorder.m in Sources */ = {isa = PBXBuildFile; fileRef = C05FA72A216E7C88E6D2C7D31D790E20 /* OCMObserverRecorder.m */; settings = {COMPILER_FLAGS = "-fno-objc-arc"; }; };
+		ADA9F207530E4D18BDF42E7F70600F21 /* UIWebView+AFNetworking.h in Headers */ = {isa = PBXBuildFile; fileRef = 1B17A17F4ACC665F5B79F8737DFFE3E0 /* UIWebView+AFNetworking.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		B09EBC8D849938169B7254B215033C6B /* UIActivityIndicatorView+AFNetworking.h in Headers */ = {isa = PBXBuildFile; fileRef = D8B312935EC7CE220F0110E01987B384 /* UIActivityIndicatorView+AFNetworking.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		B13968C4993C683DB6F3CF806325723F /* OCMRealObjectForwarder.m in Sources */ = {isa = PBXBuildFile; fileRef = 8BBE00024DCE79FE38EB0B9801942DE5 /* OCMRealObjectForwarder.m */; settings = {COMPILER_FLAGS = "-fno-objc-arc"; }; };
+		B353473A71E8F171681D2AD610990958 /* NSManagedObject+MagicalAggregation.h in Headers */ = {isa = PBXBuildFile; fileRef = 5BD60DC67E76DF1145BB942C55D43497 /* NSManagedObject+MagicalAggregation.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		B437B0C761FEC538EDDDFEE6E8C32163 /* MobileCoreServices.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 174F5FCBD4A7C475D399E597C8FB7824 /* MobileCoreServices.framework */; };
+		B4C705880843699C06060B2A77BEE7F0 /* OCObserverMockObject.h in Headers */ = {isa = PBXBuildFile; fileRef = EA15521CF59C3B81F7080E6BDA401D18 /* OCObserverMockObject.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		B737015B8D0B6D49366690C04A167603 /* NSManagedObjectContext+MagicalSaves.m in Sources */ = {isa = PBXBuildFile; fileRef = 71A3EFEBE0C81740BAFA777DD9CBD567 /* NSManagedObjectContext+MagicalSaves.m */; };
+		BA0F5E00A3246D35D209BCF934DF4394 /* OCMFunctionsPrivate.h in Headers */ = {isa = PBXBuildFile; fileRef = 9F438CC17B7C110989BA8721B88B5ED8 /* OCMFunctionsPrivate.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		BB1F9595F662D68032B8A003AEDA0670 /* sqlite3.c in Sources */ = {isa = PBXBuildFile; fileRef = DBF5798C637F602D5777E3148FFCDDC3 /* sqlite3.c */; settings = {COMPILER_FLAGS = "-DNDEBUG -DSQLITE_HAS_CODEC -DSQLITE_TEMP_STORE=2 -DSQLITE_SOUNDEX -DSQLITE_THREADSAFE -DSQLITE_ENABLE_RTREE -DSQLITE_ENABLE_STAT3 -DSQLITE_ENABLE_STAT4 -DSQLITE_ENABLE_COLUMN_METADATA -DSQLITE_ENABLE_MEMORY_MANAGEMENT -DSQLITE_ENABLE_LOAD_EXTENSION -DSQLITE_ENABLE_FTS4 -DSQLITE_ENABLE_FTS4_UNICODE61 -DSQLITE_ENABLE_FTS3_PARENTHESIS -DSQLITE_ENABLE_UNLOCK_NOTIFY -DSQLITE_ENABLE_JSON1 -DSQLITE_ENABLE_FTS5 -DSQLCIPHER_CRYPTO_CC -fno-objc-arc"; }; };
+		BDF9244EDE919F08CEAB9C36971CC7B1 /* Pods-CIApplianceTests-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 718A00A8F1F4B8EA5D9F0AA1DAB03B9C /* Pods-CIApplianceTests-dummy.m */; };
+		BF215046CCDCFA58B6E862DEA58AA8B6 /* OCMock.h in Headers */ = {isa = PBXBuildFile; fileRef = 6750AE84D8EF9701B7BDB2674088EB69 /* OCMock.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		C0810A92061A3AF329743BE41A6FD248 /* NSManagedObjectContext+MagicalSaves.h in Headers */ = {isa = PBXBuildFile; fileRef = 646339169F9885E721EA4A37E39C3991 /* NSManagedObjectContext+MagicalSaves.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		C178956D1B0F7A127D235DF85ED32E27 /* NSAttributeDescription+MagicalDataImport.h in Headers */ = {isa = PBXBuildFile; fileRef = EB42DFBB28D2B33CD05F9E2C9941A321 /* NSAttributeDescription+MagicalDataImport.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		C17D0DBCBB6DBEE9C2ECC5BE909B53E4 /* OCMArgAction.m in Sources */ = {isa = PBXBuildFile; fileRef = 6A3FE05304508A22E681BC0AB6C4EB00 /* OCMArgAction.m */; settings = {COMPILER_FLAGS = "-fno-objc-arc"; }; };
+		C3D5372D4416071DE292F764F7AC2009 /* NSValue+OCMAdditions.h in Headers */ = {isa = PBXBuildFile; fileRef = B0E643832DB8D5E5B2BD4A732C97FAB3 /* NSValue+OCMAdditions.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		C50EB06D90DE83478382E13178D21FD1 /* AFNetworkActivityIndicatorManager.h in Headers */ = {isa = PBXBuildFile; fileRef = 70C33FB893ACDE1BB7725F53FC92141A /* AFNetworkActivityIndicatorManager.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		C728568F6EF5751DB6C9553AD5F70627 /* SSKeychain.m in Sources */ = {isa = PBXBuildFile; fileRef = 5CCA93DC203FB11EAFC50829B569C72A /* SSKeychain.m */; settings = {COMPILER_FLAGS = "-DOS_OBJECT_USE_OBJC=0"; }; };
+		C763A3196BF9E464C56D217F881E137F /* NSManagedObjectContext+MagicalObserving.h in Headers */ = {isa = PBXBuildFile; fileRef = F77597400EB85B1340FD6E4D13776C03 /* NSManagedObjectContext+MagicalObserving.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		C7CA30A4B06C29EE600F19D65D91CB61 /* OCMRecorder.h in Headers */ = {isa = PBXBuildFile; fileRef = 3D604D4AD78AC0D2751D2FA615730166 /* OCMRecorder.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		C8C6F7F9CA18487911EE237931134878 /* NSNumber+MagicalDataImport.h in Headers */ = {isa = PBXBuildFile; fileRef = 1642E938E9617FB14D5C1CCD8FA824C7 /* NSNumber+MagicalDataImport.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		CC0E7BD14628859C84AC4D3456C10AA0 /* UIProgressView+AFNetworking.h in Headers */ = {isa = PBXBuildFile; fileRef = 13A6A95C8C6CAEA09AFCABB0F05A90A6 /* UIProgressView+AFNetworking.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		CE6CCEC991C494EF1DFFBF73A99E3E98 /* NSManagedObject+MagicalDataImport.h in Headers */ = {isa = PBXBuildFile; fileRef = 3F2D1F77238C4EEC80F89ED041CDADB9 /* NSManagedObject+MagicalDataImport.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		D141FC253F29198CBBA5299BCB31159C /* OCMBlockArgCaller.h in Headers */ = {isa = PBXBuildFile; fileRef = 0C1C95CA960F54A3349BDDC024ABF373 /* OCMBlockArgCaller.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		D3CFAE7F67C868F231797AC198398183 /* UIRefreshControl+AFNetworking.m in Sources */ = {isa = PBXBuildFile; fileRef = E828DDE457548F4C592DB1D4532AA8F2 /* UIRefreshControl+AFNetworking.m */; };
+		D4590A8915DBDEDD96EDE37051CFFE0E /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 3A4BCA051F6F2ECA16F941230C76AC1D /* Foundation.framework */; };
+		D4B6DEE24B61DCE78E653E9CD3442D66 /* OCMLocation.h in Headers */ = {isa = PBXBuildFile; fileRef = FC277CAE27ADBD2FEC95CB0F7FE5EFDE /* OCMLocation.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		D76868233DB415CC2B8AED70E89BF9CC /* Security.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = F57506B2A2762451A9C2E076B8ADBE8E /* Security.framework */; };
+		D7EDE04669B8CC2CF4D7D6C9833746AA /* OCMBoxedReturnValueProvider.m in Sources */ = {isa = PBXBuildFile; fileRef = 8AE1F485E4D28607ADD06354D63E8346 /* OCMBoxedReturnValueProvider.m */; settings = {COMPILER_FLAGS = "-fno-objc-arc"; }; };
+		D8D11E4FB597C3ECA37EFB248097AAF9 /* MagicalRecord+iCloud.h in Headers */ = {isa = PBXBuildFile; fileRef = 67258D7278FF419F37AE62C684B6037A /* MagicalRecord+iCloud.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		DABBBADE10110DCBC038FCC82F905B0E /* NSManagedObjectModel+MagicalRecord.m in Sources */ = {isa = PBXBuildFile; fileRef = 794E5CE97995217EA4E5A6D3AD1C142D /* NSManagedObjectModel+MagicalRecord.m */; };
+		DBA70B32EFEC1A858F9EE2F355A0B6E4 /* OCMConstraint.m in Sources */ = {isa = PBXBuildFile; fileRef = 31A08F1E0F6E2EC7717D39690EC5DA9E /* OCMConstraint.m */; settings = {COMPILER_FLAGS = "-fno-objc-arc"; }; };
+		DBF1384DB10EA80557F1A3D9335B022D /* Security.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = F57506B2A2762451A9C2E076B8ADBE8E /* Security.framework */; };
+		DCE92401D12681170666C80E94C38005 /* UIRefreshControl+AFNetworking.h in Headers */ = {isa = PBXBuildFile; fileRef = 91CD241464DEA42E8802C22E861CA059 /* UIRefreshControl+AFNetworking.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		DCFF82DB96A31CD7AE2CBED59410D427 /* SSKeychain.h in Headers */ = {isa = PBXBuildFile; fileRef = 3279970648C2B2FF1FC89E29FFE6499C /* SSKeychain.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		DE91C1979DEF6FB5B1A4A225830DC5E9 /* OCMExpectationRecorder.m in Sources */ = {isa = PBXBuildFile; fileRef = 185FD3D2CF42B53D48B5C287ECB843C4 /* OCMExpectationRecorder.m */; settings = {COMPILER_FLAGS = "-fno-objc-arc"; }; };
+		DFFD71B4EFFFC84286C967F6E293831D /* OCMVerifier.h in Headers */ = {isa = PBXBuildFile; fileRef = BD67D06FDA623266636037B6D17BF73A /* OCMVerifier.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		E2CEB12E8B3E68BD3C05D113205E5A31 /* AFSecurityPolicy.m in Sources */ = {isa = PBXBuildFile; fileRef = 0ADEC1B988EF15428C88CEABA4AAEBC1 /* AFSecurityPolicy.m */; };
+		E2FE6AEFF4FE92F5688E64F9F12D26EE /* NSDictionary+LinqExtensions.m in Sources */ = {isa = PBXBuildFile; fileRef = 07BA06F79763A7C296CE0D4893264C12 /* NSDictionary+LinqExtensions.m */; settings = {COMPILER_FLAGS = "-DOS_OBJECT_USE_OBJC=0"; }; };
+		E3660D757BAD30234544F49D44467ABF /* OCMIndirectReturnValueProvider.h in Headers */ = {isa = PBXBuildFile; fileRef = 4AC14A8BF3DA008D3F59875DD55C6062 /* OCMIndirectReturnValueProvider.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		E5B44F0102D6C5E2395C52BD7DEBD025 /* OCPartialMockObject.h in Headers */ = {isa = PBXBuildFile; fileRef = B5F601577D264AA5AC965D8248C5BE39 /* OCPartialMockObject.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		E6A4DBB97ED6695DDBE2B0113127B80E /* UIActivityIndicatorView+AFNetworking.m in Sources */ = {isa = PBXBuildFile; fileRef = A5FA38F06DD677432E3CE7F7FE06E07A /* UIActivityIndicatorView+AFNetworking.m */; };
+		E7172492B9FED23AE7C58B37D1607A25 /* NSObject+OCMAdditions.h in Headers */ = {isa = PBXBuildFile; fileRef = 1B0E96B8575E3DF5CD42840FEFC3DDB1 /* NSObject+OCMAdditions.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		E8478BF67CA6244EC796B5D9A9F72F36 /* OCMReturnValueProvider.m in Sources */ = {isa = PBXBuildFile; fileRef = 78BCD37EAC925CBF4B7A513B7F70C67E /* OCMReturnValueProvider.m */; settings = {COMPILER_FLAGS = "-fno-objc-arc"; }; };
+		E8A6C6430B4E1FF3285EDC5CEEC17A02 /* NSEntityDescription+MagicalDataImport.h in Headers */ = {isa = PBXBuildFile; fileRef = 3F309876ADE885CA78756973325C27E6 /* NSEntityDescription+MagicalDataImport.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		E8DD920DE316F5E83F7060C1D6B98B36 /* AFAutoPurgingImageCache.m in Sources */ = {isa = PBXBuildFile; fileRef = EB75EDFE07162EE95D2CF50A4DFC7181 /* AFAutoPurgingImageCache.m */; };
+		EA510B23CD8CDC91A2B475BBD5960458 /* SQLCipher-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 89E0CFE9ADC3BB5859E986DD459C172A /* SQLCipher-dummy.m */; };
+		EBD07C6A3F5C28B6D48837B33ED43536 /* NSObject+MagicalDataImport.h in Headers */ = {isa = PBXBuildFile; fileRef = 1F4E147B28CBC9FF8170CD7F0EC21632 /* NSObject+MagicalDataImport.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		EC646855C51138641A0931BB8BB17AC4 /* OCMBoxedReturnValueProvider.h in Headers */ = {isa = PBXBuildFile; fileRef = FBD2F7F6FCC9785FE88DFCCC25E5650A /* OCMBoxedReturnValueProvider.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		ED6D98BA53A2ABCEED32D8A597448326 /* MagicalRecord+ShorthandMethods.h in Headers */ = {isa = PBXBuildFile; fileRef = 94568E0DDAA8F2E00270212B46A8444D /* MagicalRecord+ShorthandMethods.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		EDDA566D3135943EA235A91C6EAF945C /* OCMInvocationStub.h in Headers */ = {isa = PBXBuildFile; fileRef = 75D0D03205237DE82273E2D31B20472F /* OCMInvocationStub.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		EE48D82D54F360CA2869F02662BDD7C8 /* MagicalRecord+Setup.m in Sources */ = {isa = PBXBuildFile; fileRef = 942CC3D3E87F78B058697B24408554EE /* MagicalRecord+Setup.m */; };
+		F30059744025DB93F5727399EC11F8CC /* NSDictionary+LinqExtensions.h in Headers */ = {isa = PBXBuildFile; fileRef = E1CBDBCDD52838B24D682517BC1A8146 /* NSDictionary+LinqExtensions.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		F38418C7495C628811F7E32FBCE9E0AA /* AFImageDownloader.m in Sources */ = {isa = PBXBuildFile; fileRef = 64F924D5B5132CF29249C01E4EC0315C /* AFImageDownloader.m */; };
+		F3B9611049CA48FE3695F705DE16DD87 /* NSManagedObject+MagicalFinders.m in Sources */ = {isa = PBXBuildFile; fileRef = C704928C39C11CCC740AA981CB63B7FD /* NSManagedObject+MagicalFinders.m */; };
+		F66F9E273671FD8C0B4FBB9222CCCADD /* MagicalRecord+Options.h in Headers */ = {isa = PBXBuildFile; fileRef = D299E4DD01181811B7586DEF7FC06FB8 /* MagicalRecord+Options.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		F9928BDCAE9F8A7D86777EFBE3D808EC /* MagicalRecordLogging.h in Headers */ = {isa = PBXBuildFile; fileRef = 5A8EE4C76FC70979BBF52415D5815297 /* MagicalRecordLogging.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		FC59F3B7F5D02D7210E58E52D7FE5E47 /* MagicalRecord-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 002A5AAEA4F66FA3AE657DE13709F128 /* MagicalRecord-dummy.m */; };
+		FD6DC8116C0E1000AFC641303921F892 /* NSManagedObject+MagicalFinders.h in Headers */ = {isa = PBXBuildFile; fileRef = 5A35AEE62FB88510220CE5F85C53E87A /* NSManagedObject+MagicalFinders.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		FFBCAF0FFA2DB9E7F729C3E3A401DAF0 /* OCMReturnValueProvider.h in Headers */ = {isa = PBXBuildFile; fileRef = 7CB31DA80504F572474E97CDBCA6C877 /* OCMReturnValueProvider.h */; settings = {ATTRIBUTES = (Project, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		33976CE246C3521EA3F6503C13B19BB4 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D41D8CD98F00B204E9800998ECF8427E /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 32DEF64546320E2C35950D1553E9DF99;
+			remoteInfo = AFNetworking;
+		};
+		7B17509B6BC5B0496A6539DE2B3E8C12 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D41D8CD98F00B204E9800998ECF8427E /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = C1F93BB4396269FD38B3E7A331289782;
+			remoteInfo = MagicalRecord;
+		};
+		CB3CA4BD86A9A2E8DD8CA1D4676A3393 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D41D8CD98F00B204E9800998ECF8427E /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 2C3023DA4B444C7E06564E3BA6E7143E;
+			remoteInfo = OCMock;
+		};
+		E6E677606987E41E0B5EEB5B86FE712B /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D41D8CD98F00B204E9800998ECF8427E /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 46EC76333025C4B238706DE56BABA1B5;
+			remoteInfo = SQLCipher;
+		};
+		EACEA25749BC0E5E49A388E9CFC32D29 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D41D8CD98F00B204E9800998ECF8427E /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 46EC76333025C4B238706DE56BABA1B5;
+			remoteInfo = SQLCipher;
+		};
+		F0F5A6432D35CED8AF3E79F4119EE07E /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D41D8CD98F00B204E9800998ECF8427E /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 8506D1FD18037D77532036763F81DA87;
+			remoteInfo = LinqToObjectiveC;
+		};
+		FDB6A7AF87F438EB2113CA902E8CC339 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D41D8CD98F00B204E9800998ECF8427E /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 963AC6DFF0BA417AB25E426A4D4AA065;
+			remoteInfo = SSKeychain;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		00077C6F5E8C2541B22FB1A97A3524EF /* OCMockObject.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = OCMockObject.m; path = Source/OCMock/OCMockObject.m; sourceTree = "<group>"; };
+		002A5AAEA4F66FA3AE657DE13709F128 /* MagicalRecord-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "MagicalRecord-dummy.m"; sourceTree = "<group>"; };
+		0130D507A460C7CA04ED45006FEC48E8 /* libMagicalRecord.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; name = libMagicalRecord.a; path = libMagicalRecord.a; sourceTree = BUILT_PRODUCTS_DIR; };
+		038A970D02B8361BA48743970FFE5CE8 /* Crashlytics.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Crashlytics.framework; path = iOS/Crashlytics.framework; sourceTree = "<group>"; };
+		07BA06F79763A7C296CE0D4893264C12 /* NSDictionary+LinqExtensions.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "NSDictionary+LinqExtensions.m"; sourceTree = "<group>"; };
+		08DA7A16F7641A72096AD7AA79A71D0D /* OCMFunctions.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = OCMFunctions.m; path = Source/OCMock/OCMFunctions.m; sourceTree = "<group>"; };
+		0A8E07DCFAEEA436798A504156966BA6 /* OCMInvocationExpectation.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = OCMInvocationExpectation.m; path = Source/OCMock/OCMInvocationExpectation.m; sourceTree = "<group>"; };
+		0ADEC1B988EF15428C88CEABA4AAEBC1 /* AFSecurityPolicy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = AFSecurityPolicy.m; path = AFNetworking/AFSecurityPolicy.m; sourceTree = "<group>"; };
+		0C1C95CA960F54A3349BDDC024ABF373 /* OCMBlockArgCaller.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = OCMBlockArgCaller.h; path = Source/OCMock/OCMBlockArgCaller.h; sourceTree = "<group>"; };
+		0D46BAEDFFE842210532CA1B8777F60D /* OCMInvocationExpectation.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = OCMInvocationExpectation.h; path = Source/OCMock/OCMInvocationExpectation.h; sourceTree = "<group>"; };
+		0F4BFAA07206E5059A7879FF4BDA349F /* NSAttributeDescription+MagicalDataImport.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "NSAttributeDescription+MagicalDataImport.m"; path = "MagicalRecord/Categories/DataImport/NSAttributeDescription+MagicalDataImport.m"; sourceTree = "<group>"; };
+		1019B9FF413407AEDD306C9465B2EE72 /* NSManagedObjectContext+MagicalRecord.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "NSManagedObjectContext+MagicalRecord.m"; path = "MagicalRecord/Categories/NSManagedObjectContext/NSManagedObjectContext+MagicalRecord.m"; sourceTree = "<group>"; };
+		11A3EFFACBE4B181209B941AB4A4471E /* AFNetworking.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = AFNetworking.h; path = AFNetworking/AFNetworking.h; sourceTree = "<group>"; };
+		132C2E410383BD8F293DD8E5D3ACAD83 /* NSManagedObject+MagicalRequests.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "NSManagedObject+MagicalRequests.h"; path = "MagicalRecord/Categories/NSManagedObject/NSManagedObject+MagicalRequests.h"; sourceTree = "<group>"; };
+		13A6A95C8C6CAEA09AFCABB0F05A90A6 /* UIProgressView+AFNetworking.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "UIProgressView+AFNetworking.h"; path = "UIKit+AFNetworking/UIProgressView+AFNetworking.h"; sourceTree = "<group>"; };
+		13CF0A70F272D79106FE07D1B10E3FE2 /* NSArray+LinqExtensions.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "NSArray+LinqExtensions.m"; sourceTree = "<group>"; };
+		14B896212D558D43FAD18A7D2B573AD4 /* CoreData.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreData.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS10.3.sdk/System/Library/Frameworks/CoreData.framework; sourceTree = DEVELOPER_DIR; };
+		162C1316CE53023AC99675A9CDBBE96B /* libOCMock.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; name = libOCMock.a; path = libOCMock.a; sourceTree = BUILT_PRODUCTS_DIR; };
+		163030394388FF96BF71D45CB0B27AF6 /* Pods-CIApplianceTests.adhoc.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-CIApplianceTests.adhoc.xcconfig"; sourceTree = "<group>"; };
+		1642E938E9617FB14D5C1CCD8FA824C7 /* NSNumber+MagicalDataImport.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "NSNumber+MagicalDataImport.h"; path = "MagicalRecord/Categories/DataImport/NSNumber+MagicalDataImport.h"; sourceTree = "<group>"; };
+		174F5FCBD4A7C475D399E597C8FB7824 /* MobileCoreServices.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = MobileCoreServices.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS10.3.sdk/System/Library/Frameworks/MobileCoreServices.framework; sourceTree = DEVELOPER_DIR; };
+		177DEE548228C9B4AD9BE734219B3A7C /* Pods-CIApplianceTests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-CIApplianceTests.debug.xcconfig"; sourceTree = "<group>"; };
+		17B67F66B1A857FCB5A019E13C254D7E /* CLSLogging.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = CLSLogging.h; path = iOS/Crashlytics.framework/Headers/CLSLogging.h; sourceTree = "<group>"; };
+		180565BD4BF7EBD346CFEC4C6FD6F569 /* libPods-CIAppliance.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; name = "libPods-CIAppliance.a"; path = "libPods-CIAppliance.a"; sourceTree = BUILT_PRODUCTS_DIR; };
+		185FD3D2CF42B53D48B5C287ECB843C4 /* OCMExpectationRecorder.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = OCMExpectationRecorder.m; path = Source/OCMock/OCMExpectationRecorder.m; sourceTree = "<group>"; };
+		18D91CFB8F5270DBE713953AC5E5088E /* Crashlytics.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = Crashlytics.h; path = iOS/Crashlytics.framework/Headers/Crashlytics.h; sourceTree = "<group>"; };
+		1AEF69638E6B7332577290BAD2E40EA4 /* Pods-CIApplianceTests-acknowledgements.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-CIApplianceTests-acknowledgements.plist"; sourceTree = "<group>"; };
+		1B0E96B8575E3DF5CD42840FEFC3DDB1 /* NSObject+OCMAdditions.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "NSObject+OCMAdditions.h"; path = "Source/OCMock/NSObject+OCMAdditions.h"; sourceTree = "<group>"; };
+		1B17A17F4ACC665F5B79F8737DFFE3E0 /* UIWebView+AFNetworking.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "UIWebView+AFNetworking.h"; path = "UIKit+AFNetworking/UIWebView+AFNetworking.h"; sourceTree = "<group>"; };
+		1C2C9BDF44D57B397B11B4F3D120CFCD /* AFHTTPSessionManager.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = AFHTTPSessionManager.h; path = AFNetworking/AFHTTPSessionManager.h; sourceTree = "<group>"; };
+		1E039598AE5AAF7CD611E1F7726EE63F /* AFNetworkActivityIndicatorManager.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = AFNetworkActivityIndicatorManager.m; path = "UIKit+AFNetworking/AFNetworkActivityIndicatorManager.m"; sourceTree = "<group>"; };
+		1E25A9D2B205B3BBB7ED9D7C575D58BC /* OCMNotificationPoster.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = OCMNotificationPoster.h; path = Source/OCMock/OCMNotificationPoster.h; sourceTree = "<group>"; };
+		1E3D608A9A309AD0E271A2D12DAB234C /* NSPersistentStoreCoordinator+MagicalRecord.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "NSPersistentStoreCoordinator+MagicalRecord.h"; path = "MagicalRecord/Categories/NSPersistentStoreCoordinator+MagicalRecord.h"; sourceTree = "<group>"; };
+		1E9491AEC94DF7DA3E2C768F4E0C6A6A /* OCMConstraint.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = OCMConstraint.h; path = Source/OCMock/OCMConstraint.h; sourceTree = "<group>"; };
+		1EC117C37D7946A19698C052EC3393AD /* LinqToObjectiveC.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = LinqToObjectiveC.xcconfig; sourceTree = "<group>"; };
+		1F4E147B28CBC9FF8170CD7F0EC21632 /* NSObject+MagicalDataImport.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "NSObject+MagicalDataImport.h"; path = "MagicalRecord/Categories/DataImport/NSObject+MagicalDataImport.h"; sourceTree = "<group>"; };
+		20786B5205D3D5DEDE98757D2D7351C2 /* NSManagedObjectContext+MagicalChainSave.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "NSManagedObjectContext+MagicalChainSave.h"; path = "MagicalRecord/Categories/NSManagedObjectContext/NSManagedObjectContext+MagicalChainSave.h"; sourceTree = "<group>"; };
+		223A9C7E96D7CB4B1258CDF42CA80561 /* NSManagedObject+MagicalRequests.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "NSManagedObject+MagicalRequests.m"; path = "MagicalRecord/Categories/NSManagedObject/NSManagedObject+MagicalRequests.m"; sourceTree = "<group>"; };
+		2347F59DCB111C983F6B631A89E474E4 /* OCMStubRecorder.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = OCMStubRecorder.h; path = Source/OCMock/OCMStubRecorder.h; sourceTree = "<group>"; };
+		262183C63E78BDE18E9D6BED1C2435FD /* Fabric.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = Fabric.h; path = iOS/Fabric.framework/Headers/Fabric.h; sourceTree = "<group>"; };
+		2728A53F6AC8BD924B8C8C4B40C10CB1 /* OCMArgAction.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = OCMArgAction.h; path = Source/OCMock/OCMArgAction.h; sourceTree = "<group>"; };
+		292F845B5CB658ED4898145F6E8501C0 /* Pods-CIApplianceTests-resources.sh */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.script.sh; path = "Pods-CIApplianceTests-resources.sh"; sourceTree = "<group>"; };
+		29381E0BE306596A4D9A631DF8AC498B /* AFNetworking-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "AFNetworking-dummy.m"; sourceTree = "<group>"; };
+		2BBB232CB43A469B594FF14A59B3109E /* SQLCipher.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = SQLCipher.xcconfig; sourceTree = "<group>"; };
+		2C3E14631F6E371FC3FB81FBCA519AD0 /* NSManagedObject+MagicalDataImport.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "NSManagedObject+MagicalDataImport.m"; path = "MagicalRecord/Categories/NSManagedObject/NSManagedObject+MagicalDataImport.m"; sourceTree = "<group>"; };
+		30F8BDFE6DAC0B54B048B1CDD993E420 /* OCPartialMockObject.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = OCPartialMockObject.m; path = Source/OCMock/OCPartialMockObject.m; sourceTree = "<group>"; };
+		30F9D5B3E64EF9EF5D822C04A4B31A59 /* OCMIndirectReturnValueProvider.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = OCMIndirectReturnValueProvider.m; path = Source/OCMock/OCMIndirectReturnValueProvider.m; sourceTree = "<group>"; };
+		318F1F85F6DC572DF23A9A9E91C30E0E /* OCMock-prefix.pch */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "OCMock-prefix.pch"; sourceTree = "<group>"; };
+		31A08F1E0F6E2EC7717D39690EC5DA9E /* OCMConstraint.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = OCMConstraint.m; path = Source/OCMock/OCMConstraint.m; sourceTree = "<group>"; };
+		3279970648C2B2FF1FC89E29FFE6499C /* SSKeychain.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = SSKeychain.h; path = Sources/SSKeychain.h; sourceTree = "<group>"; };
+		338B0B7187637765201ED4A23FB1EAD4 /* MagicalRecord+Options.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "MagicalRecord+Options.m"; path = "MagicalRecord/Core/MagicalRecord+Options.m"; sourceTree = "<group>"; };
+		3A4BCA051F6F2ECA16F941230C76AC1D /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS10.3.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
+		3AA13163CDB289DD9F6629344F6A0D29 /* NSMethodSignature+OCMAdditions.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "NSMethodSignature+OCMAdditions.h"; path = "Source/OCMock/NSMethodSignature+OCMAdditions.h"; sourceTree = "<group>"; };
+		3AE7ABD133A6559D8572D0D98D15BD0C /* NSNumber+MagicalDataImport.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "NSNumber+MagicalDataImport.m"; path = "MagicalRecord/Categories/DataImport/NSNumber+MagicalDataImport.m"; sourceTree = "<group>"; };
+		3D604D4AD78AC0D2751D2FA615730166 /* OCMRecorder.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = OCMRecorder.h; path = Source/OCMock/OCMRecorder.h; sourceTree = "<group>"; };
+		3F2D1F77238C4EEC80F89ED041CDADB9 /* NSManagedObject+MagicalDataImport.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "NSManagedObject+MagicalDataImport.h"; path = "MagicalRecord/Categories/NSManagedObject/NSManagedObject+MagicalDataImport.h"; sourceTree = "<group>"; };
+		3F309876ADE885CA78756973325C27E6 /* NSEntityDescription+MagicalDataImport.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "NSEntityDescription+MagicalDataImport.h"; path = "MagicalRecord/Categories/DataImport/NSEntityDescription+MagicalDataImport.h"; sourceTree = "<group>"; };
+		3FC77B10D0F5FCC9B80A447A24D9673B /* AFNetworkReachabilityManager.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = AFNetworkReachabilityManager.h; path = AFNetworking/AFNetworkReachabilityManager.h; sourceTree = "<group>"; };
+		40AF9F8402C6B9CDDEC967C13ADE171F /* UIButton+AFNetworking.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "UIButton+AFNetworking.h"; path = "UIKit+AFNetworking/UIButton+AFNetworking.h"; sourceTree = "<group>"; };
+		424E613C2716629F05EEB74FFD49D00E /* SSKeychain.bundle */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = "wrapper.plug-in"; name = SSKeychain.bundle; path = Support/SSKeychain.bundle; sourceTree = "<group>"; };
+		4379F4B68CECF265B4C90EEA50637CF0 /* Answers.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = Answers.h; path = iOS/Crashlytics.framework/Headers/Answers.h; sourceTree = "<group>"; };
+		43BBDF012E81262979A431B467E6FCBA /* SSKeychainQuery.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = SSKeychainQuery.h; path = Sources/SSKeychainQuery.h; sourceTree = "<group>"; };
+		4689BC84B5AB5473634B02C72337E220 /* UIProgressView+AFNetworking.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "UIProgressView+AFNetworking.m"; path = "UIKit+AFNetworking/UIProgressView+AFNetworking.m"; sourceTree = "<group>"; };
+		49585E0AA5245F0801EB3BF55611FCD1 /* LinqToObjectiveC-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "LinqToObjectiveC-dummy.m"; sourceTree = "<group>"; };
+		4A0B5F704BA6A892C756CDCA25DA6C05 /* libSQLCipher.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; name = libSQLCipher.a; path = libSQLCipher.a; sourceTree = BUILT_PRODUCTS_DIR; };
+		4AC14A8BF3DA008D3F59875DD55C6062 /* OCMIndirectReturnValueProvider.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = OCMIndirectReturnValueProvider.h; path = Source/OCMock/OCMIndirectReturnValueProvider.h; sourceTree = "<group>"; };
+		4B8FBCCA44D92FBB08E7A434666B034C /* Pods-CIAppliance-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "Pods-CIAppliance-dummy.m"; sourceTree = "<group>"; };
+		4C23BDA9B8472B8CA3E24184C7FB7CE0 /* libPods-CIApplianceTests.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; name = "libPods-CIApplianceTests.a"; path = "libPods-CIApplianceTests.a"; sourceTree = BUILT_PRODUCTS_DIR; };
+		4C732954268B17A6CC8F9F6C1525EA4C /* OCProtocolMockObject.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = OCProtocolMockObject.h; path = Source/OCMock/OCProtocolMockObject.h; sourceTree = "<group>"; };
+		4DA4F23D86D57070D47063FA4A089D73 /* MagicalRecord+ErrorHandling.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "MagicalRecord+ErrorHandling.m"; path = "MagicalRecord/Core/MagicalRecord+ErrorHandling.m"; sourceTree = "<group>"; };
+		50CDD9C04767CCE1C59EDF04BC652B3C /* NSInvocation+OCMAdditions.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "NSInvocation+OCMAdditions.h"; path = "Source/OCMock/NSInvocation+OCMAdditions.h"; sourceTree = "<group>"; };
+		56622DB3E9E0799109A747247BD82D59 /* NSMethodSignature+OCMAdditions.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "NSMethodSignature+OCMAdditions.m"; path = "Source/OCMock/NSMethodSignature+OCMAdditions.m"; sourceTree = "<group>"; };
+		56B54F31B2D2FE2936332BD77F006127 /* UIButton+AFNetworking.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "UIButton+AFNetworking.m"; path = "UIKit+AFNetworking/UIButton+AFNetworking.m"; sourceTree = "<group>"; };
+		57295D096C2F3EEC4A3A5A7F75C57C62 /* NSNotificationCenter+OCMAdditions.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "NSNotificationCenter+OCMAdditions.m"; path = "Source/OCMock/NSNotificationCenter+OCMAdditions.m"; sourceTree = "<group>"; };
+		5948EC17B3DE29B31F6565718B544716 /* OCMRealObjectForwarder.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = OCMRealObjectForwarder.h; path = Source/OCMock/OCMRealObjectForwarder.h; sourceTree = "<group>"; };
+		5A35AEE62FB88510220CE5F85C53E87A /* NSManagedObject+MagicalFinders.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "NSManagedObject+MagicalFinders.h"; path = "MagicalRecord/Categories/NSManagedObject/NSManagedObject+MagicalFinders.h"; sourceTree = "<group>"; };
+		5A8EE4C76FC70979BBF52415D5815297 /* MagicalRecordLogging.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MagicalRecordLogging.h; path = MagicalRecord/Core/MagicalRecordLogging.h; sourceTree = "<group>"; };
+		5AA78299B42362D5D5D5B813F92B0C42 /* UIWebView+AFNetworking.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "UIWebView+AFNetworking.m"; path = "UIKit+AFNetworking/UIWebView+AFNetworking.m"; sourceTree = "<group>"; };
+		5B468E80984E4ADBE98B96F18C5CECF3 /* NSManagedObjectContext+MagicalThreading.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "NSManagedObjectContext+MagicalThreading.m"; path = "MagicalRecord/Categories/NSManagedObjectContext/NSManagedObjectContext+MagicalThreading.m"; sourceTree = "<group>"; };
+		5BD60DC67E76DF1145BB942C55D43497 /* NSManagedObject+MagicalAggregation.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "NSManagedObject+MagicalAggregation.h"; path = "MagicalRecord/Categories/NSManagedObject/NSManagedObject+MagicalAggregation.h"; sourceTree = "<group>"; };
+		5CCA93DC203FB11EAFC50829B569C72A /* SSKeychain.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = SSKeychain.m; path = Sources/SSKeychain.m; sourceTree = "<group>"; };
+		5F929318763E239E10663DD4689D5713 /* AFNetworking-prefix.pch */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "AFNetworking-prefix.pch"; sourceTree = "<group>"; };
+		61A1F5B9DB9CD88475DC033019EBE333 /* NSPersistentStore+MagicalRecord.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "NSPersistentStore+MagicalRecord.h"; path = "MagicalRecord/Categories/NSPersistentStore+MagicalRecord.h"; sourceTree = "<group>"; };
+		646339169F9885E721EA4A37E39C3991 /* NSManagedObjectContext+MagicalSaves.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "NSManagedObjectContext+MagicalSaves.h"; path = "MagicalRecord/Categories/NSManagedObjectContext/NSManagedObjectContext+MagicalSaves.h"; sourceTree = "<group>"; };
+		64F924D5B5132CF29249C01E4EC0315C /* AFImageDownloader.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = AFImageDownloader.m; path = "UIKit+AFNetworking/AFImageDownloader.m"; sourceTree = "<group>"; };
+		6646C7EFAC69D63F0A038EDB4C9F14FB /* OCMArg.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = OCMArg.m; path = Source/OCMock/OCMArg.m; sourceTree = "<group>"; };
+		67258D7278FF419F37AE62C684B6037A /* MagicalRecord+iCloud.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "MagicalRecord+iCloud.h"; path = "MagicalRecord/Core/MagicalRecord+iCloud.h"; sourceTree = "<group>"; };
+		6750AE84D8EF9701B7BDB2674088EB69 /* OCMock.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = OCMock.h; path = Source/OCMock/OCMock.h; sourceTree = "<group>"; };
+		688BAA456901D6F83327B3694F783742 /* MagicalRecord+Actions.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "MagicalRecord+Actions.h"; path = "MagicalRecord/Core/MagicalRecord+Actions.h"; sourceTree = "<group>"; };
+		6A00F00207F0B46E746F924CEC362B3E /* OCMLocation.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = OCMLocation.m; path = Source/OCMock/OCMLocation.m; sourceTree = "<group>"; };
+		6A109057A52D6512137689F90C6F7E9D /* NSManagedObject+MagicalAggregation.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "NSManagedObject+MagicalAggregation.m"; path = "MagicalRecord/Categories/NSManagedObject/NSManagedObject+MagicalAggregation.m"; sourceTree = "<group>"; };
+		6A3FE05304508A22E681BC0AB6C4EB00 /* OCMArgAction.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = OCMArgAction.m; path = Source/OCMock/OCMArgAction.m; sourceTree = "<group>"; };
+		6EBD0D4E9504EE443B82219CA9398C6C /* UIImageView+AFNetworking.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "UIImageView+AFNetworking.m"; path = "UIKit+AFNetworking/UIImageView+AFNetworking.m"; sourceTree = "<group>"; };
+		6FC3D48B1C34F3B351EBD95DF2B64F05 /* CoreGraphics.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreGraphics.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS10.3.sdk/System/Library/Frameworks/CoreGraphics.framework; sourceTree = DEVELOPER_DIR; };
+		6FF3FF523C745FE6C438245811F7F5CF /* UIImage+AFNetworking.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "UIImage+AFNetworking.h"; path = "UIKit+AFNetworking/UIImage+AFNetworking.h"; sourceTree = "<group>"; };
+		7069658EFBE67799D11F89548D3E93A2 /* FABAttributes.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FABAttributes.h; path = iOS/Fabric.framework/Headers/FABAttributes.h; sourceTree = "<group>"; };
+		70C33FB893ACDE1BB7725F53FC92141A /* AFNetworkActivityIndicatorManager.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = AFNetworkActivityIndicatorManager.h; path = "UIKit+AFNetworking/AFNetworkActivityIndicatorManager.h"; sourceTree = "<group>"; };
+		710290F98301C10D210202E3C746F2C8 /* MagicalRecord+ErrorHandling.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "MagicalRecord+ErrorHandling.h"; path = "MagicalRecord/Core/MagicalRecord+ErrorHandling.h"; sourceTree = "<group>"; };
+		718A00A8F1F4B8EA5D9F0AA1DAB03B9C /* Pods-CIApplianceTests-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "Pods-CIApplianceTests-dummy.m"; sourceTree = "<group>"; };
+		71A3EFEBE0C81740BAFA777DD9CBD567 /* NSManagedObjectContext+MagicalSaves.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "NSManagedObjectContext+MagicalSaves.m"; path = "MagicalRecord/Categories/NSManagedObjectContext/NSManagedObjectContext+MagicalSaves.m"; sourceTree = "<group>"; };
+		75D0D03205237DE82273E2D31B20472F /* OCMInvocationStub.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = OCMInvocationStub.h; path = Source/OCMock/OCMInvocationStub.h; sourceTree = "<group>"; };
+		76EE331B5363A01AAFE11E1BDBE03E13 /* AFURLResponseSerialization.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = AFURLResponseSerialization.h; path = AFNetworking/AFURLResponseSerialization.h; sourceTree = "<group>"; };
+		76F97FFA814A19BB804B239FC4D7B1C1 /* Pods-CIAppliance.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-CIAppliance.debug.xcconfig"; sourceTree = "<group>"; };
+		78BCD37EAC925CBF4B7A513B7F70C67E /* OCMReturnValueProvider.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = OCMReturnValueProvider.m; path = Source/OCMock/OCMReturnValueProvider.m; sourceTree = "<group>"; };
+		794E5CE97995217EA4E5A6D3AD1C142D /* NSManagedObjectModel+MagicalRecord.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "NSManagedObjectModel+MagicalRecord.m"; path = "MagicalRecord/Categories/NSManagedObjectModel+MagicalRecord.m"; sourceTree = "<group>"; };
+		7B177C994C8EEB1A679549D495BB4263 /* OCMBlockArgCaller.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = OCMBlockArgCaller.m; path = Source/OCMock/OCMBlockArgCaller.m; sourceTree = "<group>"; };
+		7C95CFFA66770C428B62E51CD97A1201 /* OCMExpectationRecorder.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = OCMExpectationRecorder.h; path = Source/OCMock/OCMExpectationRecorder.h; sourceTree = "<group>"; };
+		7CB31DA80504F572474E97CDBCA6C877 /* OCMReturnValueProvider.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = OCMReturnValueProvider.h; path = Source/OCMock/OCMReturnValueProvider.h; sourceTree = "<group>"; };
+		8148EDFE95686638947B6D2BE7436121 /* AFNetworkReachabilityManager.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = AFNetworkReachabilityManager.m; path = AFNetworking/AFNetworkReachabilityManager.m; sourceTree = "<group>"; };
+		81888D0C816BEC8166CA56E3242AF6C2 /* Pods-CIAppliance.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-CIAppliance.release.xcconfig"; sourceTree = "<group>"; };
+		824C823D8BD8A3E6236C27372E05730F /* AFURLSessionManager.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = AFURLSessionManager.m; path = AFNetworking/AFURLSessionManager.m; sourceTree = "<group>"; };
+		8298809BCE2D1C205571A6DCC1C224A3 /* AFURLResponseSerialization.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = AFURLResponseSerialization.m; path = AFNetworking/AFURLResponseSerialization.m; sourceTree = "<group>"; };
+		84485AB2EACBE6298EA60397E1BEFD2A /* NSManagedObjectContext+MagicalChainSave.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "NSManagedObjectContext+MagicalChainSave.m"; path = "MagicalRecord/Categories/NSManagedObjectContext/NSManagedObjectContext+MagicalChainSave.m"; sourceTree = "<group>"; };
+		85718906C2409B7CC1BDB407A3AE6FEE /* NSObject+OCMAdditions.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "NSObject+OCMAdditions.m"; path = "Source/OCMock/NSObject+OCMAdditions.m"; sourceTree = "<group>"; };
+		87816BAF1EB8490459AEF2EC315A5990 /* MagicalRecordInternal.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = MagicalRecordInternal.m; path = MagicalRecord/Core/MagicalRecordInternal.m; sourceTree = "<group>"; };
+		884D5535BE1D67D6CFD83094BBD28D71 /* OCMockObject.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = OCMockObject.h; path = Source/OCMock/OCMockObject.h; sourceTree = "<group>"; };
+		889A14F8472D1A2D2B646D65F76BE741 /* AFAutoPurgingImageCache.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = AFAutoPurgingImageCache.h; path = "UIKit+AFNetworking/AFAutoPurgingImageCache.h"; sourceTree = "<group>"; };
+		89DCADA72B83AB48BF0C7216A7D73B51 /* NSManagedObject+MagicalRecord.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "NSManagedObject+MagicalRecord.m"; path = "MagicalRecord/Categories/NSManagedObject/NSManagedObject+MagicalRecord.m"; sourceTree = "<group>"; };
+		89E0CFE9ADC3BB5859E986DD459C172A /* SQLCipher-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "SQLCipher-dummy.m"; sourceTree = "<group>"; };
+		8AE1F485E4D28607ADD06354D63E8346 /* OCMBoxedReturnValueProvider.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = OCMBoxedReturnValueProvider.m; path = Source/OCMock/OCMBoxedReturnValueProvider.m; sourceTree = "<group>"; };
+		8B19782CD2A1949416A4A108DF0682CD /* NSManagedObjectModel+MagicalRecord.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "NSManagedObjectModel+MagicalRecord.h"; path = "MagicalRecord/Categories/NSManagedObjectModel+MagicalRecord.h"; sourceTree = "<group>"; };
+		8B6E745AFA9BA69C90A0357C78F54598 /* OCClassMockObject.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = OCClassMockObject.m; path = Source/OCMock/OCClassMockObject.m; sourceTree = "<group>"; };
+		8BBE00024DCE79FE38EB0B9801942DE5 /* OCMRealObjectForwarder.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = OCMRealObjectForwarder.m; path = Source/OCMock/OCMRealObjectForwarder.m; sourceTree = "<group>"; };
+		8CA67CF846FE99B5AC2ADA9C5B903145 /* NSManagedObjectContext+MagicalRecord.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "NSManagedObjectContext+MagicalRecord.h"; path = "MagicalRecord/Categories/NSManagedObjectContext/NSManagedObjectContext+MagicalRecord.h"; sourceTree = "<group>"; };
+		8F10C0E749C73EF36EA293669BDC14C0 /* MagicalImportFunctions.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = MagicalImportFunctions.m; path = MagicalRecord/Categories/DataImport/MagicalImportFunctions.m; sourceTree = "<group>"; };
+		91CD241464DEA42E8802C22E861CA059 /* UIRefreshControl+AFNetworking.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "UIRefreshControl+AFNetworking.h"; path = "UIKit+AFNetworking/UIRefreshControl+AFNetworking.h"; sourceTree = "<group>"; };
+		925D57C5E9207A16CE1CC518A4058239 /* NSObject+MagicalDataImport.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "NSObject+MagicalDataImport.m"; path = "MagicalRecord/Categories/DataImport/NSObject+MagicalDataImport.m"; sourceTree = "<group>"; };
+		93A4A3777CF96A4AAC1D13BA6DCCEA73 /* Podfile */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; lastKnownFileType = text; name = Podfile; path = ../Podfile; sourceTree = SOURCE_ROOT; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
+		942CC3D3E87F78B058697B24408554EE /* MagicalRecord+Setup.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "MagicalRecord+Setup.m"; path = "MagicalRecord/Core/MagicalRecord+Setup.m"; sourceTree = "<group>"; };
+		943322A37D88225EB441C365CFB4B7F0 /* Pods-CIAppliance.adhoc.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-CIAppliance.adhoc.xcconfig"; sourceTree = "<group>"; };
+		94568E0DDAA8F2E00270212B46A8444D /* MagicalRecord+ShorthandMethods.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "MagicalRecord+ShorthandMethods.h"; path = "MagicalRecord/Core/MagicalRecord+ShorthandMethods.h"; sourceTree = "<group>"; };
+		94940D904BD39047CF0E010C75B1650F /* SystemConfiguration.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SystemConfiguration.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS10.3.sdk/System/Library/Frameworks/SystemConfiguration.framework; sourceTree = DEVELOPER_DIR; };
+		95C6066D8B4842A3F51C0E2C0F453A05 /* NSInvocation+OCMAdditions.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "NSInvocation+OCMAdditions.m"; path = "Source/OCMock/NSInvocation+OCMAdditions.m"; sourceTree = "<group>"; };
+		9756FE8C6B7D7AA9444B7B4B16F88690 /* MagicalRecord-prefix.pch */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "MagicalRecord-prefix.pch"; sourceTree = "<group>"; };
+		97AF733DFA941F4281AF0395DA9926E7 /* MagicalRecord+Actions.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "MagicalRecord+Actions.m"; path = "MagicalRecord/Core/MagicalRecord+Actions.m"; sourceTree = "<group>"; };
+		993A75D14F7EA5B46A59601EA8E15614 /* OCObserverMockObject.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = OCObserverMockObject.m; path = Source/OCMock/OCObserverMockObject.m; sourceTree = "<group>"; };
+		99C28D717932E4E772B0777B3E4A74DE /* OCMObserverRecorder.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = OCMObserverRecorder.h; path = Source/OCMock/OCMObserverRecorder.h; sourceTree = "<group>"; };
+		9AB1A66D4F76A5EA32E9236224C12B8F /* AFNetworking.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = AFNetworking.xcconfig; sourceTree = "<group>"; };
+		9AE0AC6E0305ED99BEDA37D09BE2FBB3 /* OCMPassByRefSetter.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = OCMPassByRefSetter.m; path = Source/OCMock/OCMPassByRefSetter.m; sourceTree = "<group>"; };
+		9B9A98807C1DFA9F743208D648BD3937 /* NSManagedObjectContext+MagicalThreading.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "NSManagedObjectContext+MagicalThreading.h"; path = "MagicalRecord/Categories/NSManagedObjectContext/NSManagedObjectContext+MagicalThreading.h"; sourceTree = "<group>"; };
+		9EE2569EFE409B9DE925EE016F8DE545 /* OCMVerifier.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = OCMVerifier.m; path = Source/OCMock/OCMVerifier.m; sourceTree = "<group>"; };
+		9F42987EA4189E341B6F80C2433B0CB9 /* NSRelationshipDescription+MagicalDataImport.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "NSRelationshipDescription+MagicalDataImport.m"; path = "MagicalRecord/Categories/DataImport/NSRelationshipDescription+MagicalDataImport.m"; sourceTree = "<group>"; };
+		9F438CC17B7C110989BA8721B88B5ED8 /* OCMFunctionsPrivate.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = OCMFunctionsPrivate.h; path = Source/OCMock/OCMFunctionsPrivate.h; sourceTree = "<group>"; };
+		9FBA1A3CD7C916766A4BA90164F415A9 /* SQLCipher-prefix.pch */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "SQLCipher-prefix.pch"; sourceTree = "<group>"; };
+		A0BD6E0629E8788B2E3D25DC40D52C76 /* MagicalRecord+Setup.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "MagicalRecord+Setup.h"; path = "MagicalRecord/Core/MagicalRecord+Setup.h"; sourceTree = "<group>"; };
+		A23B9DC90C89699575AD678D2E548481 /* OCMFunctions.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = OCMFunctions.h; path = Source/OCMock/OCMFunctions.h; sourceTree = "<group>"; };
+		A2EB63F418285A13AA8259DCE2DB0FB8 /* NSString+MagicalDataImport.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "NSString+MagicalDataImport.h"; path = "MagicalRecord/Categories/DataImport/NSString+MagicalDataImport.h"; sourceTree = "<group>"; };
+		A361B93EC71F797D644728C2438D3BA7 /* OCMStubRecorder.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = OCMStubRecorder.m; path = Source/OCMock/OCMStubRecorder.m; sourceTree = "<group>"; };
+		A3A9E89BFD4C4095EA2F994854081343 /* Pods-CIAppliance-acknowledgements.markdown */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; path = "Pods-CIAppliance-acknowledgements.markdown"; sourceTree = "<group>"; };
+		A478513071474159EE3CD5BEB257AF1E /* UIKit+AFNetworking.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "UIKit+AFNetworking.h"; path = "UIKit+AFNetworking/UIKit+AFNetworking.h"; sourceTree = "<group>"; };
+		A51D7008754AA217CBA2E7CEDBCB692C /* AFImageDownloader.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = AFImageDownloader.h; path = "UIKit+AFNetworking/AFImageDownloader.h"; sourceTree = "<group>"; };
+		A52ED350B01E010665667F60DB9AB81D /* SSKeychainQuery.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = SSKeychainQuery.m; path = Sources/SSKeychainQuery.m; sourceTree = "<group>"; };
+		A5FA38F06DD677432E3CE7F7FE06E07A /* UIActivityIndicatorView+AFNetworking.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "UIActivityIndicatorView+AFNetworking.m"; path = "UIKit+AFNetworking/UIActivityIndicatorView+AFNetworking.m"; sourceTree = "<group>"; };
+		A6AD3AB91C0C55F17F13480BE4BA46BC /* LinqToObjectiveC-prefix.pch */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "LinqToObjectiveC-prefix.pch"; sourceTree = "<group>"; };
+		A6D29D17E847A8268D3BBB956CDBC9FD /* AFURLRequestSerialization.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = AFURLRequestSerialization.m; path = AFNetworking/AFURLRequestSerialization.m; sourceTree = "<group>"; };
+		A810F144A3999C617D459650293867E3 /* libSSKeychain.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; name = libSSKeychain.a; path = libSSKeychain.a; sourceTree = BUILT_PRODUCTS_DIR; };
+		A8A2A1358978C8981E6D7110DDB77BBB /* Pods-CIApplianceTests-acknowledgements.markdown */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; path = "Pods-CIApplianceTests-acknowledgements.markdown"; sourceTree = "<group>"; };
+		ABAF2911DD1FB5D9C81E1A32F6CBAE29 /* OCMock-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "OCMock-dummy.m"; sourceTree = "<group>"; };
+		ABECCB759CC9801A28563E3C8F2309EC /* OCMExceptionReturnValueProvider.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = OCMExceptionReturnValueProvider.h; path = Source/OCMock/OCMExceptionReturnValueProvider.h; sourceTree = "<group>"; };
+		AE639D7B46FBC8DD37B5DE63E4D1D01A /* NSManagedObject+MagicalRecord.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "NSManagedObject+MagicalRecord.h"; path = "MagicalRecord/Categories/NSManagedObject/NSManagedObject+MagicalRecord.h"; sourceTree = "<group>"; };
+		B0E643832DB8D5E5B2BD4A732C97FAB3 /* NSValue+OCMAdditions.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "NSValue+OCMAdditions.h"; path = "Source/OCMock/NSValue+OCMAdditions.h"; sourceTree = "<group>"; };
+		B123314423F5AEA3C4D3F0967CFB2F0E /* OCMock.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = OCMock.xcconfig; sourceTree = "<group>"; };
+		B1BBBADB3D4EB15437070AB8F5BFA8CE /* AFURLRequestSerialization.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = AFURLRequestSerialization.h; path = AFNetworking/AFURLRequestSerialization.h; sourceTree = "<group>"; };
+		B3FEC580CB9DB8CBC7F9C0782FD96887 /* NSString+MagicalDataImport.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "NSString+MagicalDataImport.m"; path = "MagicalRecord/Categories/DataImport/NSString+MagicalDataImport.m"; sourceTree = "<group>"; };
+		B48E53132137D6F46764D07071F5D728 /* NSManagedObjectContext+MagicalObserving.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "NSManagedObjectContext+MagicalObserving.m"; path = "MagicalRecord/Categories/NSManagedObjectContext/NSManagedObjectContext+MagicalObserving.m"; sourceTree = "<group>"; };
+		B5A5053A9B2004420D647317131782DC /* OCClassMockObject.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = OCClassMockObject.h; path = Source/OCMock/OCClassMockObject.h; sourceTree = "<group>"; };
+		B5F601577D264AA5AC965D8248C5BE39 /* OCPartialMockObject.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = OCPartialMockObject.h; path = Source/OCMock/OCPartialMockObject.h; sourceTree = "<group>"; };
+		B6FA9C98B1E53FE145831BE035CA755B /* Pods-CIApplianceTests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-CIApplianceTests.release.xcconfig"; sourceTree = "<group>"; };
+		B7C77709C67F73C6D2CFDD66ADC50557 /* NSPersistentStoreCoordinator+MagicalRecord.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "NSPersistentStoreCoordinator+MagicalRecord.m"; path = "MagicalRecord/Categories/NSPersistentStoreCoordinator+MagicalRecord.m"; sourceTree = "<group>"; };
+		B7F9AA309D89898D2CBA1E8382C95EDE /* OCMInvocationMatcher.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = OCMInvocationMatcher.h; path = Source/OCMock/OCMInvocationMatcher.h; sourceTree = "<group>"; };
+		BC149DA4EC8985007879B904418DFAB1 /* MagicalRecord+iCloud.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "MagicalRecord+iCloud.m"; path = "MagicalRecord/Core/MagicalRecord+iCloud.m"; sourceTree = "<group>"; };
+		BD67D06FDA623266636037B6D17BF73A /* OCMVerifier.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = OCMVerifier.h; path = Source/OCMock/OCMVerifier.h; sourceTree = "<group>"; };
+		BD928FD8C27BE1528591ECC2F5B28170 /* NSNotificationCenter+OCMAdditions.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "NSNotificationCenter+OCMAdditions.h"; path = "Source/OCMock/NSNotificationCenter+OCMAdditions.h"; sourceTree = "<group>"; };
+		BE6D524DBC75781E34BA609276FE3AEC /* MagicalRecordInternal.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MagicalRecordInternal.h; path = MagicalRecord/Core/MagicalRecordInternal.h; sourceTree = "<group>"; };
+		BF044E075387DBFBE117D742DFF798E1 /* MagicalRecord.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = MagicalRecord.xcconfig; sourceTree = "<group>"; };
+		C05FA72A216E7C88E6D2C7D31D790E20 /* OCMObserverRecorder.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = OCMObserverRecorder.m; path = Source/OCMock/OCMObserverRecorder.m; sourceTree = "<group>"; };
+		C0B1E597B56408AC2AAE4176C41D9917 /* ANSCompatibility.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = ANSCompatibility.h; path = iOS/Crashlytics.framework/Headers/ANSCompatibility.h; sourceTree = "<group>"; };
+		C2438EA6362769750D2CBF6CDBD5C78E /* OCMBlockCaller.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = OCMBlockCaller.m; path = Source/OCMock/OCMBlockCaller.m; sourceTree = "<group>"; };
+		C33A79958976CDAECA8213C53C2C9383 /* Pods-CIApplianceTests-frameworks.sh */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.script.sh; path = "Pods-CIApplianceTests-frameworks.sh"; sourceTree = "<group>"; };
+		C704928C39C11CCC740AA981CB63B7FD /* NSManagedObject+MagicalFinders.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "NSManagedObject+MagicalFinders.m"; path = "MagicalRecord/Categories/NSManagedObject/NSManagedObject+MagicalFinders.m"; sourceTree = "<group>"; };
+		C8A265AC9D89A13AB050C27ACB0E764E /* libLinqToObjectiveC.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; name = libLinqToObjectiveC.a; path = libLinqToObjectiveC.a; sourceTree = BUILT_PRODUCTS_DIR; };
+		CC6BBE9A20A4EF9E2CF707C1C494C9D5 /* OCMInvocationStub.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = OCMInvocationStub.m; path = Source/OCMock/OCMInvocationStub.m; sourceTree = "<group>"; };
+		CCCE7F2CC7BF4985363287AB0EC342B5 /* NSPersistentStore+MagicalRecord.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "NSPersistentStore+MagicalRecord.m"; path = "MagicalRecord/Categories/NSPersistentStore+MagicalRecord.m"; sourceTree = "<group>"; };
+		CD84EFC4DE4EE241A51C05C09FB12C84 /* SSKeychain-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "SSKeychain-dummy.m"; sourceTree = "<group>"; };
+		CE2950A0AC6D53FBA93F134CF3354CB1 /* AFSecurityPolicy.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = AFSecurityPolicy.h; path = AFNetworking/AFSecurityPolicy.h; sourceTree = "<group>"; };
+		CF0BE32B17A4F6894D954DF3DC7EDF9D /* NSArray+LinqExtensions.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "NSArray+LinqExtensions.h"; sourceTree = "<group>"; };
+		CFC947AE41CAF343C7DC539CB9A748DC /* OCMBlockCaller.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = OCMBlockCaller.h; path = Source/OCMock/OCMBlockCaller.h; sourceTree = "<group>"; };
+		D07652D9715192E3AD67543C28952C9C /* OCMMacroState.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = OCMMacroState.m; path = Source/OCMock/OCMMacroState.m; sourceTree = "<group>"; };
+		D0ABB3AD9D179EE124B4700EA7837833 /* OCMRecorder.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = OCMRecorder.m; path = Source/OCMock/OCMRecorder.m; sourceTree = "<group>"; };
+		D1666F3ECA859D7FA1C6D5D3CD173565 /* OCProtocolMockObject.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = OCProtocolMockObject.m; path = Source/OCMock/OCProtocolMockObject.m; sourceTree = "<group>"; };
+		D1B049CBC1FF6B0B73DFCF0F4A338097 /* MagicalRecord.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MagicalRecord.h; path = MagicalRecord/MagicalRecord.h; sourceTree = "<group>"; };
+		D299E4DD01181811B7586DEF7FC06FB8 /* MagicalRecord+Options.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "MagicalRecord+Options.h"; path = "MagicalRecord/Core/MagicalRecord+Options.h"; sourceTree = "<group>"; };
+		D8B312935EC7CE220F0110E01987B384 /* UIActivityIndicatorView+AFNetworking.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "UIActivityIndicatorView+AFNetworking.h"; path = "UIKit+AFNetworking/UIActivityIndicatorView+AFNetworking.h"; sourceTree = "<group>"; };
+		D93466AFDE13ADA4DA7636A1F409F4C8 /* CLSReport.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = CLSReport.h; path = iOS/Crashlytics.framework/Headers/CLSReport.h; sourceTree = "<group>"; };
+		DBF5798C637F602D5777E3148FFCDDC3 /* sqlite3.c */ = {isa = PBXFileReference; includeInIndex = 1; path = sqlite3.c; sourceTree = "<group>"; };
+		DC54AEA3BBC92627C903D700F02D0FD8 /* Pods-CIAppliance-resources.sh */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.script.sh; path = "Pods-CIAppliance-resources.sh"; sourceTree = "<group>"; };
+		DDAC7034B8DB128886CB52F72D2ECE02 /* OCMArg.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = OCMArg.h; path = Source/OCMock/OCMArg.h; sourceTree = "<group>"; };
+		E09FF943D77C9E4FF5CFE6C3ACA6615F /* SSKeychain.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = SSKeychain.xcconfig; sourceTree = "<group>"; };
+		E1CBDBCDD52838B24D682517BC1A8146 /* NSDictionary+LinqExtensions.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "NSDictionary+LinqExtensions.h"; sourceTree = "<group>"; };
+		E2D5432106EF864168C210F3DD0B5E24 /* UIImageView+AFNetworking.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "UIImageView+AFNetworking.h"; path = "UIKit+AFNetworking/UIImageView+AFNetworking.h"; sourceTree = "<group>"; };
+		E6E13D68F96809605F366062FB2B6912 /* OCMInvocationMatcher.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = OCMInvocationMatcher.m; path = Source/OCMock/OCMInvocationMatcher.m; sourceTree = "<group>"; };
+		E828DDE457548F4C592DB1D4532AA8F2 /* UIRefreshControl+AFNetworking.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "UIRefreshControl+AFNetworking.m"; path = "UIKit+AFNetworking/UIRefreshControl+AFNetworking.m"; sourceTree = "<group>"; };
+		E91B8A879075679D23EF1467223C0D76 /* Pods-CIAppliance-frameworks.sh */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.script.sh; path = "Pods-CIAppliance-frameworks.sh"; sourceTree = "<group>"; };
+		E9B7B2D7A4472540FBE2153811BA3F9F /* MagicalRecord+ShorthandMethods.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "MagicalRecord+ShorthandMethods.m"; path = "MagicalRecord/Core/MagicalRecord+ShorthandMethods.m"; sourceTree = "<group>"; };
+		EA15521CF59C3B81F7080E6BDA401D18 /* OCObserverMockObject.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = OCObserverMockObject.h; path = Source/OCMock/OCObserverMockObject.h; sourceTree = "<group>"; };
+		EAC3BDEC3EDFC9D86C64280EC684707E /* NSEntityDescription+MagicalDataImport.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "NSEntityDescription+MagicalDataImport.m"; path = "MagicalRecord/Categories/DataImport/NSEntityDescription+MagicalDataImport.m"; sourceTree = "<group>"; };
+		EAFD8478DA6C9C8C35FA4FD4E7A73405 /* sqlite3.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = sqlite3.h; sourceTree = "<group>"; };
+		EB2A3DED6FABA31F27F24BE750F8D9E9 /* SSKeychain-prefix.pch */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "SSKeychain-prefix.pch"; sourceTree = "<group>"; };
+		EB42DFBB28D2B33CD05F9E2C9941A321 /* NSAttributeDescription+MagicalDataImport.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "NSAttributeDescription+MagicalDataImport.h"; path = "MagicalRecord/Categories/DataImport/NSAttributeDescription+MagicalDataImport.h"; sourceTree = "<group>"; };
+		EB75EDFE07162EE95D2CF50A4DFC7181 /* AFAutoPurgingImageCache.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = AFAutoPurgingImageCache.m; path = "UIKit+AFNetworking/AFAutoPurgingImageCache.m"; sourceTree = "<group>"; };
+		EDE2F3142B91B21F465DC59F1F77BBCE /* AFURLSessionManager.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = AFURLSessionManager.h; path = AFNetworking/AFURLSessionManager.h; sourceTree = "<group>"; };
+		EF8C75BCE44D374D37FD954201025DB7 /* LinqToObjectiveC.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = LinqToObjectiveC.h; sourceTree = "<group>"; };
+		F014AC6ACDE11E299C8695E50E179D5F /* NSRelationshipDescription+MagicalDataImport.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "NSRelationshipDescription+MagicalDataImport.h"; path = "MagicalRecord/Categories/DataImport/NSRelationshipDescription+MagicalDataImport.h"; sourceTree = "<group>"; };
+		F0D06F0C9180A9A2ECD0F45C73E234E6 /* OCMNotificationPoster.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = OCMNotificationPoster.m; path = Source/OCMock/OCMNotificationPoster.m; sourceTree = "<group>"; };
+		F2E5762E69C01213D682BFC86799443D /* libAFNetworking.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; name = libAFNetworking.a; path = libAFNetworking.a; sourceTree = BUILT_PRODUCTS_DIR; };
+		F3785D89E3EE7C15EA6C0254FAB6CD22 /* CLSStackFrame.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = CLSStackFrame.h; path = iOS/Crashlytics.framework/Headers/CLSStackFrame.h; sourceTree = "<group>"; };
+		F4EB6A34BF5494D3F7C42DD48D938CC6 /* MagicalRecordXcode7CompatibilityMacros.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MagicalRecordXcode7CompatibilityMacros.h; path = MagicalRecord/Core/MagicalRecordXcode7CompatibilityMacros.h; sourceTree = "<group>"; };
+		F5626F12A65223E1401EB07C12848D87 /* OCMExceptionReturnValueProvider.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = OCMExceptionReturnValueProvider.m; path = Source/OCMock/OCMExceptionReturnValueProvider.m; sourceTree = "<group>"; };
+		F57506B2A2762451A9C2E076B8ADBE8E /* Security.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Security.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS10.3.sdk/System/Library/Frameworks/Security.framework; sourceTree = DEVELOPER_DIR; };
+		F6D48B46617C9680FCCC0BF593BF9C8C /* OCMMacroState.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = OCMMacroState.h; path = Source/OCMock/OCMMacroState.h; sourceTree = "<group>"; };
+		F72D42527A737EC5ACF7318336902CE4 /* Fabric.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Fabric.framework; path = iOS/Fabric.framework; sourceTree = "<group>"; };
+		F77597400EB85B1340FD6E4D13776C03 /* NSManagedObjectContext+MagicalObserving.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "NSManagedObjectContext+MagicalObserving.h"; path = "MagicalRecord/Categories/NSManagedObjectContext/NSManagedObjectContext+MagicalObserving.h"; sourceTree = "<group>"; };
+		F9A6E0A58403BE06ECE99E5C663D0687 /* AFHTTPSessionManager.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = AFHTTPSessionManager.m; path = AFNetworking/AFHTTPSessionManager.m; sourceTree = "<group>"; };
+		FAA5F65A9C5D1211B9D2B28311EF20C0 /* Pods-CIAppliance-acknowledgements.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-CIAppliance-acknowledgements.plist"; sourceTree = "<group>"; };
+		FBD1C7ACADAB4F14F6973DCC18B61AD3 /* MagicalImportFunctions.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MagicalImportFunctions.h; path = MagicalRecord/Categories/DataImport/MagicalImportFunctions.h; sourceTree = "<group>"; };
+		FBD2F7F6FCC9785FE88DFCCC25E5650A /* OCMBoxedReturnValueProvider.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = OCMBoxedReturnValueProvider.h; path = Source/OCMock/OCMBoxedReturnValueProvider.h; sourceTree = "<group>"; };
+		FC26803E9430C8146CD720AACFC4EC1D /* NSValue+OCMAdditions.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "NSValue+OCMAdditions.m"; path = "Source/OCMock/NSValue+OCMAdditions.m"; sourceTree = "<group>"; };
+		FC277CAE27ADBD2FEC95CB0F7FE5EFDE /* OCMLocation.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = OCMLocation.h; path = Source/OCMock/OCMLocation.h; sourceTree = "<group>"; };
+		FC478D88E35366563A7FEEDC4B277642 /* MagicalRecordDeprecationMacros.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MagicalRecordDeprecationMacros.h; path = MagicalRecord/Core/MagicalRecordDeprecationMacros.h; sourceTree = "<group>"; };
+		FF901D748639E2347C5EAF80B4F488A0 /* OCMPassByRefSetter.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = OCMPassByRefSetter.h; path = Source/OCMock/OCMPassByRefSetter.h; sourceTree = "<group>"; };
+		FF93A12D95CB9DC6C5C0E0EB433D06E5 /* CLSAttributes.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = CLSAttributes.h; path = iOS/Crashlytics.framework/Headers/CLSAttributes.h; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		27E59DA282A8029032586A4328EF44C2 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3CB891696A5CD269C5E24082A3751C04 /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		429FCC2CF198AC3F69B9463B4A44F510 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				65E45413CAB8DB377564E572C22DE0E9 /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		59F6352EB2558F1EC516FEC0116A4622 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				592AE8C622C7A27EB886CDE6E470DB9C /* Foundation.framework in Frameworks */,
+				D76868233DB415CC2B8AED70E89BF9CC /* Security.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7ADD6BF9F249561F3578E5E8A789717A /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				21C5741E3A38B07BB84837C4F92105D0 /* Foundation.framework in Frameworks */,
+				DBF1384DB10EA80557F1A3D9335B022D /* Security.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		874D759C21239FA43B57B8DE195ACFD5 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8D696C8E385D1DD1605B792654ECBB7F /* CoreGraphics.framework in Frameworks */,
+				39EEE84DB54940A94094B463E1280914 /* Foundation.framework in Frameworks */,
+				B437B0C761FEC538EDDDFEE6E8C32163 /* MobileCoreServices.framework in Frameworks */,
+				A4B1ED810F188087C848162C3D4845F0 /* Security.framework in Frameworks */,
+				3653DF19447CBA611D8FBBB817D63780 /* SystemConfiguration.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8A0EF8FBBEF30C89A77EFCEE9D505BD2 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9A937ED0646D18BA25CF1A579BEBA96F /* CoreData.framework in Frameworks */,
+				D4590A8915DBDEDD96EDE37051CFFE0E /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C4942229E5563F1F3B1C801674231336 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				66A1DFF6B784C363E95C45EB5F99151C /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E2B8B6D1CA88CB29E2B2C925945164FA /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				35AA6D55E5D2B24F860D2DA216F51991 /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		0F75DF6C7C5F002280EC53F48E80B587 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				B368231C9E466E6527B2F785EB75B269 /* iOS */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		11E81882635370B14FCE5D832FADF110 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				F72D42527A737EC5ACF7318336902CE4 /* Fabric.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		12F2B915A39CF009487608AE9DA2381F /* Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				1EC117C37D7946A19698C052EC3393AD /* LinqToObjectiveC.xcconfig */,
+				49585E0AA5245F0801EB3BF55611FCD1 /* LinqToObjectiveC-dummy.m */,
+				A6AD3AB91C0C55F17F13480BE4BA46BC /* LinqToObjectiveC-prefix.pch */,
+			);
+			name = "Support Files";
+			path = "../Target Support Files/LinqToObjectiveC";
+			sourceTree = "<group>";
+		};
+		211D55D1E303B8A3E37FFCFB1BDEB54E /* Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				E09FF943D77C9E4FF5CFE6C3ACA6615F /* SSKeychain.xcconfig */,
+				CD84EFC4DE4EE241A51C05C09FB12C84 /* SSKeychain-dummy.m */,
+				EB2A3DED6FABA31F27F24BE750F8D9E9 /* SSKeychain-prefix.pch */,
+			);
+			name = "Support Files";
+			path = "../Target Support Files/SSKeychain";
+			sourceTree = "<group>";
+		};
+		274E83551A2F43B6A59CC6726788BDD5 /* Security */ = {
+			isa = PBXGroup;
+			children = (
+				CE2950A0AC6D53FBA93F134CF3354CB1 /* AFSecurityPolicy.h */,
+				0ADEC1B988EF15428C88CEABA4AAEBC1 /* AFSecurityPolicy.m */,
+			);
+			name = Security;
+			sourceTree = "<group>";
+		};
+		34102017F7F5BCBEAB56667795B66431 /* Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				B123314423F5AEA3C4D3F0967CFB2F0E /* OCMock.xcconfig */,
+				ABAF2911DD1FB5D9C81E1A32F6CBAE29 /* OCMock-dummy.m */,
+				318F1F85F6DC572DF23A9A9E91C30E0E /* OCMock-prefix.pch */,
+			);
+			name = "Support Files";
+			path = "../Target Support Files/OCMock";
+			sourceTree = "<group>";
+		};
+		3C740AFD3606630A553E88C2F4233441 /* SQLCipher */ = {
+			isa = PBXGroup;
+			children = (
+				5ECEF5BA473BEC012CF1ACA951A4B2EC /* common */,
+				C60B85F7E0DADAD07927AB2FA374C2E5 /* Support Files */,
+			);
+			name = SQLCipher;
+			path = SQLCipher;
+			sourceTree = "<group>";
+		};
+		3EA55623799B292C796F9BABEA7034C7 /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				FBD1C7ACADAB4F14F6973DCC18B61AD3 /* MagicalImportFunctions.h */,
+				8F10C0E749C73EF36EA293669BDC14C0 /* MagicalImportFunctions.m */,
+				D1B049CBC1FF6B0B73DFCF0F4A338097 /* MagicalRecord.h */,
+				688BAA456901D6F83327B3694F783742 /* MagicalRecord+Actions.h */,
+				97AF733DFA941F4281AF0395DA9926E7 /* MagicalRecord+Actions.m */,
+				710290F98301C10D210202E3C746F2C8 /* MagicalRecord+ErrorHandling.h */,
+				4DA4F23D86D57070D47063FA4A089D73 /* MagicalRecord+ErrorHandling.m */,
+				67258D7278FF419F37AE62C684B6037A /* MagicalRecord+iCloud.h */,
+				BC149DA4EC8985007879B904418DFAB1 /* MagicalRecord+iCloud.m */,
+				D299E4DD01181811B7586DEF7FC06FB8 /* MagicalRecord+Options.h */,
+				338B0B7187637765201ED4A23FB1EAD4 /* MagicalRecord+Options.m */,
+				A0BD6E0629E8788B2E3D25DC40D52C76 /* MagicalRecord+Setup.h */,
+				942CC3D3E87F78B058697B24408554EE /* MagicalRecord+Setup.m */,
+				94568E0DDAA8F2E00270212B46A8444D /* MagicalRecord+ShorthandMethods.h */,
+				E9B7B2D7A4472540FBE2153811BA3F9F /* MagicalRecord+ShorthandMethods.m */,
+				FC478D88E35366563A7FEEDC4B277642 /* MagicalRecordDeprecationMacros.h */,
+				BE6D524DBC75781E34BA609276FE3AEC /* MagicalRecordInternal.h */,
+				87816BAF1EB8490459AEF2EC315A5990 /* MagicalRecordInternal.m */,
+				5A8EE4C76FC70979BBF52415D5815297 /* MagicalRecordLogging.h */,
+				F4EB6A34BF5494D3F7C42DD48D938CC6 /* MagicalRecordXcode7CompatibilityMacros.h */,
+				EB42DFBB28D2B33CD05F9E2C9941A321 /* NSAttributeDescription+MagicalDataImport.h */,
+				0F4BFAA07206E5059A7879FF4BDA349F /* NSAttributeDescription+MagicalDataImport.m */,
+				3F309876ADE885CA78756973325C27E6 /* NSEntityDescription+MagicalDataImport.h */,
+				EAC3BDEC3EDFC9D86C64280EC684707E /* NSEntityDescription+MagicalDataImport.m */,
+				5BD60DC67E76DF1145BB942C55D43497 /* NSManagedObject+MagicalAggregation.h */,
+				6A109057A52D6512137689F90C6F7E9D /* NSManagedObject+MagicalAggregation.m */,
+				3F2D1F77238C4EEC80F89ED041CDADB9 /* NSManagedObject+MagicalDataImport.h */,
+				2C3E14631F6E371FC3FB81FBCA519AD0 /* NSManagedObject+MagicalDataImport.m */,
+				5A35AEE62FB88510220CE5F85C53E87A /* NSManagedObject+MagicalFinders.h */,
+				C704928C39C11CCC740AA981CB63B7FD /* NSManagedObject+MagicalFinders.m */,
+				AE639D7B46FBC8DD37B5DE63E4D1D01A /* NSManagedObject+MagicalRecord.h */,
+				89DCADA72B83AB48BF0C7216A7D73B51 /* NSManagedObject+MagicalRecord.m */,
+				132C2E410383BD8F293DD8E5D3ACAD83 /* NSManagedObject+MagicalRequests.h */,
+				223A9C7E96D7CB4B1258CDF42CA80561 /* NSManagedObject+MagicalRequests.m */,
+				20786B5205D3D5DEDE98757D2D7351C2 /* NSManagedObjectContext+MagicalChainSave.h */,
+				84485AB2EACBE6298EA60397E1BEFD2A /* NSManagedObjectContext+MagicalChainSave.m */,
+				F77597400EB85B1340FD6E4D13776C03 /* NSManagedObjectContext+MagicalObserving.h */,
+				B48E53132137D6F46764D07071F5D728 /* NSManagedObjectContext+MagicalObserving.m */,
+				8CA67CF846FE99B5AC2ADA9C5B903145 /* NSManagedObjectContext+MagicalRecord.h */,
+				1019B9FF413407AEDD306C9465B2EE72 /* NSManagedObjectContext+MagicalRecord.m */,
+				646339169F9885E721EA4A37E39C3991 /* NSManagedObjectContext+MagicalSaves.h */,
+				71A3EFEBE0C81740BAFA777DD9CBD567 /* NSManagedObjectContext+MagicalSaves.m */,
+				9B9A98807C1DFA9F743208D648BD3937 /* NSManagedObjectContext+MagicalThreading.h */,
+				5B468E80984E4ADBE98B96F18C5CECF3 /* NSManagedObjectContext+MagicalThreading.m */,
+				8B19782CD2A1949416A4A108DF0682CD /* NSManagedObjectModel+MagicalRecord.h */,
+				794E5CE97995217EA4E5A6D3AD1C142D /* NSManagedObjectModel+MagicalRecord.m */,
+				1642E938E9617FB14D5C1CCD8FA824C7 /* NSNumber+MagicalDataImport.h */,
+				3AE7ABD133A6559D8572D0D98D15BD0C /* NSNumber+MagicalDataImport.m */,
+				1F4E147B28CBC9FF8170CD7F0EC21632 /* NSObject+MagicalDataImport.h */,
+				925D57C5E9207A16CE1CC518A4058239 /* NSObject+MagicalDataImport.m */,
+				61A1F5B9DB9CD88475DC033019EBE333 /* NSPersistentStore+MagicalRecord.h */,
+				CCCE7F2CC7BF4985363287AB0EC342B5 /* NSPersistentStore+MagicalRecord.m */,
+				1E3D608A9A309AD0E271A2D12DAB234C /* NSPersistentStoreCoordinator+MagicalRecord.h */,
+				B7C77709C67F73C6D2CFDD66ADC50557 /* NSPersistentStoreCoordinator+MagicalRecord.m */,
+				F014AC6ACDE11E299C8695E50E179D5F /* NSRelationshipDescription+MagicalDataImport.h */,
+				9F42987EA4189E341B6F80C2433B0CB9 /* NSRelationshipDescription+MagicalDataImport.m */,
+				A2EB63F418285A13AA8259DCE2DB0FB8 /* NSString+MagicalDataImport.h */,
+				B3FEC580CB9DB8CBC7F9C0782FD96887 /* NSString+MagicalDataImport.m */,
+			);
+			name = Core;
+			sourceTree = "<group>";
+		};
+		4BA9E9535502E7A3EFAFB6BBA0F00F2C /* NSURLSession */ = {
+			isa = PBXGroup;
+			children = (
+				1C2C9BDF44D57B397B11B4F3D120CFCD /* AFHTTPSessionManager.h */,
+				F9A6E0A58403BE06ECE99E5C663D0687 /* AFHTTPSessionManager.m */,
+				EDE2F3142B91B21F465DC59F1F77BBCE /* AFURLSessionManager.h */,
+				824C823D8BD8A3E6236C27372E05730F /* AFURLSessionManager.m */,
+			);
+			name = NSURLSession;
+			sourceTree = "<group>";
+		};
+		5C9D87E09503C9035DAD720B81537484 /* OCMock */ = {
+			isa = PBXGroup;
+			children = (
+				50CDD9C04767CCE1C59EDF04BC652B3C /* NSInvocation+OCMAdditions.h */,
+				95C6066D8B4842A3F51C0E2C0F453A05 /* NSInvocation+OCMAdditions.m */,
+				3AA13163CDB289DD9F6629344F6A0D29 /* NSMethodSignature+OCMAdditions.h */,
+				56622DB3E9E0799109A747247BD82D59 /* NSMethodSignature+OCMAdditions.m */,
+				BD928FD8C27BE1528591ECC2F5B28170 /* NSNotificationCenter+OCMAdditions.h */,
+				57295D096C2F3EEC4A3A5A7F75C57C62 /* NSNotificationCenter+OCMAdditions.m */,
+				1B0E96B8575E3DF5CD42840FEFC3DDB1 /* NSObject+OCMAdditions.h */,
+				85718906C2409B7CC1BDB407A3AE6FEE /* NSObject+OCMAdditions.m */,
+				B0E643832DB8D5E5B2BD4A732C97FAB3 /* NSValue+OCMAdditions.h */,
+				FC26803E9430C8146CD720AACFC4EC1D /* NSValue+OCMAdditions.m */,
+				B5A5053A9B2004420D647317131782DC /* OCClassMockObject.h */,
+				8B6E745AFA9BA69C90A0357C78F54598 /* OCClassMockObject.m */,
+				DDAC7034B8DB128886CB52F72D2ECE02 /* OCMArg.h */,
+				6646C7EFAC69D63F0A038EDB4C9F14FB /* OCMArg.m */,
+				2728A53F6AC8BD924B8C8C4B40C10CB1 /* OCMArgAction.h */,
+				6A3FE05304508A22E681BC0AB6C4EB00 /* OCMArgAction.m */,
+				0C1C95CA960F54A3349BDDC024ABF373 /* OCMBlockArgCaller.h */,
+				7B177C994C8EEB1A679549D495BB4263 /* OCMBlockArgCaller.m */,
+				CFC947AE41CAF343C7DC539CB9A748DC /* OCMBlockCaller.h */,
+				C2438EA6362769750D2CBF6CDBD5C78E /* OCMBlockCaller.m */,
+				FBD2F7F6FCC9785FE88DFCCC25E5650A /* OCMBoxedReturnValueProvider.h */,
+				8AE1F485E4D28607ADD06354D63E8346 /* OCMBoxedReturnValueProvider.m */,
+				1E9491AEC94DF7DA3E2C768F4E0C6A6A /* OCMConstraint.h */,
+				31A08F1E0F6E2EC7717D39690EC5DA9E /* OCMConstraint.m */,
+				ABECCB759CC9801A28563E3C8F2309EC /* OCMExceptionReturnValueProvider.h */,
+				F5626F12A65223E1401EB07C12848D87 /* OCMExceptionReturnValueProvider.m */,
+				7C95CFFA66770C428B62E51CD97A1201 /* OCMExpectationRecorder.h */,
+				185FD3D2CF42B53D48B5C287ECB843C4 /* OCMExpectationRecorder.m */,
+				A23B9DC90C89699575AD678D2E548481 /* OCMFunctions.h */,
+				08DA7A16F7641A72096AD7AA79A71D0D /* OCMFunctions.m */,
+				9F438CC17B7C110989BA8721B88B5ED8 /* OCMFunctionsPrivate.h */,
+				4AC14A8BF3DA008D3F59875DD55C6062 /* OCMIndirectReturnValueProvider.h */,
+				30F9D5B3E64EF9EF5D822C04A4B31A59 /* OCMIndirectReturnValueProvider.m */,
+				0D46BAEDFFE842210532CA1B8777F60D /* OCMInvocationExpectation.h */,
+				0A8E07DCFAEEA436798A504156966BA6 /* OCMInvocationExpectation.m */,
+				B7F9AA309D89898D2CBA1E8382C95EDE /* OCMInvocationMatcher.h */,
+				E6E13D68F96809605F366062FB2B6912 /* OCMInvocationMatcher.m */,
+				75D0D03205237DE82273E2D31B20472F /* OCMInvocationStub.h */,
+				CC6BBE9A20A4EF9E2CF707C1C494C9D5 /* OCMInvocationStub.m */,
+				FC277CAE27ADBD2FEC95CB0F7FE5EFDE /* OCMLocation.h */,
+				6A00F00207F0B46E746F924CEC362B3E /* OCMLocation.m */,
+				F6D48B46617C9680FCCC0BF593BF9C8C /* OCMMacroState.h */,
+				D07652D9715192E3AD67543C28952C9C /* OCMMacroState.m */,
+				1E25A9D2B205B3BBB7ED9D7C575D58BC /* OCMNotificationPoster.h */,
+				F0D06F0C9180A9A2ECD0F45C73E234E6 /* OCMNotificationPoster.m */,
+				99C28D717932E4E772B0777B3E4A74DE /* OCMObserverRecorder.h */,
+				C05FA72A216E7C88E6D2C7D31D790E20 /* OCMObserverRecorder.m */,
+				6750AE84D8EF9701B7BDB2674088EB69 /* OCMock.h */,
+				884D5535BE1D67D6CFD83094BBD28D71 /* OCMockObject.h */,
+				00077C6F5E8C2541B22FB1A97A3524EF /* OCMockObject.m */,
+				FF901D748639E2347C5EAF80B4F488A0 /* OCMPassByRefSetter.h */,
+				9AE0AC6E0305ED99BEDA37D09BE2FBB3 /* OCMPassByRefSetter.m */,
+				5948EC17B3DE29B31F6565718B544716 /* OCMRealObjectForwarder.h */,
+				8BBE00024DCE79FE38EB0B9801942DE5 /* OCMRealObjectForwarder.m */,
+				3D604D4AD78AC0D2751D2FA615730166 /* OCMRecorder.h */,
+				D0ABB3AD9D179EE124B4700EA7837833 /* OCMRecorder.m */,
+				7CB31DA80504F572474E97CDBCA6C877 /* OCMReturnValueProvider.h */,
+				78BCD37EAC925CBF4B7A513B7F70C67E /* OCMReturnValueProvider.m */,
+				2347F59DCB111C983F6B631A89E474E4 /* OCMStubRecorder.h */,
+				A361B93EC71F797D644728C2438D3BA7 /* OCMStubRecorder.m */,
+				BD67D06FDA623266636037B6D17BF73A /* OCMVerifier.h */,
+				9EE2569EFE409B9DE925EE016F8DE545 /* OCMVerifier.m */,
+				EA15521CF59C3B81F7080E6BDA401D18 /* OCObserverMockObject.h */,
+				993A75D14F7EA5B46A59601EA8E15614 /* OCObserverMockObject.m */,
+				B5F601577D264AA5AC965D8248C5BE39 /* OCPartialMockObject.h */,
+				30F8BDFE6DAC0B54B048B1CDD993E420 /* OCPartialMockObject.m */,
+				4C732954268B17A6CC8F9F6C1525EA4C /* OCProtocolMockObject.h */,
+				D1666F3ECA859D7FA1C6D5D3CD173565 /* OCProtocolMockObject.m */,
+				34102017F7F5BCBEAB56667795B66431 /* Support Files */,
+			);
+			name = OCMock;
+			path = OCMock;
+			sourceTree = "<group>";
+		};
+		5E63725018D63279ECA32E3AAAFBB82C /* UIKit */ = {
+			isa = PBXGroup;
+			children = (
+				889A14F8472D1A2D2B646D65F76BE741 /* AFAutoPurgingImageCache.h */,
+				EB75EDFE07162EE95D2CF50A4DFC7181 /* AFAutoPurgingImageCache.m */,
+				A51D7008754AA217CBA2E7CEDBCB692C /* AFImageDownloader.h */,
+				64F924D5B5132CF29249C01E4EC0315C /* AFImageDownloader.m */,
+				70C33FB893ACDE1BB7725F53FC92141A /* AFNetworkActivityIndicatorManager.h */,
+				1E039598AE5AAF7CD611E1F7726EE63F /* AFNetworkActivityIndicatorManager.m */,
+				D8B312935EC7CE220F0110E01987B384 /* UIActivityIndicatorView+AFNetworking.h */,
+				A5FA38F06DD677432E3CE7F7FE06E07A /* UIActivityIndicatorView+AFNetworking.m */,
+				40AF9F8402C6B9CDDEC967C13ADE171F /* UIButton+AFNetworking.h */,
+				56B54F31B2D2FE2936332BD77F006127 /* UIButton+AFNetworking.m */,
+				6FF3FF523C745FE6C438245811F7F5CF /* UIImage+AFNetworking.h */,
+				E2D5432106EF864168C210F3DD0B5E24 /* UIImageView+AFNetworking.h */,
+				6EBD0D4E9504EE443B82219CA9398C6C /* UIImageView+AFNetworking.m */,
+				A478513071474159EE3CD5BEB257AF1E /* UIKit+AFNetworking.h */,
+				13A6A95C8C6CAEA09AFCABB0F05A90A6 /* UIProgressView+AFNetworking.h */,
+				4689BC84B5AB5473634B02C72337E220 /* UIProgressView+AFNetworking.m */,
+				91CD241464DEA42E8802C22E861CA059 /* UIRefreshControl+AFNetworking.h */,
+				E828DDE457548F4C592DB1D4532AA8F2 /* UIRefreshControl+AFNetworking.m */,
+				1B17A17F4ACC665F5B79F8737DFFE3E0 /* UIWebView+AFNetworking.h */,
+				5AA78299B42362D5D5D5B813F92B0C42 /* UIWebView+AFNetworking.m */,
+			);
+			name = UIKit;
+			sourceTree = "<group>";
+		};
+		5ECEF5BA473BEC012CF1ACA951A4B2EC /* common */ = {
+			isa = PBXGroup;
+			children = (
+				DBF5798C637F602D5777E3148FFCDDC3 /* sqlite3.c */,
+				EAFD8478DA6C9C8C35FA4FD4E7A73405 /* sqlite3.h */,
+			);
+			name = common;
+			sourceTree = "<group>";
+		};
+		69723EE46F4700A1103F5B3217D4B95D /* Pods-CIApplianceTests */ = {
+			isa = PBXGroup;
+			children = (
+				A8A2A1358978C8981E6D7110DDB77BBB /* Pods-CIApplianceTests-acknowledgements.markdown */,
+				1AEF69638E6B7332577290BAD2E40EA4 /* Pods-CIApplianceTests-acknowledgements.plist */,
+				718A00A8F1F4B8EA5D9F0AA1DAB03B9C /* Pods-CIApplianceTests-dummy.m */,
+				C33A79958976CDAECA8213C53C2C9383 /* Pods-CIApplianceTests-frameworks.sh */,
+				292F845B5CB658ED4898145F6E8501C0 /* Pods-CIApplianceTests-resources.sh */,
+				163030394388FF96BF71D45CB0B27AF6 /* Pods-CIApplianceTests.adhoc.xcconfig */,
+				177DEE548228C9B4AD9BE734219B3A7C /* Pods-CIApplianceTests.debug.xcconfig */,
+				B6FA9C98B1E53FE145831BE035CA755B /* Pods-CIApplianceTests.release.xcconfig */,
+			);
+			name = "Pods-CIApplianceTests";
+			path = "Target Support Files/Pods-CIApplianceTests";
+			sourceTree = "<group>";
+		};
+		783D438C2B573C52D18A9331C7987DD0 /* AFNetworking */ = {
+			isa = PBXGroup;
+			children = (
+				11A3EFFACBE4B181209B941AB4A4471E /* AFNetworking.h */,
+				4BA9E9535502E7A3EFAFB6BBA0F00F2C /* NSURLSession */,
+				C86D3CCF59EFC1CFC5DF0258B8163BAB /* Reachability */,
+				274E83551A2F43B6A59CC6726788BDD5 /* Security */,
+				D7DF0AAF921A17EC8DF446D432AFC6AD /* Serialization */,
+				A983C5B02967B1FF94F2B6D752F53837 /* Support Files */,
+				5E63725018D63279ECA32E3AAAFBB82C /* UIKit */,
+			);
+			name = AFNetworking;
+			path = AFNetworking;
+			sourceTree = "<group>";
+		};
+		79493654CC508C7A3134BF6A9CF8AAB7 /* Pods-CIAppliance */ = {
+			isa = PBXGroup;
+			children = (
+				A3A9E89BFD4C4095EA2F994854081343 /* Pods-CIAppliance-acknowledgements.markdown */,
+				FAA5F65A9C5D1211B9D2B28311EF20C0 /* Pods-CIAppliance-acknowledgements.plist */,
+				4B8FBCCA44D92FBB08E7A434666B034C /* Pods-CIAppliance-dummy.m */,
+				E91B8A879075679D23EF1467223C0D76 /* Pods-CIAppliance-frameworks.sh */,
+				DC54AEA3BBC92627C903D700F02D0FD8 /* Pods-CIAppliance-resources.sh */,
+				943322A37D88225EB441C365CFB4B7F0 /* Pods-CIAppliance.adhoc.xcconfig */,
+				76F97FFA814A19BB804B239FC4D7B1C1 /* Pods-CIAppliance.debug.xcconfig */,
+				81888D0C816BEC8166CA56E3242AF6C2 /* Pods-CIAppliance.release.xcconfig */,
+			);
+			name = "Pods-CIAppliance";
+			path = "Target Support Files/Pods-CIAppliance";
+			sourceTree = "<group>";
+		};
+		7DB346D0F39D3F0E887471402A8071AB = {
+			isa = PBXGroup;
+			children = (
+				93A4A3777CF96A4AAC1D13BA6DCCEA73 /* Podfile */,
+				0F75DF6C7C5F002280EC53F48E80B587 /* Frameworks */,
+				E6C54CB03A59621D2310106ABD3C604A /* Pods */,
+				A5F1F95CB5F157FA5EF39E0BF1ED0AA9 /* Products */,
+				FBDAE850031C3FDF9305C9B132A5D0C4 /* Targets Support Files */,
+			);
+			sourceTree = "<group>";
+		};
+		86DFA9E73725CBA741A01CF46461760F /* Crashlytics */ = {
+			isa = PBXGroup;
+			children = (
+				C0B1E597B56408AC2AAE4176C41D9917 /* ANSCompatibility.h */,
+				4379F4B68CECF265B4C90EEA50637CF0 /* Answers.h */,
+				FF93A12D95CB9DC6C5C0E0EB433D06E5 /* CLSAttributes.h */,
+				17B67F66B1A857FCB5A019E13C254D7E /* CLSLogging.h */,
+				D93466AFDE13ADA4DA7636A1F409F4C8 /* CLSReport.h */,
+				F3785D89E3EE7C15EA6C0254FAB6CD22 /* CLSStackFrame.h */,
+				18D91CFB8F5270DBE713953AC5E5088E /* Crashlytics.h */,
+				D32B690D001414A42405EE5A96ECC482 /* Frameworks */,
+			);
+			name = Crashlytics;
+			path = Crashlytics;
+			sourceTree = "<group>";
+		};
+		912A334533C75155FD1B81740B226B1D /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				424E613C2716629F05EEB74FFD49D00E /* SSKeychain.bundle */,
+			);
+			name = Resources;
+			sourceTree = "<group>";
+		};
+		9417B800B4F89404998C2FF60ED312B5 /* Fabric */ = {
+			isa = PBXGroup;
+			children = (
+				7069658EFBE67799D11F89548D3E93A2 /* FABAttributes.h */,
+				262183C63E78BDE18E9D6BED1C2435FD /* Fabric.h */,
+				11E81882635370B14FCE5D832FADF110 /* Frameworks */,
+			);
+			name = Fabric;
+			path = Fabric;
+			sourceTree = "<group>";
+		};
+		A5F1F95CB5F157FA5EF39E0BF1ED0AA9 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				F2E5762E69C01213D682BFC86799443D /* libAFNetworking.a */,
+				C8A265AC9D89A13AB050C27ACB0E764E /* libLinqToObjectiveC.a */,
+				0130D507A460C7CA04ED45006FEC48E8 /* libMagicalRecord.a */,
+				162C1316CE53023AC99675A9CDBBE96B /* libOCMock.a */,
+				180565BD4BF7EBD346CFEC4C6FD6F569 /* libPods-CIAppliance.a */,
+				4C23BDA9B8472B8CA3E24184C7FB7CE0 /* libPods-CIApplianceTests.a */,
+				4A0B5F704BA6A892C756CDCA25DA6C05 /* libSQLCipher.a */,
+				A810F144A3999C617D459650293867E3 /* libSSKeychain.a */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		A983C5B02967B1FF94F2B6D752F53837 /* Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				9AB1A66D4F76A5EA32E9236224C12B8F /* AFNetworking.xcconfig */,
+				29381E0BE306596A4D9A631DF8AC498B /* AFNetworking-dummy.m */,
+				5F929318763E239E10663DD4689D5713 /* AFNetworking-prefix.pch */,
+			);
+			name = "Support Files";
+			path = "../Target Support Files/AFNetworking";
+			sourceTree = "<group>";
+		};
+		B368231C9E466E6527B2F785EB75B269 /* iOS */ = {
+			isa = PBXGroup;
+			children = (
+				14B896212D558D43FAD18A7D2B573AD4 /* CoreData.framework */,
+				6FC3D48B1C34F3B351EBD95DF2B64F05 /* CoreGraphics.framework */,
+				3A4BCA051F6F2ECA16F941230C76AC1D /* Foundation.framework */,
+				174F5FCBD4A7C475D399E597C8FB7824 /* MobileCoreServices.framework */,
+				F57506B2A2762451A9C2E076B8ADBE8E /* Security.framework */,
+				94940D904BD39047CF0E010C75B1650F /* SystemConfiguration.framework */,
+			);
+			name = iOS;
+			sourceTree = "<group>";
+		};
+		C60B85F7E0DADAD07927AB2FA374C2E5 /* Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				2BBB232CB43A469B594FF14A59B3109E /* SQLCipher.xcconfig */,
+				89E0CFE9ADC3BB5859E986DD459C172A /* SQLCipher-dummy.m */,
+				9FBA1A3CD7C916766A4BA90164F415A9 /* SQLCipher-prefix.pch */,
+			);
+			name = "Support Files";
+			path = "../Target Support Files/SQLCipher";
+			sourceTree = "<group>";
+		};
+		C86D3CCF59EFC1CFC5DF0258B8163BAB /* Reachability */ = {
+			isa = PBXGroup;
+			children = (
+				3FC77B10D0F5FCC9B80A447A24D9673B /* AFNetworkReachabilityManager.h */,
+				8148EDFE95686638947B6D2BE7436121 /* AFNetworkReachabilityManager.m */,
+			);
+			name = Reachability;
+			sourceTree = "<group>";
+		};
+		D32B690D001414A42405EE5A96ECC482 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				038A970D02B8361BA48743970FFE5CE8 /* Crashlytics.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		D4532482148AE516F8FD03F6131BFE5D /* MagicalRecord */ = {
+			isa = PBXGroup;
+			children = (
+				3EA55623799B292C796F9BABEA7034C7 /* Core */,
+				E8E115C935D1583959CEE6A981A46388 /* Support Files */,
+			);
+			name = MagicalRecord;
+			path = MagicalRecord;
+			sourceTree = "<group>";
+		};
+		D7DF0AAF921A17EC8DF446D432AFC6AD /* Serialization */ = {
+			isa = PBXGroup;
+			children = (
+				B1BBBADB3D4EB15437070AB8F5BFA8CE /* AFURLRequestSerialization.h */,
+				A6D29D17E847A8268D3BBB956CDBC9FD /* AFURLRequestSerialization.m */,
+				76EE331B5363A01AAFE11E1BDBE03E13 /* AFURLResponseSerialization.h */,
+				8298809BCE2D1C205571A6DCC1C224A3 /* AFURLResponseSerialization.m */,
+			);
+			name = Serialization;
+			sourceTree = "<group>";
+		};
+		E6C54CB03A59621D2310106ABD3C604A /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				783D438C2B573C52D18A9331C7987DD0 /* AFNetworking */,
+				86DFA9E73725CBA741A01CF46461760F /* Crashlytics */,
+				9417B800B4F89404998C2FF60ED312B5 /* Fabric */,
+				F40B9AE640C0605E98E6BE2BB9017595 /* LinqToObjectiveC */,
+				D4532482148AE516F8FD03F6131BFE5D /* MagicalRecord */,
+				5C9D87E09503C9035DAD720B81537484 /* OCMock */,
+				3C740AFD3606630A553E88C2F4233441 /* SQLCipher */,
+				F21E1FD109CA17B83A837F9E9BC798D2 /* SSKeychain */,
+			);
+			name = Pods;
+			sourceTree = "<group>";
+		};
+		E8E115C935D1583959CEE6A981A46388 /* Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				BF044E075387DBFBE117D742DFF798E1 /* MagicalRecord.xcconfig */,
+				002A5AAEA4F66FA3AE657DE13709F128 /* MagicalRecord-dummy.m */,
+				9756FE8C6B7D7AA9444B7B4B16F88690 /* MagicalRecord-prefix.pch */,
+			);
+			name = "Support Files";
+			path = "../Target Support Files/MagicalRecord";
+			sourceTree = "<group>";
+		};
+		F21E1FD109CA17B83A837F9E9BC798D2 /* SSKeychain */ = {
+			isa = PBXGroup;
+			children = (
+				3279970648C2B2FF1FC89E29FFE6499C /* SSKeychain.h */,
+				5CCA93DC203FB11EAFC50829B569C72A /* SSKeychain.m */,
+				43BBDF012E81262979A431B467E6FCBA /* SSKeychainQuery.h */,
+				A52ED350B01E010665667F60DB9AB81D /* SSKeychainQuery.m */,
+				912A334533C75155FD1B81740B226B1D /* Resources */,
+				211D55D1E303B8A3E37FFCFB1BDEB54E /* Support Files */,
+			);
+			name = SSKeychain;
+			path = SSKeychain;
+			sourceTree = "<group>";
+		};
+		F40B9AE640C0605E98E6BE2BB9017595 /* LinqToObjectiveC */ = {
+			isa = PBXGroup;
+			children = (
+				EF8C75BCE44D374D37FD954201025DB7 /* LinqToObjectiveC.h */,
+				CF0BE32B17A4F6894D954DF3DC7EDF9D /* NSArray+LinqExtensions.h */,
+				13CF0A70F272D79106FE07D1B10E3FE2 /* NSArray+LinqExtensions.m */,
+				E1CBDBCDD52838B24D682517BC1A8146 /* NSDictionary+LinqExtensions.h */,
+				07BA06F79763A7C296CE0D4893264C12 /* NSDictionary+LinqExtensions.m */,
+				12F2B915A39CF009487608AE9DA2381F /* Support Files */,
+			);
+			name = LinqToObjectiveC;
+			path = LinqToObjectiveC;
+			sourceTree = "<group>";
+		};
+		FBDAE850031C3FDF9305C9B132A5D0C4 /* Targets Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				79493654CC508C7A3134BF6A9CF8AAB7 /* Pods-CIAppliance */,
+				69723EE46F4700A1103F5B3217D4B95D /* Pods-CIApplianceTests */,
+			);
+			name = "Targets Support Files";
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXHeadersBuildPhase section */
+		219BCCA00F41BFE0FD839BA24A673190 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1CF19E1349DDA42E48F1859935AE64CD /* NSInvocation+OCMAdditions.h in Headers */,
+				2C857328E10C80326F721D40D12525FC /* NSMethodSignature+OCMAdditions.h in Headers */,
+				0315EF1157446EEF6CD1B1AB3F6901F5 /* NSNotificationCenter+OCMAdditions.h in Headers */,
+				E7172492B9FED23AE7C58B37D1607A25 /* NSObject+OCMAdditions.h in Headers */,
+				C3D5372D4416071DE292F764F7AC2009 /* NSValue+OCMAdditions.h in Headers */,
+				1E77F5D6D5D2648167D2D95A975D066F /* OCClassMockObject.h in Headers */,
+				092B0E79F7B4BFF553C816EEDC1B1A79 /* OCMArg.h in Headers */,
+				9BB6CDCFAAE483C434BBBA088D7A4F41 /* OCMArgAction.h in Headers */,
+				D141FC253F29198CBBA5299BCB31159C /* OCMBlockArgCaller.h in Headers */,
+				4E8CA79A420615AC4E4766729E365474 /* OCMBlockCaller.h in Headers */,
+				EC646855C51138641A0931BB8BB17AC4 /* OCMBoxedReturnValueProvider.h in Headers */,
+				A0F86F6E0E1C8BBF526BAD5BE0824C21 /* OCMConstraint.h in Headers */,
+				22D248FB2D9A07079BE81C55FBC34FCF /* OCMExceptionReturnValueProvider.h in Headers */,
+				2916CD6DE834A21EE865E3E8DFE2A2ED /* OCMExpectationRecorder.h in Headers */,
+				A8EC18F2D83F61FD12E699D0AB761B30 /* OCMFunctions.h in Headers */,
+				BA0F5E00A3246D35D209BCF934DF4394 /* OCMFunctionsPrivate.h in Headers */,
+				E3660D757BAD30234544F49D44467ABF /* OCMIndirectReturnValueProvider.h in Headers */,
+				0523DB9BCD89E03D0A7A6837D17DFAC6 /* OCMInvocationExpectation.h in Headers */,
+				7672F823B5375F5F844A82369087F8F9 /* OCMInvocationMatcher.h in Headers */,
+				EDDA566D3135943EA235A91C6EAF945C /* OCMInvocationStub.h in Headers */,
+				D4B6DEE24B61DCE78E653E9CD3442D66 /* OCMLocation.h in Headers */,
+				62EC7C6924FB95C9FB24EF2C417730AD /* OCMMacroState.h in Headers */,
+				22DE39F7CD3877C3CA834363BFD1AC9D /* OCMNotificationPoster.h in Headers */,
+				292983EAC417E3508841686E38AC6576 /* OCMObserverRecorder.h in Headers */,
+				BF215046CCDCFA58B6E862DEA58AA8B6 /* OCMock.h in Headers */,
+				1EED14C0B17C786D37DA44B85C26B4C6 /* OCMockObject.h in Headers */,
+				78D55A5B7F83A1142D6E898DD32DC5CE /* OCMPassByRefSetter.h in Headers */,
+				3A74492ABAEA7A9B19E208E98E1F2B71 /* OCMRealObjectForwarder.h in Headers */,
+				C7CA30A4B06C29EE600F19D65D91CB61 /* OCMRecorder.h in Headers */,
+				FFBCAF0FFA2DB9E7F729C3E3A401DAF0 /* OCMReturnValueProvider.h in Headers */,
+				8751C62F0A88A61CBDD593762206AB26 /* OCMStubRecorder.h in Headers */,
+				DFFD71B4EFFFC84286C967F6E293831D /* OCMVerifier.h in Headers */,
+				B4C705880843699C06060B2A77BEE7F0 /* OCObserverMockObject.h in Headers */,
+				E5B44F0102D6C5E2395C52BD7DEBD025 /* OCPartialMockObject.h in Headers */,
+				67933AD7C66B0EE2C3861BD8E1B55895 /* OCProtocolMockObject.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		2B65A316134FF38B6783EA69DD2FFDA6 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DCFF82DB96A31CD7AE2CBED59410D427 /* SSKeychain.h in Headers */,
+				56C28F99C0A3A3DA49372B7376FFFFAD /* SSKeychainQuery.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5F59E4132A5340BC93A188525D08B706 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4C7778A6031D25FCF43F6319F8C96A1D /* AFAutoPurgingImageCache.h in Headers */,
+				54BC691789FFB38DC7625ABB99FC7ABD /* AFHTTPSessionManager.h in Headers */,
+				4F73F6D53BB3435E647273A0F95F8254 /* AFImageDownloader.h in Headers */,
+				C50EB06D90DE83478382E13178D21FD1 /* AFNetworkActivityIndicatorManager.h in Headers */,
+				34496CB20FCA6BCA714BE911CB8D0FC1 /* AFNetworking.h in Headers */,
+				361117FED6D87DA8A4B652B75AD87CCB /* AFNetworkReachabilityManager.h in Headers */,
+				98B6E9138FD13BBD9BA7E58B975CAAEE /* AFSecurityPolicy.h in Headers */,
+				00BEA7792391C4A06401B2FAF62277D6 /* AFURLRequestSerialization.h in Headers */,
+				A64BB3EBC17D4FA9D9BB9C6647955432 /* AFURLResponseSerialization.h in Headers */,
+				0153EDE25EB67B4B94B181D88537DABC /* AFURLSessionManager.h in Headers */,
+				B09EBC8D849938169B7254B215033C6B /* UIActivityIndicatorView+AFNetworking.h in Headers */,
+				65894E1184146935B534FDFEE6441EF9 /* UIButton+AFNetworking.h in Headers */,
+				7E8C5C92F6BF3750D7A6B1C4242EE036 /* UIImage+AFNetworking.h in Headers */,
+				1873F5AAA6988866216DF70DD6364D61 /* UIImageView+AFNetworking.h in Headers */,
+				90B03DFFC597AE11FC7640CDC29668DA /* UIKit+AFNetworking.h in Headers */,
+				CC0E7BD14628859C84AC4D3456C10AA0 /* UIProgressView+AFNetworking.h in Headers */,
+				DCE92401D12681170666C80E94C38005 /* UIRefreshControl+AFNetworking.h in Headers */,
+				ADA9F207530E4D18BDF42E7F70600F21 /* UIWebView+AFNetworking.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		68306AE125E124BBC24B41AE39A9A7D1 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3F203A89D9CFB192AD60AFFAA1C95BAF /* sqlite3.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7D72D341489FD38815A2859FB31E3860 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				59B29E09B08865334B990756B18EEFAF /* LinqToObjectiveC.h in Headers */,
+				3C8F96403A49055D2A9001927DC28D39 /* NSArray+LinqExtensions.h in Headers */,
+				F30059744025DB93F5727399EC11F8CC /* NSDictionary+LinqExtensions.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8B2529DB8C49FCD5EBDC519E0BC9F0F9 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				37B4C67A5944CA266DF27717D561FB83 /* MagicalImportFunctions.h in Headers */,
+				10FB15FA734D7E2833F025E2FAC39F7B /* MagicalRecord+Actions.h in Headers */,
+				618CB9E7A91FACFEAA623920F393AF86 /* MagicalRecord+ErrorHandling.h in Headers */,
+				D8D11E4FB597C3ECA37EFB248097AAF9 /* MagicalRecord+iCloud.h in Headers */,
+				F66F9E273671FD8C0B4FBB9222CCCADD /* MagicalRecord+Options.h in Headers */,
+				4D0F305C1B1F7B2F6E69766F0017E4A2 /* MagicalRecord+Setup.h in Headers */,
+				ED6D98BA53A2ABCEED32D8A597448326 /* MagicalRecord+ShorthandMethods.h in Headers */,
+				25D14A3BD22EDBC8CFEF8D03B90E5D90 /* MagicalRecord.h in Headers */,
+				4C779D18BE43128220FEDA28BCF07F77 /* MagicalRecordDeprecationMacros.h in Headers */,
+				707A9583179C2F844F206CB7E8975870 /* MagicalRecordInternal.h in Headers */,
+				F9928BDCAE9F8A7D86777EFBE3D808EC /* MagicalRecordLogging.h in Headers */,
+				99878AE1B6210E4E461AEDB20EDF0F8B /* MagicalRecordXcode7CompatibilityMacros.h in Headers */,
+				C178956D1B0F7A127D235DF85ED32E27 /* NSAttributeDescription+MagicalDataImport.h in Headers */,
+				E8A6C6430B4E1FF3285EDC5CEEC17A02 /* NSEntityDescription+MagicalDataImport.h in Headers */,
+				B353473A71E8F171681D2AD610990958 /* NSManagedObject+MagicalAggregation.h in Headers */,
+				CE6CCEC991C494EF1DFFBF73A99E3E98 /* NSManagedObject+MagicalDataImport.h in Headers */,
+				FD6DC8116C0E1000AFC641303921F892 /* NSManagedObject+MagicalFinders.h in Headers */,
+				9738B91249D9E7F7E2436ABB86CD81F3 /* NSManagedObject+MagicalRecord.h in Headers */,
+				8FF8990B94ED454A4EBECEF553FA2866 /* NSManagedObject+MagicalRequests.h in Headers */,
+				3FB0A872CE8079E035A040E656C3454C /* NSManagedObjectContext+MagicalChainSave.h in Headers */,
+				C763A3196BF9E464C56D217F881E137F /* NSManagedObjectContext+MagicalObserving.h in Headers */,
+				3EBAB06C355216E969792D37230CE187 /* NSManagedObjectContext+MagicalRecord.h in Headers */,
+				C0810A92061A3AF329743BE41A6FD248 /* NSManagedObjectContext+MagicalSaves.h in Headers */,
+				A862794AF4A60EE3F3B6B5EFF903768A /* NSManagedObjectContext+MagicalThreading.h in Headers */,
+				26DA6E6DB9348F11948DB69056E7022D /* NSManagedObjectModel+MagicalRecord.h in Headers */,
+				C8C6F7F9CA18487911EE237931134878 /* NSNumber+MagicalDataImport.h in Headers */,
+				EBD07C6A3F5C28B6D48837B33ED43536 /* NSObject+MagicalDataImport.h in Headers */,
+				8114F2A95AF735DDF8AAD1E6702E7DA3 /* NSPersistentStore+MagicalRecord.h in Headers */,
+				259E46DC73D5D6D4CB53FD4A2A75AB8A /* NSPersistentStoreCoordinator+MagicalRecord.h in Headers */,
+				2A7DF21B5D51743FED8A7AD4B977B357 /* NSRelationshipDescription+MagicalDataImport.h in Headers */,
+				075F5F09D614746513DA64F9F7E2075B /* NSString+MagicalDataImport.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXHeadersBuildPhase section */
+
+/* Begin PBXNativeTarget section */
+		0E41AEB3FFA53A22A368CADF7C822725 /* Pods-CIAppliance */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 6BB18061ADE7861666C278D1E6368C26 /* Build configuration list for PBXNativeTarget "Pods-CIAppliance" */;
+			buildPhases = (
+				38E5B6A6A429CF3A969D60E7D86FC640 /* Sources */,
+				429FCC2CF198AC3F69B9463B4A44F510 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				AE549CA219AEF57E7DD830449A3B3187 /* PBXTargetDependency */,
+				390FE275A9B7C9403EF8D3ED2DB6E7B0 /* PBXTargetDependency */,
+				FB095CD4CB46447FDA55C45AFF4034C3 /* PBXTargetDependency */,
+				04A470A65C3680DC84C24A552F0BA663 /* PBXTargetDependency */,
+				0C27CE390046E2246D3B88D0C8E87959 /* PBXTargetDependency */,
+			);
+			name = "Pods-CIAppliance";
+			productName = "Pods-CIAppliance";
+			productReference = 180565BD4BF7EBD346CFEC4C6FD6F569 /* libPods-CIAppliance.a */;
+			productType = "com.apple.product-type.library.static";
+		};
+		2C3023DA4B444C7E06564E3BA6E7143E /* OCMock */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 562806D4958963F964A65C6EAA5A67C8 /* Build configuration list for PBXNativeTarget "OCMock" */;
+			buildPhases = (
+				FCC42A87BD81F08386CA82BC3889117D /* Sources */,
+				E2B8B6D1CA88CB29E2B2C925945164FA /* Frameworks */,
+				219BCCA00F41BFE0FD839BA24A673190 /* Headers */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = OCMock;
+			productName = OCMock;
+			productReference = 162C1316CE53023AC99675A9CDBBE96B /* libOCMock.a */;
+			productType = "com.apple.product-type.library.static";
+		};
+		32DEF64546320E2C35950D1553E9DF99 /* AFNetworking */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = FD52DAB20B75B72051B0B82DDC78D4A6 /* Build configuration list for PBXNativeTarget "AFNetworking" */;
+			buildPhases = (
+				6D11F32D4EEFEB44016AA8D7AFEB4480 /* Sources */,
+				874D759C21239FA43B57B8DE195ACFD5 /* Frameworks */,
+				5F59E4132A5340BC93A188525D08B706 /* Headers */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = AFNetworking;
+			productName = AFNetworking;
+			productReference = F2E5762E69C01213D682BFC86799443D /* libAFNetworking.a */;
+			productType = "com.apple.product-type.library.static";
+		};
+		46EC76333025C4B238706DE56BABA1B5 /* SQLCipher */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 63A6A296B92DBD7F06D7EA69DBD53850 /* Build configuration list for PBXNativeTarget "SQLCipher" */;
+			buildPhases = (
+				89DE8BD4417E57447B973F10A42171D3 /* Sources */,
+				7ADD6BF9F249561F3578E5E8A789717A /* Frameworks */,
+				68306AE125E124BBC24B41AE39A9A7D1 /* Headers */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = SQLCipher;
+			productName = SQLCipher;
+			productReference = 4A0B5F704BA6A892C756CDCA25DA6C05 /* libSQLCipher.a */;
+			productType = "com.apple.product-type.library.static";
+		};
+		5634861ED4E901656A8ADDFA43AD20AE /* Pods-CIApplianceTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 413BE41749E5B2758B6C4D5424A14B61 /* Build configuration list for PBXNativeTarget "Pods-CIApplianceTests" */;
+			buildPhases = (
+				A0F0988DAC66F9C968962FD0F380A53D /* Sources */,
+				27E59DA282A8029032586A4328EF44C2 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				4282CC4D1A2ABDA5EA705F9C75F8B688 /* PBXTargetDependency */,
+				FAB38E88C679025C82F32F0AE2BC55A9 /* PBXTargetDependency */,
+			);
+			name = "Pods-CIApplianceTests";
+			productName = "Pods-CIApplianceTests";
+			productReference = 4C23BDA9B8472B8CA3E24184C7FB7CE0 /* libPods-CIApplianceTests.a */;
+			productType = "com.apple.product-type.library.static";
+		};
+		8506D1FD18037D77532036763F81DA87 /* LinqToObjectiveC */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 3CC555B86027299D4571EFEF948C949C /* Build configuration list for PBXNativeTarget "LinqToObjectiveC" */;
+			buildPhases = (
+				E0BDE2D1699AB16B7E8B0F1D71559D74 /* Sources */,
+				C4942229E5563F1F3B1C801674231336 /* Frameworks */,
+				7D72D341489FD38815A2859FB31E3860 /* Headers */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = LinqToObjectiveC;
+			productName = LinqToObjectiveC;
+			productReference = C8A265AC9D89A13AB050C27ACB0E764E /* libLinqToObjectiveC.a */;
+			productType = "com.apple.product-type.library.static";
+		};
+		963AC6DFF0BA417AB25E426A4D4AA065 /* SSKeychain */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F83D23564EDECB909A625B67824A8808 /* Build configuration list for PBXNativeTarget "SSKeychain" */;
+			buildPhases = (
+				EE37C72F45BA6DAE9ED7EF1E0F710806 /* Sources */,
+				59F6352EB2558F1EC516FEC0116A4622 /* Frameworks */,
+				2B65A316134FF38B6783EA69DD2FFDA6 /* Headers */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = SSKeychain;
+			productName = SSKeychain;
+			productReference = A810F144A3999C617D459650293867E3 /* libSSKeychain.a */;
+			productType = "com.apple.product-type.library.static";
+		};
+		C1F93BB4396269FD38B3E7A331289782 /* MagicalRecord */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D521C385A2E1B7B5A2F4E638EACD992A /* Build configuration list for PBXNativeTarget "MagicalRecord" */;
+			buildPhases = (
+				B30DA5BE4843A293A81A5D55E264C034 /* Sources */,
+				8A0EF8FBBEF30C89A77EFCEE9D505BD2 /* Frameworks */,
+				8B2529DB8C49FCD5EBDC519E0BC9F0F9 /* Headers */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = MagicalRecord;
+			productName = MagicalRecord;
+			productReference = 0130D507A460C7CA04ED45006FEC48E8 /* libMagicalRecord.a */;
+			productType = "com.apple.product-type.library.static";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		D41D8CD98F00B204E9800998ECF8427E /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 0830;
+				LastUpgradeCheck = 0700;
+			};
+			buildConfigurationList = 2D8E8EC45A3A1A1D94AE762CB5028504 /* Build configuration list for PBXProject "Pods" */;
+			compatibilityVersion = "Xcode 3.2";
+			developmentRegion = English;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+			);
+			mainGroup = 7DB346D0F39D3F0E887471402A8071AB;
+			productRefGroup = A5F1F95CB5F157FA5EF39E0BF1ED0AA9 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				32DEF64546320E2C35950D1553E9DF99 /* AFNetworking */,
+				8506D1FD18037D77532036763F81DA87 /* LinqToObjectiveC */,
+				C1F93BB4396269FD38B3E7A331289782 /* MagicalRecord */,
+				2C3023DA4B444C7E06564E3BA6E7143E /* OCMock */,
+				0E41AEB3FFA53A22A368CADF7C822725 /* Pods-CIAppliance */,
+				5634861ED4E901656A8ADDFA43AD20AE /* Pods-CIApplianceTests */,
+				46EC76333025C4B238706DE56BABA1B5 /* SQLCipher */,
+				963AC6DFF0BA417AB25E426A4D4AA065 /* SSKeychain */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		38E5B6A6A429CF3A969D60E7D86FC640 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5C4588739C69DB8C1F45CCF43BE92658 /* Pods-CIAppliance-dummy.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6D11F32D4EEFEB44016AA8D7AFEB4480 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E8DD920DE316F5E83F7060C1D6B98B36 /* AFAutoPurgingImageCache.m in Sources */,
+				806ED0A9F6FC2C735344BA0B7E077815 /* AFHTTPSessionManager.m in Sources */,
+				F38418C7495C628811F7E32FBCE9E0AA /* AFImageDownloader.m in Sources */,
+				87DA3101C698975554AF745756F62A71 /* AFNetworkActivityIndicatorManager.m in Sources */,
+				6A90FE733882EB160C879295EBAE9A0E /* AFNetworking-dummy.m in Sources */,
+				66A0C65515A94299D66F870CB622A97F /* AFNetworkReachabilityManager.m in Sources */,
+				E2CEB12E8B3E68BD3C05D113205E5A31 /* AFSecurityPolicy.m in Sources */,
+				90D2883519848A9F495DA430B446912F /* AFURLRequestSerialization.m in Sources */,
+				23F8700E2D9CCD66DAFE45D967B7C421 /* AFURLResponseSerialization.m in Sources */,
+				69B56771B3542F56EC9B249E1B3D5BA2 /* AFURLSessionManager.m in Sources */,
+				E6A4DBB97ED6695DDBE2B0113127B80E /* UIActivityIndicatorView+AFNetworking.m in Sources */,
+				37F0C1F9D24B6C4250640A3305B3FEFD /* UIButton+AFNetworking.m in Sources */,
+				3CEE1DBFF7E314B4E931AA8B44C6767B /* UIImageView+AFNetworking.m in Sources */,
+				90994CE34A094E1EE92834118158174D /* UIProgressView+AFNetworking.m in Sources */,
+				D3CFAE7F67C868F231797AC198398183 /* UIRefreshControl+AFNetworking.m in Sources */,
+				754D7C851288E0EFAD7E65BD98EC74B0 /* UIWebView+AFNetworking.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		89DE8BD4417E57447B973F10A42171D3 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				EA510B23CD8CDC91A2B475BBD5960458 /* SQLCipher-dummy.m in Sources */,
+				BB1F9595F662D68032B8A003AEDA0670 /* sqlite3.c in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A0F0988DAC66F9C968962FD0F380A53D /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BDF9244EDE919F08CEAB9C36971CC7B1 /* Pods-CIApplianceTests-dummy.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B30DA5BE4843A293A81A5D55E264C034 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5328A4B7C59795CC464FB42C95D26FA9 /* MagicalImportFunctions.m in Sources */,
+				4412D7B226CA64C6D54E3D93B5521A39 /* MagicalRecord+Actions.m in Sources */,
+				34A2B0A92A1DFCF79814521F4376BB51 /* MagicalRecord+ErrorHandling.m in Sources */,
+				21AACC7AF0754FCD871A3D989FE543CC /* MagicalRecord+iCloud.m in Sources */,
+				5FC0515D4AA130CC55002AA27314F4BF /* MagicalRecord+Options.m in Sources */,
+				EE48D82D54F360CA2869F02662BDD7C8 /* MagicalRecord+Setup.m in Sources */,
+				32D9F4F594BC53A3724D4C139722D83E /* MagicalRecord+ShorthandMethods.m in Sources */,
+				FC59F3B7F5D02D7210E58E52D7FE5E47 /* MagicalRecord-dummy.m in Sources */,
+				236512583271F9C730106D182FCAAB17 /* MagicalRecordInternal.m in Sources */,
+				710073066521FAC441E8ADCB03A23CD6 /* NSAttributeDescription+MagicalDataImport.m in Sources */,
+				322B0CC70AFCD8BB899E3CE7B567F999 /* NSEntityDescription+MagicalDataImport.m in Sources */,
+				7C4F0254AAA5A0C1EFAD4AB297973770 /* NSManagedObject+MagicalAggregation.m in Sources */,
+				14F3C9C65ACD6638430AA9CA9059A305 /* NSManagedObject+MagicalDataImport.m in Sources */,
+				F3B9611049CA48FE3695F705DE16DD87 /* NSManagedObject+MagicalFinders.m in Sources */,
+				308AF20F5A94A0D019DE9768C244236E /* NSManagedObject+MagicalRecord.m in Sources */,
+				7E19D02B5A2FB6D13A0BB8F3F41747A0 /* NSManagedObject+MagicalRequests.m in Sources */,
+				28070412ACDB5D0D5FF5C23843B38BDF /* NSManagedObjectContext+MagicalChainSave.m in Sources */,
+				9D1FA50B259EFE5C8935B082FCD55589 /* NSManagedObjectContext+MagicalObserving.m in Sources */,
+				932F8B165F1FCD0AD09A269FBE298391 /* NSManagedObjectContext+MagicalRecord.m in Sources */,
+				B737015B8D0B6D49366690C04A167603 /* NSManagedObjectContext+MagicalSaves.m in Sources */,
+				6A67A4CF4F95B7AB3FAE7819EF99AA74 /* NSManagedObjectContext+MagicalThreading.m in Sources */,
+				DABBBADE10110DCBC038FCC82F905B0E /* NSManagedObjectModel+MagicalRecord.m in Sources */,
+				7C74EC2E812BE08AEFC8297539AFACC3 /* NSNumber+MagicalDataImport.m in Sources */,
+				139DB3B9719293AC61FDB3949F281002 /* NSObject+MagicalDataImport.m in Sources */,
+				76143014399270EE5A1104AD0DA0113F /* NSPersistentStore+MagicalRecord.m in Sources */,
+				6D24C37431A1EFB0C3A1FF83D8A781D8 /* NSPersistentStoreCoordinator+MagicalRecord.m in Sources */,
+				2A35FCCA5AB846259E6D727C6C3254C2 /* NSRelationshipDescription+MagicalDataImport.m in Sources */,
+				9805AA3F4F7734CC7622838244188CA9 /* NSString+MagicalDataImport.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E0BDE2D1699AB16B7E8B0F1D71559D74 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1E3E285CA1C981C7AB68136065D668BE /* LinqToObjectiveC-dummy.m in Sources */,
+				1431A47F5DDB56F1C9BCBCCE09AD1BD1 /* NSArray+LinqExtensions.m in Sources */,
+				E2FE6AEFF4FE92F5688E64F9F12D26EE /* NSDictionary+LinqExtensions.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		EE37C72F45BA6DAE9ED7EF1E0F710806 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6B9EC5B579E347B72055812F2A427875 /* SSKeychain-dummy.m in Sources */,
+				C728568F6EF5751DB6C9553AD5F70627 /* SSKeychain.m in Sources */,
+				57D9F66F4EA370587164348E3465EC22 /* SSKeychainQuery.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FCC42A87BD81F08386CA82BC3889117D /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A923EA5CAD8F6B405B99E137041F9237 /* NSInvocation+OCMAdditions.m in Sources */,
+				052B8BD45407FD3CB075E603E8B21D18 /* NSMethodSignature+OCMAdditions.m in Sources */,
+				1FBF5DE35F352B3BC396268E9CB8D887 /* NSNotificationCenter+OCMAdditions.m in Sources */,
+				0B08156934A79FC91079513BBE432294 /* NSObject+OCMAdditions.m in Sources */,
+				3619B0649F081A6750B0A387F97719C7 /* NSValue+OCMAdditions.m in Sources */,
+				8E4FB5AA621AEB0EA7AD6F24AB2B46A4 /* OCClassMockObject.m in Sources */,
+				2C7B31B59B707F731CC1929211E40939 /* OCMArg.m in Sources */,
+				C17D0DBCBB6DBEE9C2ECC5BE909B53E4 /* OCMArgAction.m in Sources */,
+				8B1FA56C22048CFF48E8EBEA79F7A7EA /* OCMBlockArgCaller.m in Sources */,
+				33A89DD7C765DEF471D574F1775754D7 /* OCMBlockCaller.m in Sources */,
+				D7EDE04669B8CC2CF4D7D6C9833746AA /* OCMBoxedReturnValueProvider.m in Sources */,
+				DBA70B32EFEC1A858F9EE2F355A0B6E4 /* OCMConstraint.m in Sources */,
+				66AEDC0377FDB046C1EEC908C857F78F /* OCMExceptionReturnValueProvider.m in Sources */,
+				DE91C1979DEF6FB5B1A4A225830DC5E9 /* OCMExpectationRecorder.m in Sources */,
+				70C2BFB3B07E80934DF54D115CE5A085 /* OCMFunctions.m in Sources */,
+				25238CE86597B52C2EBA2C5EBFCDD1FF /* OCMIndirectReturnValueProvider.m in Sources */,
+				A75FB135A7C56DE46D2D655ABCD7C148 /* OCMInvocationExpectation.m in Sources */,
+				A1D55B8E73CE912C6464B96DA48253DF /* OCMInvocationMatcher.m in Sources */,
+				60A57651D96E2D9E8A2245C9B4AFE8FC /* OCMInvocationStub.m in Sources */,
+				56703CEE5FC76702889C147A6636BC93 /* OCMLocation.m in Sources */,
+				309369698CB25A2D71505ABD3C91E4E1 /* OCMMacroState.m in Sources */,
+				814542A183F9C347EF3C06D0159F2961 /* OCMNotificationPoster.m in Sources */,
+				AB401BD64DFCDFC4759C33CBB59DCFAB /* OCMObserverRecorder.m in Sources */,
+				6713954687303DBA35681FB8AA37CB18 /* OCMock-dummy.m in Sources */,
+				3AD4054097C8F2B00B85739F21CD8238 /* OCMockObject.m in Sources */,
+				0BB3E14A03D79769F46D23F47E9630A4 /* OCMPassByRefSetter.m in Sources */,
+				B13968C4993C683DB6F3CF806325723F /* OCMRealObjectForwarder.m in Sources */,
+				12FA9E063630C3981BDD371D1FF6EC0F /* OCMRecorder.m in Sources */,
+				E8478BF67CA6244EC796B5D9A9F72F36 /* OCMReturnValueProvider.m in Sources */,
+				452E16F7CC30073D9527DC70DCCA4A70 /* OCMStubRecorder.m in Sources */,
+				2420E2111AD4047EEA42D586845E31B8 /* OCMVerifier.m in Sources */,
+				95F0C0B0F135C21C29F0B5C3127D72FB /* OCObserverMockObject.m in Sources */,
+				8DB2008C1A30449EF71FF0E316C1E7AB /* OCPartialMockObject.m in Sources */,
+				59CAC986492D43131565C386851A6696 /* OCProtocolMockObject.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		04A470A65C3680DC84C24A552F0BA663 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = SQLCipher;
+			target = 46EC76333025C4B238706DE56BABA1B5 /* SQLCipher */;
+			targetProxy = EACEA25749BC0E5E49A388E9CFC32D29 /* PBXContainerItemProxy */;
+		};
+		0C27CE390046E2246D3B88D0C8E87959 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = SSKeychain;
+			target = 963AC6DFF0BA417AB25E426A4D4AA065 /* SSKeychain */;
+			targetProxy = FDB6A7AF87F438EB2113CA902E8CC339 /* PBXContainerItemProxy */;
+		};
+		390FE275A9B7C9403EF8D3ED2DB6E7B0 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = LinqToObjectiveC;
+			target = 8506D1FD18037D77532036763F81DA87 /* LinqToObjectiveC */;
+			targetProxy = F0F5A6432D35CED8AF3E79F4119EE07E /* PBXContainerItemProxy */;
+		};
+		4282CC4D1A2ABDA5EA705F9C75F8B688 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = OCMock;
+			target = 2C3023DA4B444C7E06564E3BA6E7143E /* OCMock */;
+			targetProxy = CB3CA4BD86A9A2E8DD8CA1D4676A3393 /* PBXContainerItemProxy */;
+		};
+		AE549CA219AEF57E7DD830449A3B3187 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = AFNetworking;
+			target = 32DEF64546320E2C35950D1553E9DF99 /* AFNetworking */;
+			targetProxy = 33976CE246C3521EA3F6503C13B19BB4 /* PBXContainerItemProxy */;
+		};
+		FAB38E88C679025C82F32F0AE2BC55A9 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = SQLCipher;
+			target = 46EC76333025C4B238706DE56BABA1B5 /* SQLCipher */;
+			targetProxy = E6E677606987E41E0B5EEB5B86FE712B /* PBXContainerItemProxy */;
+		};
+		FB095CD4CB46447FDA55C45AFF4034C3 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = MagicalRecord;
+			target = C1F93BB4396269FD38B3E7A331289782 /* MagicalRecord */;
+			targetProxy = 7B17509B6BC5B0496A6539DE2B3E8C12 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		052CAA54EA5162B40299F14B41B2ED07 /* AdHoc */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = BF044E075387DBFBE117D742DFF798E1 /* MagicalRecord.xcconfig */;
+			buildSettings = {
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_PREFIX_HEADER = "Target Support Files/MagicalRecord/MagicalRecord-prefix.pch";
+				IPHONEOS_DEPLOYMENT_TARGET = 6.1;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PRIVATE_HEADERS_FOLDER_PATH = "";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PUBLIC_HEADERS_FOLDER_PATH = "";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+			};
+			name = AdHoc;
+		};
+		0F9C3DD3379FA937438411DE23083F95 /* AdHoc */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 1EC117C37D7946A19698C052EC3393AD /* LinqToObjectiveC.xcconfig */;
+			buildSettings = {
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_PREFIX_HEADER = "Target Support Files/LinqToObjectiveC/LinqToObjectiveC-prefix.pch";
+				IPHONEOS_DEPLOYMENT_TARGET = 4.3;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PRIVATE_HEADERS_FOLDER_PATH = "";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PUBLIC_HEADERS_FOLDER_PATH = "";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+			};
+			name = AdHoc;
+		};
+		143F16C132E776EF05E120A9EB5E3931 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = B123314423F5AEA3C4D3F0967CFB2F0E /* OCMock.xcconfig */;
+			buildSettings = {
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_PREFIX_HEADER = "Target Support Files/OCMock/OCMock-prefix.pch";
+				IPHONEOS_DEPLOYMENT_TARGET = 8.0;
+				MTL_ENABLE_DEBUG_INFO = YES;
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PRIVATE_HEADERS_FOLDER_PATH = "";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PUBLIC_HEADERS_FOLDER_PATH = "";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+			};
+			name = Debug;
+		};
+		22BA66629ACBB1FAC531F968D7BDE767 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 81888D0C816BEC8166CA56E3242AF6C2 /* Pods-CIAppliance.release.xcconfig */;
+			buildSettings = {
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_NO_COMMON_BLOCKS = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				MACH_O_TYPE = staticlib;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+			};
+			name = Release;
+		};
+		2452BAC375D0B36CA40BB0D777C224E6 /* AdHoc */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = E09FF943D77C9E4FF5CFE6C3ACA6615F /* SSKeychain.xcconfig */;
+			buildSettings = {
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_PREFIX_HEADER = "Target Support Files/SSKeychain/SSKeychain-prefix.pch";
+				IPHONEOS_DEPLOYMENT_TARGET = 5.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PRIVATE_HEADERS_FOLDER_PATH = "";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PUBLIC_HEADERS_FOLDER_PATH = "";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+			};
+			name = AdHoc;
+		};
+		2AD279626FAFD79283B6D7E318597638 /* AdHoc */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 163030394388FF96BF71D45CB0B27AF6 /* Pods-CIApplianceTests.adhoc.xcconfig */;
+			buildSettings = {
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_NO_COMMON_BLOCKS = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				MACH_O_TYPE = staticlib;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+			};
+			name = AdHoc;
+		};
+		30139A561ED31E36939CB6A37E1F28C0 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = BF044E075387DBFBE117D742DFF798E1 /* MagicalRecord.xcconfig */;
+			buildSettings = {
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_PREFIX_HEADER = "Target Support Files/MagicalRecord/MagicalRecord-prefix.pch";
+				IPHONEOS_DEPLOYMENT_TARGET = 6.1;
+				MTL_ENABLE_DEBUG_INFO = YES;
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PRIVATE_HEADERS_FOLDER_PATH = "";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PUBLIC_HEADERS_FOLDER_PATH = "";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+			};
+			name = Debug;
+		};
+		3F6DB6AAD8C62A6999A7128275FB2509 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 1EC117C37D7946A19698C052EC3393AD /* LinqToObjectiveC.xcconfig */;
+			buildSettings = {
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_PREFIX_HEADER = "Target Support Files/LinqToObjectiveC/LinqToObjectiveC-prefix.pch";
+				IPHONEOS_DEPLOYMENT_TARGET = 4.3;
+				MTL_ENABLE_DEBUG_INFO = YES;
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PRIVATE_HEADERS_FOLDER_PATH = "";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PUBLIC_HEADERS_FOLDER_PATH = "";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+			};
+			name = Debug;
+		};
+		45719A1FA7171C5E9582F26167650C8F /* AdHoc */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = B123314423F5AEA3C4D3F0967CFB2F0E /* OCMock.xcconfig */;
+			buildSettings = {
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_PREFIX_HEADER = "Target Support Files/OCMock/OCMock-prefix.pch";
+				IPHONEOS_DEPLOYMENT_TARGET = 8.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PRIVATE_HEADERS_FOLDER_PATH = "";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PUBLIC_HEADERS_FOLDER_PATH = "";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+			};
+			name = AdHoc;
+		};
+		47484CCFD793BCCE9EC48312C1F25079 /* AdHoc */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 9AB1A66D4F76A5EA32E9236224C12B8F /* AFNetworking.xcconfig */;
+			buildSettings = {
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_PREFIX_HEADER = "Target Support Files/AFNetworking/AFNetworking-prefix.pch";
+				IPHONEOS_DEPLOYMENT_TARGET = 7.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PRIVATE_HEADERS_FOLDER_PATH = "";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PUBLIC_HEADERS_FOLDER_PATH = "";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+			};
+			name = AdHoc;
+		};
+		488A08869C5AF85C46BC850257ECE11E /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 9AB1A66D4F76A5EA32E9236224C12B8F /* AFNetworking.xcconfig */;
+			buildSettings = {
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_PREFIX_HEADER = "Target Support Files/AFNetworking/AFNetworking-prefix.pch";
+				IPHONEOS_DEPLOYMENT_TARGET = 7.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PRIVATE_HEADERS_FOLDER_PATH = "";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PUBLIC_HEADERS_FOLDER_PATH = "";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+			};
+			name = Release;
+		};
+		48B6EC4E4555613D48E1A6A3910AD677 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = B6FA9C98B1E53FE145831BE035CA755B /* Pods-CIApplianceTests.release.xcconfig */;
+			buildSettings = {
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_NO_COMMON_BLOCKS = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				MACH_O_TYPE = staticlib;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+			};
+			name = Release;
+		};
+		4E487F173E6C9664F4E9E26B9635D23C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++0x";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGNING_REQUIRED = NO;
+				COPY_PHASE_STRIP = NO;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu99;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"POD_CONFIGURATION_DEBUG=1",
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				ONLY_ACTIVE_ARCH = YES;
+				PROVISIONING_PROFILE_SPECIFIER = NO_SIGNING/;
+				STRIP_INSTALLED_PRODUCT = NO;
+				SYMROOT = "${SRCROOT}/../build";
+			};
+			name = Debug;
+		};
+		59BA0F0343C45D6A1399955AB1C49930 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = E09FF943D77C9E4FF5CFE6C3ACA6615F /* SSKeychain.xcconfig */;
+			buildSettings = {
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_PREFIX_HEADER = "Target Support Files/SSKeychain/SSKeychain-prefix.pch";
+				IPHONEOS_DEPLOYMENT_TARGET = 5.0;
+				MTL_ENABLE_DEBUG_INFO = YES;
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PRIVATE_HEADERS_FOLDER_PATH = "";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PUBLIC_HEADERS_FOLDER_PATH = "";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+			};
+			name = Debug;
+		};
+		6F2C4520317837805B2FFC7F79AA5083 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = B123314423F5AEA3C4D3F0967CFB2F0E /* OCMock.xcconfig */;
+			buildSettings = {
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_PREFIX_HEADER = "Target Support Files/OCMock/OCMock-prefix.pch";
+				IPHONEOS_DEPLOYMENT_TARGET = 8.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PRIVATE_HEADERS_FOLDER_PATH = "";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PUBLIC_HEADERS_FOLDER_PATH = "";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+			};
+			name = Release;
+		};
+		782A91D69914E70A904A60BE4DA23775 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 2BBB232CB43A469B594FF14A59B3109E /* SQLCipher.xcconfig */;
+			buildSettings = {
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_PREFIX_HEADER = "Target Support Files/SQLCipher/SQLCipher-prefix.pch";
+				IPHONEOS_DEPLOYMENT_TARGET = 8.0;
+				MTL_ENABLE_DEBUG_INFO = YES;
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PRIVATE_HEADERS_FOLDER_PATH = "";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PUBLIC_HEADERS_FOLDER_PATH = "";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+			};
+			name = Debug;
+		};
+		9AAB0B8ADA659488BA5F2AD979AF9898 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = E09FF943D77C9E4FF5CFE6C3ACA6615F /* SSKeychain.xcconfig */;
+			buildSettings = {
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_PREFIX_HEADER = "Target Support Files/SSKeychain/SSKeychain-prefix.pch";
+				IPHONEOS_DEPLOYMENT_TARGET = 5.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PRIVATE_HEADERS_FOLDER_PATH = "";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PUBLIC_HEADERS_FOLDER_PATH = "";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+			};
+			name = Release;
+		};
+		A3E3E1D9C59C6B829FD7D49D54526335 /* AdHoc */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 2BBB232CB43A469B594FF14A59B3109E /* SQLCipher.xcconfig */;
+			buildSettings = {
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_PREFIX_HEADER = "Target Support Files/SQLCipher/SQLCipher-prefix.pch";
+				IPHONEOS_DEPLOYMENT_TARGET = 8.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PRIVATE_HEADERS_FOLDER_PATH = "";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PUBLIC_HEADERS_FOLDER_PATH = "";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+			};
+			name = AdHoc;
+		};
+		BB8B7210A7C5F6010CA5FE221C626A96 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = BF044E075387DBFBE117D742DFF798E1 /* MagicalRecord.xcconfig */;
+			buildSettings = {
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_PREFIX_HEADER = "Target Support Files/MagicalRecord/MagicalRecord-prefix.pch";
+				IPHONEOS_DEPLOYMENT_TARGET = 6.1;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PRIVATE_HEADERS_FOLDER_PATH = "";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PUBLIC_HEADERS_FOLDER_PATH = "";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+			};
+			name = Release;
+		};
+		BDD0139D6EB93FA375F887ABD62DAB2E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++0x";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGNING_REQUIRED = NO;
+				COPY_PHASE_STRIP = YES;
+				ENABLE_NS_ASSERTIONS = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu99;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"POD_CONFIGURATION_RELEASE=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				PROVISIONING_PROFILE_SPECIFIER = NO_SIGNING/;
+				STRIP_INSTALLED_PRODUCT = NO;
+				SYMROOT = "${SRCROOT}/../build";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		CCEBAE9DA0673FCABDBA637567AE3D29 /* AdHoc */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 943322A37D88225EB441C365CFB4B7F0 /* Pods-CIAppliance.adhoc.xcconfig */;
+			buildSettings = {
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_NO_COMMON_BLOCKS = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				MACH_O_TYPE = staticlib;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+			};
+			name = AdHoc;
+		};
+		DDF5AA616EF547B2BEC9B92F4F9F602A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 76F97FFA814A19BB804B239FC4D7B1C1 /* Pods-CIAppliance.debug.xcconfig */;
+			buildSettings = {
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_NO_COMMON_BLOCKS = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				MACH_O_TYPE = staticlib;
+				MTL_ENABLE_DEBUG_INFO = YES;
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+			};
+			name = Debug;
+		};
+		E0A07CC1D4C82855BBFD5B51A84F44BF /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 9AB1A66D4F76A5EA32E9236224C12B8F /* AFNetworking.xcconfig */;
+			buildSettings = {
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_PREFIX_HEADER = "Target Support Files/AFNetworking/AFNetworking-prefix.pch";
+				IPHONEOS_DEPLOYMENT_TARGET = 7.0;
+				MTL_ENABLE_DEBUG_INFO = YES;
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PRIVATE_HEADERS_FOLDER_PATH = "";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PUBLIC_HEADERS_FOLDER_PATH = "";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+			};
+			name = Debug;
+		};
+		E7DAF89542EC7E793834379E6B37F592 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 2BBB232CB43A469B594FF14A59B3109E /* SQLCipher.xcconfig */;
+			buildSettings = {
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_PREFIX_HEADER = "Target Support Files/SQLCipher/SQLCipher-prefix.pch";
+				IPHONEOS_DEPLOYMENT_TARGET = 8.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PRIVATE_HEADERS_FOLDER_PATH = "";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PUBLIC_HEADERS_FOLDER_PATH = "";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+			};
+			name = Release;
+		};
+		EF41F6C9B889C730776237A73C4336CF /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 1EC117C37D7946A19698C052EC3393AD /* LinqToObjectiveC.xcconfig */;
+			buildSettings = {
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_PREFIX_HEADER = "Target Support Files/LinqToObjectiveC/LinqToObjectiveC-prefix.pch";
+				IPHONEOS_DEPLOYMENT_TARGET = 4.3;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PRIVATE_HEADERS_FOLDER_PATH = "";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PUBLIC_HEADERS_FOLDER_PATH = "";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+			};
+			name = Release;
+		};
+		F097106E8D68A85ABBBC60DA738F7F1E /* AdHoc */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++0x";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGNING_REQUIRED = NO;
+				COPY_PHASE_STRIP = YES;
+				ENABLE_NS_ASSERTIONS = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu99;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"POD_CONFIGURATION_AD_HOC=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				PROVISIONING_PROFILE_SPECIFIER = NO_SIGNING/;
+				STRIP_INSTALLED_PRODUCT = NO;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = AdHoc;
+		};
+		FF1BA35EE341D41B2A8E734689E61790 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 177DEE548228C9B4AD9BE734219B3A7C /* Pods-CIApplianceTests.debug.xcconfig */;
+			buildSettings = {
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_NO_COMMON_BLOCKS = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				MACH_O_TYPE = staticlib;
+				MTL_ENABLE_DEBUG_INFO = YES;
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		2D8E8EC45A3A1A1D94AE762CB5028504 /* Build configuration list for PBXProject "Pods" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F097106E8D68A85ABBBC60DA738F7F1E /* AdHoc */,
+				4E487F173E6C9664F4E9E26B9635D23C /* Debug */,
+				BDD0139D6EB93FA375F887ABD62DAB2E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		3CC555B86027299D4571EFEF948C949C /* Build configuration list for PBXNativeTarget "LinqToObjectiveC" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0F9C3DD3379FA937438411DE23083F95 /* AdHoc */,
+				3F6DB6AAD8C62A6999A7128275FB2509 /* Debug */,
+				EF41F6C9B889C730776237A73C4336CF /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		413BE41749E5B2758B6C4D5424A14B61 /* Build configuration list for PBXNativeTarget "Pods-CIApplianceTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2AD279626FAFD79283B6D7E318597638 /* AdHoc */,
+				FF1BA35EE341D41B2A8E734689E61790 /* Debug */,
+				48B6EC4E4555613D48E1A6A3910AD677 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		562806D4958963F964A65C6EAA5A67C8 /* Build configuration list for PBXNativeTarget "OCMock" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				45719A1FA7171C5E9582F26167650C8F /* AdHoc */,
+				143F16C132E776EF05E120A9EB5E3931 /* Debug */,
+				6F2C4520317837805B2FFC7F79AA5083 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		63A6A296B92DBD7F06D7EA69DBD53850 /* Build configuration list for PBXNativeTarget "SQLCipher" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A3E3E1D9C59C6B829FD7D49D54526335 /* AdHoc */,
+				782A91D69914E70A904A60BE4DA23775 /* Debug */,
+				E7DAF89542EC7E793834379E6B37F592 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		6BB18061ADE7861666C278D1E6368C26 /* Build configuration list for PBXNativeTarget "Pods-CIAppliance" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CCEBAE9DA0673FCABDBA637567AE3D29 /* AdHoc */,
+				DDF5AA616EF547B2BEC9B92F4F9F602A /* Debug */,
+				22BA66629ACBB1FAC531F968D7BDE767 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D521C385A2E1B7B5A2F4E638EACD992A /* Build configuration list for PBXNativeTarget "MagicalRecord" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				052CAA54EA5162B40299F14B41B2ED07 /* AdHoc */,
+				30139A561ED31E36939CB6A37E1F28C0 /* Debug */,
+				BB8B7210A7C5F6010CA5FE221C626A96 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F83D23564EDECB909A625B67824A8808 /* Build configuration list for PBXNativeTarget "SSKeychain" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2452BAC375D0B36CA40BB0D777C224E6 /* AdHoc */,
+				59BA0F0343C45D6A1399955AB1C49930 /* Debug */,
+				9AAB0B8ADA659488BA5F2AD979AF9898 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		FD52DAB20B75B72051B0B82DDC78D4A6 /* Build configuration list for PBXNativeTarget "AFNetworking" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				47484CCFD793BCCE9EC48312C1F25079 /* AdHoc */,
+				E0A07CC1D4C82855BBFD5B51A84F44BF /* Debug */,
+				488A08869C5AF85C46BC850257ECE11E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = D41D8CD98F00B204E9800998ECF8427E /* Project object */;
+}

@@ -1,0 +1,259 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="10117" systemVersion="15G31" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" initialViewController="puO-mT-euU">
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="10085"/>
+    </dependencies>
+    <scenes>
+        <!--Navigation Controller-->
+        <scene sceneID="FU8-xk-aag">
+            <objects>
+                <navigationController id="puO-mT-euU" sceneMemberID="viewController">
+                    <simulatedNavigationBarMetrics key="simulatedTopBarMetrics" translucent="NO" prompted="NO"/>
+                    <navigationBar key="navigationBar" contentMode="scaleToFill" translucent="NO" id="DRW-S6-1Gg">
+                        <rect key="frame" x="0.0" y="0.0" width="320" height="44"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                    </navigationBar>
+                    <connections>
+                        <segue destination="3BP-ks-7AN" kind="relationship" relationship="rootViewController" id="ZXx-pC-Smx"/>
+                    </connections>
+                </navigationController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="5dq-3U-zQS" userLabel="First Responder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="79" y="-371"/>
+        </scene>
+        <!--Stethoscope Reading-->
+        <scene sceneID="aao-TM-YZT">
+            <objects>
+                <viewController title="Stethoscope Reading" id="3BP-ks-7AN" customClass="StethConnectViewController" customModule="CIAppliance" customModuleProvider="target" sceneMemberID="viewController">
+                    <layoutGuides>
+                        <viewControllerLayoutGuide type="top" id="A0B-7a-Ry2"/>
+                        <viewControllerLayoutGuide type="bottom" id="9NO-xB-HBa"/>
+                    </layoutGuides>
+                    <view key="view" contentMode="scaleToFill" id="9m1-zS-r6i">
+                        <rect key="frame" x="0.0" y="64" width="1024" height="704"/>
+                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                        <subviews>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" textAlignment="center" lineBreakMode="tailTruncation" numberOfLines="3" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="yyZ-Xg-WTl">
+                                <rect key="frame" x="0.0" y="20" width="1024" height="122"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="122" id="QwU-4e-dKF"/>
+                                </constraints>
+                                <string key="text">To start your reading, press any button on the stethoscope. When the blue lights appear, the device is on.   Next, plug the stethoscope into the iPad.</string>
+                                <fontDescription key="fontDescription" type="system" pointSize="23"/>
+                                <color key="textColor" red="0.0" green="0.0" blue="0.0" alpha="1" colorSpace="calibratedRGB"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <toolbar opaque="NO" clearsContextBeforeDrawing="NO" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="xwk-84-PNL">
+                                <rect key="frame" x="0.0" y="639" width="1024" height="65"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="65" id="1di-JO-WrA"/>
+                                </constraints>
+                                <items/>
+                            </toolbar>
+                            <imageView userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="Stethoscope" translatesAutoresizingMaskIntoConstraints="NO" id="QGO-bb-b7h" userLabel="stethoscope">
+                                <rect key="frame" x="322" y="150" width="380" height="465"/>
+                                <constraints>
+                                    <constraint firstAttribute="width" constant="380" id="5cN-Tf-Czu"/>
+                                </constraints>
+                            </imageView>
+                        </subviews>
+                        <color key="backgroundColor" white="1" alpha="1" colorSpace="calibratedWhite"/>
+                        <constraints>
+                            <constraint firstAttribute="trailing" secondItem="xwk-84-PNL" secondAttribute="trailing" id="Dlk-va-Hqj"/>
+                            <constraint firstItem="xwk-84-PNL" firstAttribute="leading" secondItem="9m1-zS-r6i" secondAttribute="leading" id="Fpc-jr-3SK"/>
+                            <constraint firstItem="QGO-bb-b7h" firstAttribute="centerX" secondItem="9m1-zS-r6i" secondAttribute="centerX" id="GEW-AK-eHa"/>
+                            <constraint firstItem="yyZ-Xg-WTl" firstAttribute="top" secondItem="A0B-7a-Ry2" secondAttribute="bottom" constant="20" id="Osv-E2-b9Q"/>
+                            <constraint firstItem="9NO-xB-HBa" firstAttribute="top" secondItem="xwk-84-PNL" secondAttribute="bottom" id="PzK-xK-y0S"/>
+                            <constraint firstAttribute="trailing" secondItem="yyZ-Xg-WTl" secondAttribute="trailing" id="Ulr-Iu-1Ni"/>
+                            <constraint firstItem="xwk-84-PNL" firstAttribute="top" secondItem="QGO-bb-b7h" secondAttribute="bottom" constant="24" id="WRg-0h-qkg"/>
+                            <constraint firstItem="QGO-bb-b7h" firstAttribute="top" secondItem="yyZ-Xg-WTl" secondAttribute="bottom" constant="15" id="a3l-Xu-QCq"/>
+                            <constraint firstItem="QGO-bb-b7h" firstAttribute="top" secondItem="yyZ-Xg-WTl" secondAttribute="bottom" constant="8" id="mFs-S5-BIM"/>
+                            <constraint firstItem="yyZ-Xg-WTl" firstAttribute="leading" secondItem="9m1-zS-r6i" secondAttribute="leading" id="mYw-BK-IDa"/>
+                        </constraints>
+                        <variation key="default">
+                            <mask key="constraints">
+                                <exclude reference="a3l-Xu-QCq"/>
+                            </mask>
+                        </variation>
+                    </view>
+                    <navigationItem key="navigationItem" title="Stethoscope Reading" id="bk4-DF-wru"/>
+                    <simulatedOrientationMetrics key="simulatedOrientationMetrics" orientation="landscapeRight"/>
+                    <simulatedScreenMetrics key="simulatedDestinationMetrics" type="iPad"/>
+                    <connections>
+                        <outlet property="toolbar" destination="xwk-84-PNL" id="ddE-6l-EsF"/>
+                        <segue destination="zJa-oD-pMy" kind="show" identifier="connectedSegue" id="jdM-2B-eWc"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="jR0-sW-8iP" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="291" y="460"/>
+        </scene>
+        <!--Stethoscope Reading-->
+        <scene sceneID="aYy-iH-Nyd">
+            <objects>
+                <viewController title="Stethoscope Reading" id="zJa-oD-pMy" customClass="StethPrepareViewController" customModule="CIAppliance" customModuleProvider="target" sceneMemberID="viewController">
+                    <layoutGuides>
+                        <viewControllerLayoutGuide type="top" id="fg6-3V-0j6"/>
+                        <viewControllerLayoutGuide type="bottom" id="kJW-AB-vJP"/>
+                    </layoutGuides>
+                    <view key="view" contentMode="scaleToFill" id="W5G-pK-B3Z">
+                        <rect key="frame" x="0.0" y="64" width="1024" height="704"/>
+                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                        <subviews>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" textAlignment="center" lineBreakMode="tailTruncation" numberOfLines="4" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="evT-28-cRz">
+                                <rect key="frame" x="0.0" y="20" width="1024" height="110"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="110" id="ZJR-C6-QIX"/>
+                                </constraints>
+                                <string key="text">Sit down with your back straight and your feet flat on the ground. Place the wider side of the stethoscope directly on your skin, just to the left of your breastbone. Apply soft pressure and breathe normally. Remain still during your reading.</string>
+                                <fontDescription key="fontDescription" type="system" pointSize="23"/>
+                                <color key="textColor" red="0.0" green="0.0" blue="0.0" alpha="1" colorSpace="calibratedRGB"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <toolbar opaque="NO" clearsContextBeforeDrawing="NO" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="IAf-26-2KM">
+                                <rect key="frame" x="0.0" y="639" width="1024" height="65"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="65" id="eja-Ou-X2P"/>
+                                </constraints>
+                                <items/>
+                            </toolbar>
+                            <imageView userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="StethPlacement" translatesAutoresizingMaskIntoConstraints="NO" id="xwS-BR-AKu">
+                                <rect key="frame" x="168" y="172" width="688" height="425"/>
+                                <constraints>
+                                    <constraint firstAttribute="width" constant="688" id="Uz5-jI-LKB"/>
+                                </constraints>
+                            </imageView>
+                        </subviews>
+                        <color key="backgroundColor" white="1" alpha="1" colorSpace="calibratedWhite"/>
+                        <constraints>
+                            <constraint firstItem="IAf-26-2KM" firstAttribute="leading" secondItem="W5G-pK-B3Z" secondAttribute="leading" id="40E-2t-YLh"/>
+                            <constraint firstItem="xwS-BR-AKu" firstAttribute="top" secondItem="evT-28-cRz" secondAttribute="bottom" constant="42" id="6zb-8i-G5s"/>
+                            <constraint firstItem="IAf-26-2KM" firstAttribute="top" secondItem="xwS-BR-AKu" secondAttribute="bottom" constant="42" id="9uB-YR-84n"/>
+                            <constraint firstItem="kJW-AB-vJP" firstAttribute="top" secondItem="IAf-26-2KM" secondAttribute="bottom" id="KoJ-Zb-JTl"/>
+                            <constraint firstItem="xwS-BR-AKu" firstAttribute="centerX" secondItem="W5G-pK-B3Z" secondAttribute="centerX" id="PWm-X2-mr2"/>
+                            <constraint firstAttribute="trailing" secondItem="IAf-26-2KM" secondAttribute="trailing" id="Vx7-eO-3mO"/>
+                            <constraint firstItem="evT-28-cRz" firstAttribute="top" secondItem="fg6-3V-0j6" secondAttribute="bottom" constant="20" id="gMr-9P-byC"/>
+                            <constraint firstAttribute="trailing" secondItem="evT-28-cRz" secondAttribute="trailing" id="u47-HG-Zu2"/>
+                            <constraint firstItem="evT-28-cRz" firstAttribute="leading" secondItem="W5G-pK-B3Z" secondAttribute="leading" id="x57-zN-iMj"/>
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" title="Stethoscope Reading" id="MuO-fm-MrB"/>
+                    <simulatedOrientationMetrics key="simulatedOrientationMetrics" orientation="landscapeRight"/>
+                    <simulatedScreenMetrics key="simulatedDestinationMetrics" type="iPad"/>
+                    <connections>
+                        <outlet property="toolbar" destination="IAf-26-2KM" id="hbz-u2-qNW"/>
+                        <segue destination="AnU-6b-jKh" kind="show" identifier="nextScene" id="qkQ-dh-bTx"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="Pkd-ON-l4A" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="264" y="1477"/>
+        </scene>
+        <!--Record View Controller-->
+        <scene sceneID="Lkz-Rc-gAJ">
+            <objects>
+                <viewController title="Record View Controller" id="AnU-6b-jKh" customClass="StethRecordViewController" customModule="CIAppliance" customModuleProvider="target" sceneMemberID="viewController">
+                    <layoutGuides>
+                        <viewControllerLayoutGuide type="top" id="Lwm-8Z-9cS"/>
+                        <viewControllerLayoutGuide type="bottom" id="lK5-FE-lMJ"/>
+                    </layoutGuides>
+                    <view key="view" contentMode="scaleToFill" id="F44-wn-wlP">
+                        <rect key="frame" x="0.0" y="64" width="1024" height="704"/>
+                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                        <subviews>
+                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="Fy0-aB-FFd">
+                                <rect key="frame" x="20" y="88" width="984" height="358"/>
+                                <subviews>
+                                    <progressView opaque="NO" contentMode="scaleToFill" verticalHuggingPriority="750" translatesAutoresizingMaskIntoConstraints="NO" id="toE-Yl-sMx">
+                                        <rect key="frame" x="235" y="214" width="514" height="25"/>
+                                        <constraints>
+                                            <constraint firstAttribute="width" constant="514" id="Av2-hc-Pqr"/>
+                                            <constraint firstAttribute="width" constant="514" id="GxW-fq-Qz0"/>
+                                            <constraint firstAttribute="height" constant="25" id="vbf-Vr-pOL"/>
+                                        </constraints>
+                                        <color key="trackTintColor" red="0.85490196080000003" green="0.85490196080000003" blue="0.85490196080000003" alpha="1" colorSpace="calibratedRGB"/>
+                                        <variation key="default">
+                                            <mask key="constraints">
+                                                <exclude reference="GxW-fq-Qz0"/>
+                                                <exclude reference="vbf-Vr-pOL"/>
+                                            </mask>
+                                        </variation>
+                                    </progressView>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="3" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="eEf-v1-sCd">
+                                        <rect key="frame" x="467" y="112" width="50" height="47"/>
+                                        <constraints>
+                                            <constraint firstAttribute="height" constant="47" id="PmR-G9-gS1"/>
+                                            <constraint firstAttribute="width" constant="50" id="vhs-Kb-4au"/>
+                                        </constraints>
+                                        <fontDescription key="fontDescription" type="system" pointSize="21"/>
+                                        <color key="textColor" red="0.0" green="0.0" blue="0.0" alpha="1" colorSpace="calibratedRGB"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Recording will start in..." textAlignment="center" lineBreakMode="tailTruncation" numberOfLines="3" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="wxq-R5-pEQ">
+                                        <rect key="frame" x="20" y="20" width="944" height="110"/>
+                                        <constraints>
+                                            <constraint firstAttribute="height" constant="110" id="Chl-uJ-rLF"/>
+                                        </constraints>
+                                        <fontDescription key="fontDescription" type="system" pointSize="23"/>
+                                        <color key="textColor" red="0.0" green="0.0" blue="0.0" alpha="1" colorSpace="calibratedRGB"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                </subviews>
+                                <color key="backgroundColor" white="1" alpha="1" colorSpace="calibratedWhite"/>
+                                <constraints>
+                                    <constraint firstItem="toE-Yl-sMx" firstAttribute="centerX" secondItem="Fy0-aB-FFd" secondAttribute="centerX" id="Bb2-tJ-568"/>
+                                    <constraint firstAttribute="height" constant="358" id="LlW-qi-WbB"/>
+                                    <constraint firstItem="eEf-v1-sCd" firstAttribute="centerX" secondItem="Fy0-aB-FFd" secondAttribute="centerX" id="acK-xL-kSK"/>
+                                    <constraint firstItem="wxq-R5-pEQ" firstAttribute="top" secondItem="Fy0-aB-FFd" secondAttribute="top" constant="20" id="bmk-IG-2HS"/>
+                                    <constraint firstAttribute="trailing" secondItem="wxq-R5-pEQ" secondAttribute="trailing" constant="20" id="eOV-dp-Vij"/>
+                                    <constraint firstItem="wxq-R5-pEQ" firstAttribute="leading" secondItem="Fy0-aB-FFd" secondAttribute="leading" constant="20" id="ldM-Ao-pSY"/>
+                                    <constraint firstItem="eEf-v1-sCd" firstAttribute="top" secondItem="Fy0-aB-FFd" secondAttribute="top" constant="112" id="pdA-9H-nDO"/>
+                                    <constraint firstItem="toE-Yl-sMx" firstAttribute="top" secondItem="eEf-v1-sCd" secondAttribute="bottom" constant="55" id="qT9-DM-CQm"/>
+                                    <constraint firstItem="toE-Yl-sMx" firstAttribute="centerX" secondItem="Fy0-aB-FFd" secondAttribute="centerX" id="tre-uA-4wz"/>
+                                    <constraint firstItem="toE-Yl-sMx" firstAttribute="top" secondItem="eEf-v1-sCd" secondAttribute="bottom" constant="55" id="xLv-5b-sAL"/>
+                                </constraints>
+                                <variation key="default">
+                                    <mask key="constraints">
+                                        <exclude reference="Bb2-tJ-568"/>
+                                        <exclude reference="qT9-DM-CQm"/>
+                                    </mask>
+                                </variation>
+                            </view>
+                            <toolbar opaque="NO" clearsContextBeforeDrawing="NO" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="2MP-ph-d7W">
+                                <rect key="frame" x="0.0" y="639" width="1024" height="65"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="65" id="ids-Yh-tFU"/>
+                                </constraints>
+                                <items/>
+                            </toolbar>
+                        </subviews>
+                        <color key="backgroundColor" white="1" alpha="1" colorSpace="calibratedWhite"/>
+                        <constraints>
+                            <constraint firstItem="Fy0-aB-FFd" firstAttribute="leading" secondItem="F44-wn-wlP" secondAttribute="leading" constant="20" id="JpV-ZJ-KtC"/>
+                            <constraint firstItem="Fy0-aB-FFd" firstAttribute="top" secondItem="Lwm-8Z-9cS" secondAttribute="bottom" constant="88" id="Oap-IZ-pSW"/>
+                            <constraint firstAttribute="trailing" secondItem="2MP-ph-d7W" secondAttribute="trailing" id="SuW-uI-rQS"/>
+                            <constraint firstItem="lK5-FE-lMJ" firstAttribute="top" secondItem="2MP-ph-d7W" secondAttribute="bottom" id="b24-YG-i9B"/>
+                            <constraint firstAttribute="trailing" secondItem="Fy0-aB-FFd" secondAttribute="trailing" constant="20" id="tGL-QB-MP0"/>
+                            <constraint firstItem="2MP-ph-d7W" firstAttribute="leading" secondItem="F44-wn-wlP" secondAttribute="leading" id="z4I-58-oTs"/>
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" title="Stethoscope Reading" id="WnP-en-T7W"/>
+                    <simulatedOrientationMetrics key="simulatedOrientationMetrics" orientation="landscapeRight"/>
+                    <simulatedScreenMetrics key="simulatedDestinationMetrics" type="iPad"/>
+                    <connections>
+                        <outlet property="countdownLabel" destination="eEf-v1-sCd" id="6t8-3d-vJb"/>
+                        <outlet property="recordingProgress" destination="toE-Yl-sMx" id="TZC-U3-nFs"/>
+                        <outlet property="statusLabel" destination="wxq-R5-pEQ" id="zdC-9O-snk"/>
+                        <outlet property="toolbar" destination="2MP-ph-d7W" id="WQH-RK-rd8"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="v4i-px-OQI" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="264" y="2488"/>
+        </scene>
+    </scenes>
+    <resources>
+        <image name="StethPlacement" width="542" height="312"/>
+        <image name="Stethoscope" width="495" height="547"/>
+    </resources>
+</document>

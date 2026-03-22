@@ -1,0 +1,468 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 51;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		3B019DF72643322B003BD659 /* ACViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B019DF62643322B003BD659 /* ACViewController.swift */; };
+		3BA5053A2642EC7900EEA808 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BA505392642EC7900EEA808 /* AppDelegate.swift */; };
+		3BA5053C2642EC7900EEA808 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BA5053B2642EC7900EEA808 /* SceneDelegate.swift */; };
+		3BA5053E2642EC7900EEA808 /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BA5053D2642EC7900EEA808 /* ViewController.swift */; };
+		3BA505412642EC7900EEA808 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 3BA5053F2642EC7900EEA808 /* Main.storyboard */; };
+		3BA505432642EC7C00EEA808 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 3BA505422642EC7C00EEA808 /* Assets.xcassets */; };
+		3BA505462642EC7C00EEA808 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 3BA505442642EC7C00EEA808 /* LaunchScreen.storyboard */; };
+		3BA5054F2642F4CC00EEA808 /* AliveCorKitLite.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 3BA5054D2642F4CA00EEA808 /* AliveCorKitLite.framework */; };
+		3BA505502642F4CC00EEA808 /* AliveCorKitLite.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 3BA5054D2642F4CA00EEA808 /* AliveCorKitLite.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		3BA505532642F4E600EEA808 /* AliveCorKitAssets.bundle in Resources */ = {isa = PBXBuildFile; fileRef = 3BA505522642F4E600EEA808 /* AliveCorKitAssets.bundle */; };
+		3BA505562642F66200EEA808 /* AliveCor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BA505552642F66200EEA808 /* AliveCor.swift */; };
+		564CA7B02083AB7247AB8F0C /* Pods_alivecor_test.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 2A1698DB34CF14F737BCFE1B /* Pods_alivecor_test.framework */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		3BA505512642F4CC00EEA808 /* Embed Frameworks */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 10;
+			files = (
+				3BA505502642F4CC00EEA808 /* AliveCorKitLite.framework in Embed Frameworks */,
+			);
+			name = "Embed Frameworks";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		2A1698DB34CF14F737BCFE1B /* Pods_alivecor_test.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_alivecor_test.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		3B019DF62643322B003BD659 /* ACViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ACViewController.swift; sourceTree = "<group>"; };
+		3BA505362642EC7900EEA808 /* alivecor-test.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "alivecor-test.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		3BA505392642EC7900EEA808 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		3BA5053B2642EC7900EEA808 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+		3BA5053D2642EC7900EEA808 /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
+		3BA505402642EC7900EEA808 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		3BA505422642EC7C00EEA808 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		3BA505452642EC7C00EEA808 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		3BA505472642EC7C00EEA808 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		3BA5054D2642F4CA00EEA808 /* AliveCorKitLite.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; path = AliveCorKitLite.framework; sourceTree = "<group>"; };
+		3BA505522642F4E600EEA808 /* AliveCorKitAssets.bundle */ = {isa = PBXFileReference; lastKnownFileType = "wrapper.plug-in"; path = AliveCorKitAssets.bundle; sourceTree = "<group>"; };
+		3BA505552642F66200EEA808 /* AliveCor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AliveCor.swift; sourceTree = "<group>"; };
+		5CB2CEC88D4EED0FDF090E33 /* Pods-alivecor-test.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-alivecor-test.debug.xcconfig"; path = "Target Support Files/Pods-alivecor-test/Pods-alivecor-test.debug.xcconfig"; sourceTree = "<group>"; };
+		E6809B9D9FD9EC5AE97D6C68 /* Pods-alivecor-test.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-alivecor-test.release.xcconfig"; path = "Target Support Files/Pods-alivecor-test/Pods-alivecor-test.release.xcconfig"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		3BA505332642EC7900EEA808 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3BA5054F2642F4CC00EEA808 /* AliveCorKitLite.framework in Frameworks */,
+				564CA7B02083AB7247AB8F0C /* Pods_alivecor_test.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		3BA5052D2642EC7900EEA808 = {
+			isa = PBXGroup;
+			children = (
+				3BA505522642F4E600EEA808 /* AliveCorKitAssets.bundle */,
+				3BA5054D2642F4CA00EEA808 /* AliveCorKitLite.framework */,
+				3BA505382642EC7900EEA808 /* alivecor-test */,
+				3BA505372642EC7900EEA808 /* Products */,
+				C500A36DA3BB8A3366D681A6 /* Pods */,
+				82929DA067D8CC7A8BA6491A /* Frameworks */,
+			);
+			sourceTree = "<group>";
+		};
+		3BA505372642EC7900EEA808 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				3BA505362642EC7900EEA808 /* alivecor-test.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		3BA505382642EC7900EEA808 /* alivecor-test */ = {
+			isa = PBXGroup;
+			children = (
+				3BA505542642F64C00EEA808 /* Library */,
+				3BA505392642EC7900EEA808 /* AppDelegate.swift */,
+				3BA5053B2642EC7900EEA808 /* SceneDelegate.swift */,
+				3BA5053D2642EC7900EEA808 /* ViewController.swift */,
+				3BA5053F2642EC7900EEA808 /* Main.storyboard */,
+				3BA505422642EC7C00EEA808 /* Assets.xcassets */,
+				3BA505442642EC7C00EEA808 /* LaunchScreen.storyboard */,
+				3BA505472642EC7C00EEA808 /* Info.plist */,
+			);
+			path = "alivecor-test";
+			sourceTree = "<group>";
+		};
+		3BA505542642F64C00EEA808 /* Library */ = {
+			isa = PBXGroup;
+			children = (
+				3BA505552642F66200EEA808 /* AliveCor.swift */,
+				3B019DF62643322B003BD659 /* ACViewController.swift */,
+			);
+			path = Library;
+			sourceTree = "<group>";
+		};
+		82929DA067D8CC7A8BA6491A /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				2A1698DB34CF14F737BCFE1B /* Pods_alivecor_test.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		C500A36DA3BB8A3366D681A6 /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				5CB2CEC88D4EED0FDF090E33 /* Pods-alivecor-test.debug.xcconfig */,
+				E6809B9D9FD9EC5AE97D6C68 /* Pods-alivecor-test.release.xcconfig */,
+			);
+			path = Pods;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		3BA505352642EC7900EEA808 /* alivecor-test */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 3BA5054A2642EC7C00EEA808 /* Build configuration list for PBXNativeTarget "alivecor-test" */;
+			buildPhases = (
+				084B1B486C041B18E396650B /* [CP] Check Pods Manifest.lock */,
+				3BA505322642EC7900EEA808 /* Sources */,
+				3BA505332642EC7900EEA808 /* Frameworks */,
+				3BA505342642EC7900EEA808 /* Resources */,
+				3BA505512642F4CC00EEA808 /* Embed Frameworks */,
+				F07790AC5D4A9B3F81469287 /* [CP] Embed Pods Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "alivecor-test";
+			productName = "alivecor-test";
+			productReference = 3BA505362642EC7900EEA808 /* alivecor-test.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		3BA5052E2642EC7900EEA808 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 1250;
+				LastUpgradeCheck = 1250;
+				TargetAttributes = {
+					3BA505352642EC7900EEA808 = {
+						CreatedOnToolsVersion = 12.5;
+					};
+				};
+			};
+			buildConfigurationList = 3BA505312642EC7900EEA808 /* Build configuration list for PBXProject "alivecor-test" */;
+			compatibilityVersion = "Xcode 9.3";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 3BA5052D2642EC7900EEA808;
+			productRefGroup = 3BA505372642EC7900EEA808 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				3BA505352642EC7900EEA808 /* alivecor-test */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		3BA505342642EC7900EEA808 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3BA505532642F4E600EEA808 /* AliveCorKitAssets.bundle in Resources */,
+				3BA505462642EC7C00EEA808 /* LaunchScreen.storyboard in Resources */,
+				3BA505432642EC7C00EEA808 /* Assets.xcassets in Resources */,
+				3BA505412642EC7900EEA808 /* Main.storyboard in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		084B1B486C041B18E396650B /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-alivecor-test-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		F07790AC5D4A9B3F81469287 /* [CP] Embed Pods Frameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-alivecor-test/Pods-alivecor-test-frameworks-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			name = "[CP] Embed Pods Frameworks";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-alivecor-test/Pods-alivecor-test-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-alivecor-test/Pods-alivecor-test-frameworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		3BA505322642EC7900EEA808 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3BA5053E2642EC7900EEA808 /* ViewController.swift in Sources */,
+				3BA5053A2642EC7900EEA808 /* AppDelegate.swift in Sources */,
+				3BA505562642F66200EEA808 /* AliveCor.swift in Sources */,
+				3BA5053C2642EC7900EEA808 /* SceneDelegate.swift in Sources */,
+				3B019DF72643322B003BD659 /* ACViewController.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXVariantGroup section */
+		3BA5053F2642EC7900EEA808 /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				3BA505402642EC7900EEA808 /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+		3BA505442642EC7C00EEA808 /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				3BA505452642EC7C00EEA808 /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		3BA505482642EC7C00EEA808 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 14.5;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		3BA505492642EC7C00EEA808 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 14.5;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		3BA5054B2642EC7C00EEA808 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 5CB2CEC88D4EED0FDF090E33 /* Pods-alivecor-test.debug.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = PMXMJKJX56;
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(PROJECT_DIR)",
+				);
+				INFOPLIST_FILE = "alivecor-test/Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 14.3;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "com.jbennett.alivecor-test";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_WORKSPACE = YES;
+			};
+			name = Debug;
+		};
+		3BA5054C2642EC7C00EEA808 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = E6809B9D9FD9EC5AE97D6C68 /* Pods-alivecor-test.release.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = PMXMJKJX56;
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(PROJECT_DIR)",
+				);
+				INFOPLIST_FILE = "alivecor-test/Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 14.3;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "com.jbennett.alivecor-test";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_WORKSPACE = YES;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		3BA505312642EC7900EEA808 /* Build configuration list for PBXProject "alivecor-test" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3BA505482642EC7C00EEA808 /* Debug */,
+				3BA505492642EC7C00EEA808 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		3BA5054A2642EC7C00EEA808 /* Build configuration list for PBXNativeTarget "alivecor-test" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3BA5054B2642EC7C00EEA808 /* Debug */,
+				3BA5054C2642EC7C00EEA808 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 3BA5052E2642EC7900EEA808 /* Project object */;
+}

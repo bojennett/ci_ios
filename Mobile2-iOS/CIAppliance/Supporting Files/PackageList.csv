@@ -1,0 +1,16 @@
+Component,Package/Library Name,Version Used
+Health Harmony Mobile 2.3.5,ZoomSDK.framework,[1.0]
+Health Harmony Mobile 2.3.5,Fabric.framework,[1.0]
+Health Harmony Mobile 2.3.5,Crashlytics.framework,[1.0]
+Health Harmony Mobile 2.3.5,SpirobankSmartKit.framework,[1.0]
+Health Harmony Mobile 2.3.5,DiabetoAPI.framework,[1.0]
+Health Harmony Mobile 2.3.5,DropboxSDK.framework,[1.0]
+Health Harmony Mobile 2.3.5,libFlurry_5.0.4.a,5.0.4.a
+Health Harmony Mobile 2.3.5,SSKeychain,[1.0]
+Health Harmony Mobile 2.3.5,ReactiveCocoa,2.1.8
+Health Harmony Mobile 2.3.5,LinqToObjectiveC,2.0.0
+Health Harmony Mobile 2.3.5,libsqlcipher.a,3.8.4.3
+Health Harmony Mobile 2.3.5,KKKeychain,[1.0]
+Health Harmony Mobile 2.3.5,EncryptedStore,[1.0]
+Health Harmony Mobile 2.3.5,AFBase32,1.1
+Health Harmony Mobile 2.3.5,CGPDFDocument,[1.0]

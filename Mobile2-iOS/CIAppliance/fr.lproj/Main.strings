@@ -1,0 +1,276 @@
+
+/* Class = "UILabel"; text = "Set Custom Session Label"; ObjectID = "0gi-Cr-OLn"; */
+"0gi-Cr-OLn.text" = "Set Custom Session Label";
+
+/* Class = "UIButton"; normalTitle = "View My Upcoming Health Sessions"; ObjectID = "0nh-8r-PTn"; */
+"0nh-8r-PTn.normalTitle" = "View My Upcoming Health Sessions";
+
+/* Class = "UILabel"; text = "201"; ObjectID = "1KC-QE-uI0"; */
+"1KC-QE-uI0.text" = "201";
+
+/* Class = "UIButton"; normalTitle = "Cancel"; ObjectID = "27N-dA-jkj"; */
+"27N-dA-jkj.normalTitle" = "Cancel";
+
+/* Class = "UITextField"; text = "Health Session"; ObjectID = "2sl-bN-gyT"; */
+"2sl-bN-gyT.text" = "Health Session";
+
+/* Class = "UITextField"; text = "123.4"; ObjectID = "3Iz-nx-Xx5"; */
+"3Iz-nx-Xx5.text" = "123.4";
+
+/* Class = "UILabel"; text = "from"; ObjectID = "3Rz-P1-cnD"; */
+"3Rz-P1-cnD.text" = "from";
+
+/* Class = "UILabel"; text = "Hide Text Following this Prefix"; ObjectID = "3WH-wo-3RL"; */
+"3WH-wo-3RL.text" = "Hide Text Following this Prefix";
+
+/* Class = "UIButton"; normalTitle = "View My Upcoming Health Sessions"; ObjectID = "3dO-Ak-lRK"; */
+"3dO-Ak-lRK.normalTitle" = "View My Upcoming Health Sessions";
+
+/* Class = "UIButton"; normalTitle = "Next"; ObjectID = "4AW-e6-PMo"; */
+"4AW-e6-PMo.normalTitle" = "Next";
+
+/* Class = "UILabel"; text = "Library URL"; ObjectID = "4Wc-dl-ykH"; */
+"4Wc-dl-ykH.text" = "Library URL";
+
+/* Class = "UILabel"; text = "9-18-2014 6:12 PM"; ObjectID = "7y2-J6-WZf"; */
+"7y2-J6-WZf.text" = "9-18-2014 6:12 PM";
+
+/* Class = "UIButton"; normalTitle = "Browse Library"; ObjectID = "9VR-wN-N3G"; */
+"9VR-wN-N3G.normalTitle" = "Browse Library";
+
+/* Class = "UILabel"; text = "What are these numbers?"; ObjectID = "B63-Kq-D46"; */
+"B63-Kq-D46.text" = "What are these numbers?";
+
+/* Class = "UILabel"; text = "-"; ObjectID = "CNn-St-cr5"; */
+"CNn-St-cr5.text" = "-";
+
+/* Class = "UILabel"; text = "201"; ObjectID = "CP8-Mb-S7W"; */
+"CP8-Mb-S7W.text" = "201";
+
+/* Class = "UILabel"; text = "Enter Manually"; ObjectID = "DVb-VA-Xax"; */
+"DVb-VA-Xax.text" = "Enter Manually";
+
+/* Class = "UILabel"; text = "Show Measurements"; ObjectID = "EFE-tU-CdU"; */
+"EFE-tU-CdU.text" = "Show Measurements";
+
+/* Class = "UILabel"; text = "Kinesis Health Technologies Ltd            NexusUCD                                                                              Belfield official Park                             Clonskeagh                                             Doblin D04V2VN                                      Ireland"; ObjectID = "EQS-fz-QK5"; */
+"EQS-fz-QK5.text" = "Kinesis Health Technologies Ltd            NexusUCD                                                                              Belfield official Park                             Clonskeagh                                             Doblin D04V2VN                                      Ireland";
+
+/* Class = "UIButton"; normalTitle = "Set Time"; ObjectID = "Erj-69-gug"; */
+"Erj-69-gug.normalTitle" = "Set Time";
+
+/* Class = "UILabel"; text = "Show Library"; ObjectID = "Evq-8K-ZTu"; */
+"Evq-8K-ZTu.text" = "Show Library";
+
+/* Class = "UILabel"; text = "To begin, please enter your Activation Code."; ObjectID = "FB4-c9-zaA"; */
+"FB4-c9-zaA.text" = "To begin, please enter your Activation Code.";
+
+/* Class = "UILabel"; text = "Set Start Reminder Interval"; ObjectID = "GRY-fc-4ss"; */
+"GRY-fc-4ss.text" = "Set Start Reminder Interval";
+
+/* Class = "UILabel"; text = "Notification Configuration"; ObjectID = "GcW-Se-diX"; */
+"GcW-Se-diX.text" = "Notification Configuration";
+
+/* Class = "UILabel"; text = "This device is now assigned to you."; ObjectID = "HxU-KS-gDP"; */
+"HxU-KS-gDP.text" = "This device is now assigned to you.";
+
+/* Class = "UILabel"; text = "Enjoy it in good health!"; ObjectID = "I9H-Gf-jLg"; */
+"I9H-Gf-jLg.text" = "Enjoy it in good health!";
+
+/* Class = "UILabel"; text = "Oxygen"; ObjectID = "Ig2-es-mPf"; */
+"Ig2-es-mPf.text" = "Oxygen";
+
+/* Class = "UILabel"; text = "3721 Douglas Blvd., Suite 100, Roseville, CA 95661          Rep autorizado Barry Greene, PhD SMIEEE   \n"; ObjectID = "Jb0-6j-g49"; */
+"Jb0-6j-g49.text" = "3721 Douglas Blvd., Suite 100, Roseville, CA 95661          Rep autorizado Barry Greene, PhD SMIEEE   \n";
+
+/* Class = "UITextField"; text = "|||"; ObjectID = "KKY-j7-yux"; */
+"KKY-j7-yux.text" = "|||";
+
+/* Class = "UILabel"; text = "Living with Diabetes"; ObjectID = "LbZ-Jx-Xdk"; */
+"LbZ-Jx-Xdk.text" = "Living with Diabetes";
+
+/* Class = "UILabel"; text = "Dashboard Configuration"; ObjectID = "MIg-YJ-SFx"; */
+"MIg-YJ-SFx.text" = "Dashboard Configuration";
+
+/* Class = "UILabel"; text = "Show Upcoming Sessions"; ObjectID = "Mjo-Ze-PSF"; */
+"Mjo-Ze-PSF.text" = "Show Upcoming Sessions";
+
+/* Class = "UITextField"; text = "https://cimicrositeprd1.azurewebsites.net/index.html"; ObjectID = "Mxu-Iv-TaD"; */
+"Mxu-Iv-TaD.text" = "https://cimicrositeprd1.azurewebsites.net/index.html";
+
+/* Class = "UILabel"; text = " process completes."; ObjectID = "NMj-aN-FnR"; */
+"NMj-aN-FnR.text" = " process completes.";
+
+/* Class = "UILabel"; text = "Set Completion Reminder Interval"; ObjectID = "OVi-qN-c2X"; */
+"OVi-qN-c2X.text" = "Set Completion Reminder Interval";
+
+/* Class = "UILabel"; text = "Just a moment while the assignment"; ObjectID = "OhA-qh-b8U"; */
+"OhA-qh-b8U.text" = "Just a moment while the assignment";
+
+/* Class = "UIButton"; normalTitle = "Activate"; ObjectID = "PEM-YC-Ujq"; */
+"PEM-YC-Ujq.normalTitle" = "Activate";
+
+/* Class = "UILabel"; text = "Caring Note"; ObjectID = "PSz-07-o0v"; */
+"PSz-07-o0v.text" = "Caring Note";
+
+/* Class = "UITextField"; text = "80"; ObjectID = "QUw-ky-RjZ"; */
+"QUw-ky-RjZ.text" = "80";
+
+/* Class = "UITextField"; text = "75"; ObjectID = "RVq-4u-gmo"; */
+"RVq-4u-gmo.text" = "75";
+
+/* Class = "UILabel"; text = "min"; ObjectID = "SQU-fg-RR5"; */
+"SQU-fg-RR5.text" = "min";
+
+/* Class = "UIButton"; normalTitle = "Let's Begin!"; ObjectID = "T0k-OJ-Gpy"; */
+"T0k-OJ-Gpy.normalTitle" = "Let's Begin!";
+
+/* Class = "UILabel"; text = "Values in red must fall between [XXX-XXX]. Please check the numbers entered and try again."; ObjectID = "TJv-aR-U2b"; */
+"TJv-aR-U2b.text" = "Values in red must fall between [XXX-XXX]. Please check the numbers entered and try again.";
+
+/* Class = "UIButton"; normalTitle = "Next"; ObjectID = "TXv-lJ-2tT"; */
+"TXv-lJ-2tT.normalTitle" = "Next";
+
+/* Class = "UINavigationItem"; title = "Liftstyle Library"; ObjectID = "Tw3-9K-w3l"; */
+"Tw3-9K-w3l.title" = "Liftstyle Library";
+
+/* Class = "UITextField"; text = "Browse the Library"; ObjectID = "Uk3-zH-PUD"; */
+"Uk3-zH-PUD.text" = "Browse the Library";
+
+/* Class = "UILabel"; text = "to"; ObjectID = "VKl-ZZ-aU2"; */
+"VKl-ZZ-aU2.text" = "to";
+
+/* Class = "UILabel"; text = "201"; ObjectID = "X01-j2-Fjd"; */
+"X01-j2-Fjd.text" = "201";
+
+/* Class = "UILabel"; text = "Sally,"; ObjectID = "X6P-pe-ikj"; */
+"X6P-pe-ikj.text" = "Sally,";
+
+/* Class = "UIButton"; normalTitle = "Back"; ObjectID = "XNT-bi-kux"; */
+"XNT-bi-kux.normalTitle" = "Back";
+
+/* Class = "UIButton"; normalTitle = "Dismiss"; ObjectID = "Y8i-kI-X2G"; */
+"Y8i-kI-X2G.normalTitle" = "Dismiss";
+
+/* Class = "UILabel"; text = "Temperature"; ObjectID = "YDj-AI-p3S"; */
+"YDj-AI-p3S.text" = "Temperature";
+
+/* Class = "UITextField"; text = "75"; ObjectID = "a0e-NY-BvM"; */
+"a0e-NY-BvM.text" = "75";
+
+/* Class = "UIButton"; normalTitle = "Save"; ObjectID = "aws-TH-Khe"; */
+"aws-TH-Khe.normalTitle" = "Save";
+
+/* Class = "UILabel"; text = "Barry Green, PhD SMIEEE"; ObjectID = "bHh-nT-vTc"; */
+"bHh-nT-vTc.text" = "Barry Green, PhD SMIEEE";
+
+/* Class = "UILabel"; text = "Use Device"; ObjectID = "bTA-hk-UHM"; */
+"bTA-hk-UHM.text" = "Use Device";
+
+/* Class = "UILabel"; text = "201"; ObjectID = "d4v-YH-Nct"; */
+"d4v-YH-Nct.text" = "201";
+
+/* Class = "UILabel"; text = "Blood Sugar"; ObjectID = "dSq-oI-pCk"; */
+"dSq-oI-pCk.text" = "Blood Sugar";
+
+/* Class = "UILabel"; text = "201"; ObjectID = "dnX-BC-sjR"; */
+"dnX-BC-sjR.text" = "201";
+
+/* Class = "UIButton"; normalTitle = "Chart"; ObjectID = "e3J-xy-lUf"; */
+"e3J-xy-lUf.normalTitle" = "Chart";
+
+/* Class = "UILabel"; text = "Blood Pressure"; ObjectID = "e43-yd-RGr"; */
+"e43-yd-RGr.text" = "Blood Pressure";
+
+/* Class = "UIButton"; normalTitle = "Next"; ObjectID = "feA-zo-wBc"; */
+"feA-zo-wBc.normalTitle" = "Next";
+
+/* Class = "UIButton"; normalTitle = "Browse the Library >"; ObjectID = "fqT-Bz-SdV"; */
+"fqT-Bz-SdV.normalTitle" = "Browse the Library >";
+
+/* Class = "UILabel"; text = "Care Innovations,LLC"; ObjectID = "fxi-Yx-D96"; */
+"fxi-Yx-D96.text" = "Care Innovations,LLC";
+
+/* Class = "UILabel"; text = "min"; ObjectID = "gqA-So-9ij"; */
+"gqA-So-9ij.text" = "min";
+
+/* Class = "UILabel"; text = "Thank you."; ObjectID = "i3q-BK-xqr"; */
+"i3q-BK-xqr.text" = "Thank you.";
+
+/* Class = "UILabel"; text = "Set Silent Period"; ObjectID = "lLb-9V-Iex"; */
+"lLb-9V-Iex.text" = "Set Silent Period";
+
+/* Class = "UILabel"; text = "9-18-2014 6:12 PM"; ObjectID = "lNL-4r-IwS"; */
+"lNL-4r-IwS.text" = "9-18-2014 6:12 PM";
+
+/* Class = "UITextField"; text = "3"; ObjectID = "mQU-la-1Sk"; */
+"mQU-la-1Sk.text" = "3";
+
+/* Class = "UILabel"; text = "(BPM)"; ObjectID = "mUI-Mx-Fw0"; */
+"mUI-Mx-Fw0.text" = "(BPM)";
+
+/* Class = "UINavigationItem"; title = "Blood Pressure"; ObjectID = "mpW-QM-afM"; */
+"mpW-QM-afM.title" = "Blood Pressure";
+
+/* Class = "UILabel"; text = "(mm/hg)"; ObjectID = "nTf-tO-JKZ"; */
+"nTf-tO-JKZ.text" = "(mm/hg)";
+
+/* Class = "UITextField"; text = "10"; ObjectID = "neK-lv-Ggy"; */
+"neK-lv-Ggy.text" = "10";
+
+/* Class = "UIButton"; normalTitle = "Next"; ObjectID = "nq9-Ph-Ehq"; */
+"nq9-Ph-Ehq.normalTitle" = "Next";
+
+/* Class = "UILabel"; text = "Pulse"; ObjectID = "pJ7-OR-F3f"; */
+"pJ7-OR-F3f.text" = "Pulse";
+
+/* Class = "UILabel"; text = "Pulse"; ObjectID = "ref-3l-1Zp"; */
+"ref-3l-1Zp.text" = "Pulse";
+
+/* Class = "UINavigationItem"; title = "Good Afternoon, Sally"; ObjectID = "rt8-fm-4fY"; */
+"rt8-fm-4fY.title" = "Good Afternoon, Sally";
+
+/* Class = "UILabel"; text = "Spirometer"; ObjectID = "sYw-v0-bnq"; */
+"sYw-v0-bnq.text" = "Spirometer";
+
+/* Class = "UILabel"; text = "Show Session Start Time"; ObjectID = "sZf-aE-axM"; */
+"sZf-aE-axM.text" = "Show Session Start Time";
+
+/* Class = "UILabel"; text = "(mm/hg)"; ObjectID = "svj-1g-pqZ"; */
+"svj-1g-pqZ.text" = "(mm/hg)";
+
+/* Class = "UILabel"; text = "Vitals Configuration"; ObjectID = "t62-ni-zoB"; */
+"t62-ni-zoB.text" = "Vitals Configuration";
+
+/* Class = "UIButton"; normalTitle = "www.careinnovations.com"; ObjectID = "u0s-KS-zA6"; */
+"u0s-KS-zA6.normalTitle" = "www.careinnovations.com";
+
+/* Class = "UILabel"; text = "Weight"; ObjectID = "upA-NF-khG"; */
+"upA-NF-khG.text" = "Weight";
+
+/* Class = "UILabel"; text = "Diastolic"; ObjectID = "uuC-hU-wmM"; */
+"uuC-hU-wmM.text" = "Diastolic";
+
+/* Class = "UILabel"; text = "201"; ObjectID = "uxq-Yt-uQD"; */
+"uxq-Yt-uQD.text" = "201";
+
+/* Class = "UILabel"; text = "Next, please enter your birthdate."; ObjectID = "v2G-w0-ras"; */
+"v2G-w0-ras.text" = "Next, please enter your birthdate.";
+
+/* Class = "UIButton"; normalTitle = "Retry"; ObjectID = "w5X-mm-sEp"; */
+"w5X-mm-sEp.normalTitle" = "Retry";
+
+/* Class = "UILabel"; text = "Set Custom Library Label"; ObjectID = "waA-f2-Qb3"; */
+"waA-f2-Qb3.text" = "Set Custom Library Label";
+
+/* Class = "UILabel"; text = "201"; ObjectID = "wod-tx-hQq"; */
+"wod-tx-hQq.text" = "201";
+
+/* Class = "UILabel"; text = "Today at 5 pm"; ObjectID = "yQc-8d-4FG"; */
+"yQc-8d-4FG.text" = "Today at 5 pm";
+
+/* Class = "UILabel"; text = "(BPM)"; ObjectID = "yfz-DH-1DD"; */
+"yfz-DH-1DD.text" = "(BPM)";
+
+/* Class = "UILabel"; text = "Systolic"; ObjectID = "zby-qC-QsB"; */
+"zby-qC-QsB.text" = "Systolic";

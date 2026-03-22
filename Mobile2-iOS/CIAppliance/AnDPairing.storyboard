@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="10117" systemVersion="15G1421" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES">
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="10085"/>
+        <capability name="Constraints to layout margins" minToolsVersion="6.0"/>
+    </dependencies>
+    <scenes>
+        <!--AnD Pairing View Controller-->
+        <scene sceneID="iVL-DM-C1L">
+            <objects>
+                <viewController storyboardIdentifier="AnDPairingVC" id="nfK-h0-2za" customClass="CIAnDPairingViewController" sceneMemberID="viewController">
+                    <layoutGuides>
+                        <viewControllerLayoutGuide type="top" id="ivm-Zq-GlL"/>
+                        <viewControllerLayoutGuide type="bottom" id="T6J-DS-Jdg"/>
+                    </layoutGuides>
+                    <view key="view" contentMode="scaleToFill" id="zJZ-Jw-Naz">
+                        <rect key="frame" x="0.0" y="0.0" width="600" height="600"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="roundedRect" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="Gvi-6z-rfL">
+                                <rect key="frame" x="488" y="540" width="72" height="30"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="30" id="Rza-cz-sb9"/>
+                                    <constraint firstAttribute="width" constant="72" id="o7c-87-dwI"/>
+                                </constraints>
+                                <fontDescription key="fontDescription" type="boldSystem" pointSize="15"/>
+                                <state key="normal" title="Done"/>
+                                <connections>
+                                    <action selector="doneButtonAction:" destination="nfK-h0-2za" eventType="touchUpInside" id="WIt-9p-tBh"/>
+                                </connections>
+                            </button>
+                            <tableView clipsSubviews="YES" contentMode="scaleToFill" alwaysBounceVertical="YES" dataMode="prototypes" style="plain" separatorStyle="default" rowHeight="44" sectionHeaderHeight="28" sectionFooterHeight="28" translatesAutoresizingMaskIntoConstraints="NO" id="BXL-vZ-fa8">
+                                <rect key="frame" x="0.0" y="125" width="600" height="364"/>
+                                <color key="backgroundColor" white="1" alpha="1" colorSpace="calibratedWhite"/>
+                            </tableView>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="roundedRect" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="ipb-Nd-9wA">
+                                <rect key="frame" x="361" y="540" width="84" height="30"/>
+                                <constraints>
+                                    <constraint firstAttribute="width" constant="84" id="ce8-G5-Kbz"/>
+                                    <constraint firstAttribute="height" constant="30" id="ya2-qw-u6F"/>
+                                </constraints>
+                                <fontDescription key="fontDescription" type="boldSystem" pointSize="15"/>
+                                <state key="normal" title="Cancel"/>
+                                <connections>
+                                    <action selector="cancelButtonAction:" destination="nfK-h0-2za" eventType="touchUpInside" id="F0K-vL-ZpD"/>
+                                </connections>
+                            </button>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Pair your A&amp;D device" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="owc-Fy-qSb">
+                                <rect key="frame" x="160" y="49" width="279" height="34"/>
+                                <constraints>
+                                    <constraint firstAttribute="width" constant="279" id="a7N-63-J2Q"/>
+                                    <constraint firstAttribute="height" constant="34" id="wLs-US-Tfc"/>
+                                </constraints>
+                                <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="22"/>
+                                <color key="textColor" red="0.0" green="0.0" blue="0.0" alpha="1" colorSpace="calibratedRGB"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Put the device in pairing mode and select it from the list below." textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="gPc-pd-na7">
+                                <rect key="frame" x="46" y="85" width="508" height="21"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="21" id="hM4-WD-ygd"/>
+                                    <constraint firstAttribute="width" constant="508" id="xpa-Hj-EUa"/>
+                                </constraints>
+                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                <color key="textColor" red="0.0" green="0.0" blue="0.0" alpha="1" colorSpace="calibratedRGB"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="E4P-YC-YQT">
+                                <rect key="frame" x="0.0" y="124" width="600" height="2"/>
+                                <color key="backgroundColor" red="0.43529411759999997" green="0.4431372549" blue="0.47450980390000003" alpha="1" colorSpace="calibratedRGB"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="2" id="CC9-oD-kZw"/>
+                                </constraints>
+                            </view>
+                        </subviews>
+                        <color key="backgroundColor" white="1" alpha="1" colorSpace="calibratedWhite"/>
+                        <constraints>
+                            <constraint firstItem="E4P-YC-YQT" firstAttribute="top" secondItem="ivm-Zq-GlL" secondAttribute="bottom" constant="104" id="1aL-cU-MCA"/>
+                            <constraint firstItem="E4P-YC-YQT" firstAttribute="leading" secondItem="zJZ-Jw-Naz" secondAttribute="leadingMargin" constant="-20" id="4ur-HM-Ian"/>
+                            <constraint firstItem="BXL-vZ-fa8" firstAttribute="top" secondItem="ivm-Zq-GlL" secondAttribute="bottom" constant="105" id="EA9-E0-LHv"/>
+                            <constraint firstAttribute="trailingMargin" secondItem="E4P-YC-YQT" secondAttribute="trailing" constant="-20" id="GGY-Gr-EIs"/>
+                            <constraint firstItem="gPc-pd-na7" firstAttribute="centerX" secondItem="zJZ-Jw-Naz" secondAttribute="centerX" id="GNJ-j0-Esb"/>
+                            <constraint firstItem="owc-Fy-qSb" firstAttribute="top" secondItem="ivm-Zq-GlL" secondAttribute="bottom" constant="29" id="PpK-zu-0t2"/>
+                            <constraint firstItem="gPc-pd-na7" firstAttribute="top" secondItem="owc-Fy-qSb" secondAttribute="bottom" constant="2" id="Suw-q8-C3p"/>
+                            <constraint firstAttribute="trailingMargin" secondItem="BXL-vZ-fa8" secondAttribute="trailing" constant="-20" id="ZnF-px-kCK"/>
+                            <constraint firstItem="Gvi-6z-rfL" firstAttribute="leading" secondItem="ipb-Nd-9wA" secondAttribute="trailing" constant="43" id="aae-Sb-Vju"/>
+                            <constraint firstItem="T6J-DS-Jdg" firstAttribute="top" secondItem="ipb-Nd-9wA" secondAttribute="bottom" constant="30" id="bmx-QF-kP7"/>
+                            <constraint firstItem="T6J-DS-Jdg" firstAttribute="top" secondItem="BXL-vZ-fa8" secondAttribute="bottom" constant="111" id="gAI-yn-FIX"/>
+                            <constraint firstItem="BXL-vZ-fa8" firstAttribute="leading" secondItem="zJZ-Jw-Naz" secondAttribute="leadingMargin" constant="-20" id="hIU-Pn-LMR"/>
+                            <constraint firstItem="owc-Fy-qSb" firstAttribute="centerX" secondItem="zJZ-Jw-Naz" secondAttribute="centerX" id="sMA-TN-crn"/>
+                            <constraint firstAttribute="trailingMargin" secondItem="Gvi-6z-rfL" secondAttribute="trailing" constant="20" id="uYV-XE-Hzr"/>
+                            <constraint firstItem="T6J-DS-Jdg" firstAttribute="top" secondItem="Gvi-6z-rfL" secondAttribute="bottom" constant="30" id="zra-bH-kiT"/>
+                        </constraints>
+                    </view>
+                    <connections>
+                        <outlet property="doneButtonOutlet" destination="Gvi-6z-rfL" id="WoK-Z4-ebQ"/>
+                        <outlet property="tableView" destination="BXL-vZ-fa8" id="nLq-3x-NVD"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="Dnf-RC-apv" userLabel="First Responder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="249" y="410"/>
+        </scene>
+    </scenes>
+</document>

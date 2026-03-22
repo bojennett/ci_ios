@@ -1,0 +1,4 @@
+framework module biocorp_btsdk {
+  header "biocorp_btsdk-Swift.h"
+  requires objc
+}

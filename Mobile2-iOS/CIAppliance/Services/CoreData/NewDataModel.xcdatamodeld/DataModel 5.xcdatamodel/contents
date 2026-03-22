@@ -1,0 +1,315 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<model userDefinedModelVersionIdentifier="1.0" type="com.apple.IDECoreDataModeler.DataModel" documentVersion="1.0" lastSavedToolsVersion="10174" systemVersion="15E65" minimumToolsVersion="Xcode 7.0">
+    <entity name="CIAction" representedClassName=".CIAction" syncable="YES">
+        <attribute name="actionOrder" optional="YES" attributeType="Integer 32" defaultValueString="0" syncable="YES"/>
+        <attribute name="componentID" optional="YES" attributeType="String" syncable="YES"/>
+        <attribute name="reminderId" optional="YES" attributeType="String" syncable="YES"/>
+    </entity>
+    <entity name="CIAlert" representedClassName=".CIAlert" syncable="YES">
+        <attribute name="alertSeverityId" optional="YES" attributeType="String" syncable="YES"/>
+        <attribute name="severityValue" optional="YES" attributeType="Integer 32" defaultValueString="0" syncable="YES"/>
+        <relationship name="cIHealthSessionElement" optional="YES" toMany="YES" deletionRule="Nullify" destinationEntity="CIHealthSessionElement" inverseName="alert" inverseEntity="CIHealthSessionElement" syncable="YES"/>
+        <relationship name="cIProtocolElement" optional="YES" maxCount="1" deletionRule="Nullify" destinationEntity="CIProtocolElement" inverseName="alerts" inverseEntity="CIProtocolElement" syncable="YES"/>
+        <relationship name="ciThreshold" optional="YES" toMany="YES" deletionRule="Nullify" destinationEntity="CIThreshold" inverseName="alert" inverseEntity="CIThreshold" syncable="YES"/>
+        <relationship name="conditions" optional="YES" toMany="YES" deletionRule="Cascade" destinationEntity="CICondition" inverseName="alert" inverseEntity="CICondition" syncable="YES"/>
+    </entity>
+    <entity name="CIAnswerChoiceId" representedClassName=".CIAnswerChoiceId" syncable="YES">
+        <attribute name="externalId" optional="YES" attributeType="String" syncable="YES"/>
+        <attribute name="externalScore" optional="YES" attributeType="String" syncable="YES"/>
+        <attribute name="identifier" optional="YES" attributeType="String" indexed="YES" syncable="YES"/>
+        <attribute name="internalId" optional="YES" attributeType="String" syncable="YES"/>
+        <attribute name="internalScore" optional="YES" attributeType="String" syncable="YES"/>
+        <attribute name="value" optional="YES" attributeType="String" syncable="YES"/>
+        <relationship name="element" optional="YES" maxCount="1" deletionRule="Nullify" destinationEntity="CIElement" inverseName="answerChoiceIds" inverseEntity="CIElement" syncable="YES"/>
+    </entity>
+    <entity name="CIAnswerSet" representedClassName=".CIAnswerSet" syncable="YES">
+        <attribute name="customerId" optional="YES" attributeType="Integer 32" defaultValueString="0" syncable="YES"/>
+        <attribute name="highValue" optional="YES" attributeType="Integer 32" defaultValueString="0" syncable="YES"/>
+        <attribute name="identifier" optional="YES" attributeType="String" indexed="YES" syncable="YES"/>
+        <attribute name="isMultipleChoice" optional="YES" attributeType="Boolean" syncable="YES"/>
+        <attribute name="lowValue" optional="YES" attributeType="Integer 32" defaultValueString="0" syncable="YES"/>
+        <attribute name="name" optional="YES" attributeType="String" syncable="YES"/>
+        <attribute name="type" optional="YES" attributeType="String" syncable="YES"/>
+        <relationship name="element" optional="YES" maxCount="1" deletionRule="Cascade" destinationEntity="CIElement" inverseName="answerSet" inverseEntity="CIElement" syncable="YES"/>
+        <relationship name="highLabel" optional="YES" maxCount="1" deletionRule="Cascade" destinationEntity="CIDisplayBlock" inverseName="ciAnswerSetForHigh" inverseEntity="CIDisplayBlock" syncable="YES"/>
+        <relationship name="lowLabel" optional="YES" maxCount="1" deletionRule="Cascade" destinationEntity="CIDisplayBlock" inverseName="ciAnswerSetForLow" inverseEntity="CIDisplayBlock" syncable="YES"/>
+        <relationship name="midLabel" optional="YES" maxCount="1" deletionRule="Cascade" destinationEntity="CIDisplayBlock" inverseName="ciAnswerSetForMid" inverseEntity="CIDisplayBlock" syncable="YES"/>
+        <relationship name="selectionAnswerChoices" optional="YES" toMany="YES" deletionRule="Cascade" ordered="YES" destinationEntity="CISelectionAnswerChoice" inverseName="cIAnswerSet" inverseEntity="CISelectionAnswerChoice" syncable="YES"/>
+    </entity>
+    <entity name="CIAssessmentMedia" representedClassName="CIAssessmentMedia" syncable="YES">
+        <attribute name="contentType" attributeType="String" syncable="YES"/>
+        <attribute name="identifier" attributeType="String" syncable="YES"/>
+        <attribute name="localURLPath" attributeType="String" syncable="YES"/>
+        <attribute name="mediaType" attributeType="String" syncable="YES"/>
+        <attribute name="originalFileName" attributeType="String" syncable="YES"/>
+        <attribute name="pendingPost" attributeType="Boolean" syncable="YES"/>
+        <attribute name="questionID" optional="YES" attributeType="String" syncable="YES"/>
+        <relationship name="healthSessionElement" optional="YES" maxCount="1" deletionRule="Nullify" destinationEntity="CIHealthSessionElement" inverseName="assessmentMedia" inverseEntity="CIHealthSessionElement" syncable="YES"/>
+    </entity>
+    <entity name="CIBranch" representedClassName=".CIBranch" syncable="YES">
+        <attribute name="nextProtocolElementId" optional="YES" attributeType="String" syncable="YES"/>
+        <attribute name="thresholdAlertSeverityId" optional="YES" attributeType="String" syncable="YES"/>
+        <relationship name="conditions" optional="YES" toMany="YES" deletionRule="Cascade" destinationEntity="CICondition" inverseName="branch" inverseEntity="CICondition" syncable="YES"/>
+        <relationship name="protocolElement" optional="YES" maxCount="1" deletionRule="Cascade" destinationEntity="CIProtocolElement" inverseName="branches" inverseEntity="CIProtocolElement" syncable="YES"/>
+    </entity>
+    <entity name="CICalendarEvent" representedClassName=".CICalendarEvent" syncable="YES">
+        <attribute name="expirationMinutes" optional="YES" attributeType="Integer 32" syncable="YES"/>
+        <attribute name="identifier" attributeType="String" indexed="YES" syncable="YES"/>
+        <attribute name="name" optional="YES" attributeType="String" syncable="YES"/>
+        <attribute name="scheduleDate" optional="YES" attributeType="Date" syncable="YES"/>
+        <attribute name="scheduleTimeZone" attributeType="String" syncable="YES"/>
+        <relationship name="occurrences" optional="YES" toMany="YES" deletionRule="Nullify" destinationEntity="CICalendarEventOccurrence" inverseName="event" inverseEntity="CICalendarEventOccurrence" syncable="YES"/>
+        <relationship name="protocols" optional="YES" toMany="YES" deletionRule="Cascade" ordered="YES" destinationEntity="CICalendarEventProtocol" inverseName="calendarEvent" inverseEntity="CICalendarEventProtocol" syncable="YES"/>
+        <relationship name="recurrenceRules" optional="YES" toMany="YES" deletionRule="Cascade" destinationEntity="CIRecurrenceRule" inverseName="calendarEvent" inverseEntity="CIRecurrenceRule" syncable="YES"/>
+    </entity>
+    <entity name="CICalendarEventOccurrence" representedClassName=".CICalendarEventOccurrence" syncable="YES">
+        <attribute name="expirationDate" optional="YES" attributeType="Date" syncable="YES"/>
+        <attribute name="identifier" attributeType="String" syncable="YES"/>
+        <attribute name="name" optional="YES" attributeType="String" syncable="YES"/>
+        <attribute name="scheduleDate" attributeType="Date" syncable="YES"/>
+        <attribute name="scheduleTimeZone" attributeType="String" syncable="YES"/>
+        <attribute name="status" attributeType="Integer 16" minValueString="0" defaultValueString="0" syncable="YES"/>
+        <relationship name="event" optional="YES" maxCount="1" deletionRule="Nullify" destinationEntity="CICalendarEvent" inverseName="occurrences" inverseEntity="CICalendarEvent" syncable="YES"/>
+        <relationship name="healthSessions" optional="YES" toMany="YES" deletionRule="Cascade" ordered="YES" destinationEntity="CIHealthSession" inverseName="calendarItem" inverseEntity="CIHealthSession" syncable="YES"/>
+    </entity>
+    <entity name="CICalendarEventProtocol" representedClassName=".CICalendarEventProtocol" parentEntity="CIProtocol" syncable="YES">
+        <relationship name="calendarEvent" maxCount="1" deletionRule="Nullify" destinationEntity="CICalendarEvent" inverseName="protocols" inverseEntity="CICalendarEvent" syncable="YES"/>
+    </entity>
+    <entity name="CICaringNote" representedClassName=".CICaringNote" syncable="YES">
+        <attribute name="text" attributeType="String" syncable="YES"/>
+        <relationship name="queue" maxCount="1" deletionRule="Nullify" destinationEntity="CICaringNotesQueue" inverseName="caringNotes" inverseEntity="CICaringNotesQueue" syncable="YES"/>
+    </entity>
+    <entity name="CICaringNotesQueue" representedClassName=".CICaringNotesQueue" syncable="YES">
+        <relationship name="caringNotes" optional="YES" toMany="YES" deletionRule="Cascade" ordered="YES" destinationEntity="CICaringNote" inverseName="queue" inverseEntity="CICaringNote" syncable="YES"/>
+    </entity>
+    <entity name="CICondition" representedClassName=".CICondition" syncable="YES">
+        <attribute name="conditionOperator" optional="YES" attributeType="String" syncable="YES"/>
+        <attribute name="operand" optional="YES" attributeType="String" syncable="YES"/>
+        <attribute name="value" optional="YES" attributeType="String" syncable="YES"/>
+        <relationship name="alert" optional="YES" maxCount="1" deletionRule="Nullify" destinationEntity="CIAlert" inverseName="conditions" inverseEntity="CIAlert" syncable="YES"/>
+        <relationship name="branch" optional="YES" maxCount="1" deletionRule="Nullify" destinationEntity="CIBranch" inverseName="conditions" inverseEntity="CIBranch" syncable="YES"/>
+    </entity>
+    <entity name="CIConnectionInfo" representedClassName="CIConnectionInfo" syncable="YES">
+        <attribute name="cultureId" attributeType="String" defaultValueString="1033" syncable="YES"/>
+        <attribute name="extractService" optional="YES" attributeType="String" syncable="YES"/>
+        <attribute name="importDataService" optional="YES" attributeType="String" syncable="YES"/>
+        <attribute name="protocolService" optional="YES" attributeType="String" syncable="YES"/>
+        <attribute name="securityService" optional="YES" attributeType="String" syncable="YES"/>
+        <attribute name="sharedSecret" optional="YES" attributeType="String" syncable="YES"/>
+        <attribute name="soapPassword" optional="YES" attributeType="String" syncable="YES"/>
+        <attribute name="soapUsername" optional="YES" attributeType="String" syncable="YES"/>
+        <attribute name="universalId" optional="YES" attributeType="String" syncable="YES"/>
+        <attribute name="userLookupService" optional="YES" attributeType="String" syncable="YES"/>
+        <relationship name="patient" optional="YES" maxCount="1" deletionRule="Cascade" destinationEntity="CIPatient" inverseName="connectionInfo" inverseEntity="CIPatient" syncable="YES"/>
+    </entity>
+    <entity name="CIDefaultSession" representedClassName=".CIDefaultSession" syncable="YES">
+        <attribute name="identifier" optional="YES" attributeType="String" syncable="YES"/>
+        <attribute name="name" optional="YES" attributeType="String" syncable="YES"/>
+        <relationship name="protocols" optional="YES" maxCount="1" deletionRule="Nullify" destinationEntity="CIDefaultSessionProtocol" inverseName="defaultsessionevent" inverseEntity="CIDefaultSessionProtocol" syncable="YES"/>
+    </entity>
+    <entity name="CIDefaultSessionProtocol" representedClassName=".CIDefaultSessionProtocol" syncable="YES">
+        <relationship name="defaultsessionevent" optional="YES" maxCount="1" deletionRule="Nullify" destinationEntity="CIDefaultSession" inverseName="protocols" inverseEntity="CIDefaultSession" syncable="YES"/>
+    </entity>
+    <entity name="CIDisplayBlock" representedClassName=".CIDisplayBlock" syncable="YES">
+        <attribute name="details" optional="YES" attributeType="String" syncable="YES"/>
+        <attribute name="language" optional="YES" attributeType="String" syncable="YES"/>
+        <attribute name="pronounciation" optional="YES" attributeType="String" syncable="YES"/>
+        <attribute name="text" attributeType="String" syncable="YES"/>
+        <relationship name="ciAnswerSetForHigh" optional="YES" maxCount="1" deletionRule="Nullify" destinationEntity="CIAnswerSet" inverseName="highLabel" inverseEntity="CIAnswerSet" syncable="YES"/>
+        <relationship name="ciAnswerSetForLow" optional="YES" maxCount="1" deletionRule="Nullify" destinationEntity="CIAnswerSet" inverseName="lowLabel" inverseEntity="CIAnswerSet" syncable="YES"/>
+        <relationship name="ciAnswerSetForMid" optional="YES" maxCount="1" deletionRule="Nullify" destinationEntity="CIAnswerSet" inverseName="midLabel" inverseEntity="CIAnswerSet" syncable="YES"/>
+        <relationship name="ciElementForString" optional="YES" maxCount="1" deletionRule="Nullify" destinationEntity="CIElement" inverseName="questionElementString" inverseEntity="CIElement" syncable="YES"/>
+        <relationship name="ciElementForText" optional="YES" maxCount="1" deletionRule="Nullify" destinationEntity="CIElement" inverseName="text" inverseEntity="CIElement" syncable="YES"/>
+        <relationship name="ciProtocol" optional="YES" maxCount="1" deletionRule="Nullify" destinationEntity="CIProtocol" inverseName="name" inverseEntity="CIProtocol" syncable="YES"/>
+        <relationship name="ciSelectionChoice" optional="YES" maxCount="1" deletionRule="Nullify" destinationEntity="CISelectionAnswerChoice" inverseName="answerString" inverseEntity="CISelectionAnswerChoice" syncable="YES"/>
+    </entity>
+    <entity name="CIElement" representedClassName=".CIElement" syncable="YES">
+        <attribute name="assessmentType" optional="YES" attributeType="String" syncable="YES"/>
+        <attribute name="customerId" optional="YES" attributeType="Integer 32" defaultValueString="0" syncable="YES"/>
+        <attribute name="externalId" optional="YES" attributeType="String" syncable="YES"/>
+        <attribute name="identifier" optional="YES" attributeType="String" indexed="YES" syncable="YES"/>
+        <attribute name="internalId" optional="YES" attributeType="String" syncable="YES"/>
+        <attribute name="measurementType" optional="YES" attributeType="Integer 16" syncable="YES"/>
+        <attribute name="name" optional="YES" attributeType="String" syncable="YES"/>
+        <attribute name="type" optional="YES" attributeType="String" syncable="YES"/>
+        <relationship name="answerChoiceIds" optional="YES" toMany="YES" deletionRule="Cascade" destinationEntity="CIAnswerChoiceId" inverseName="element" inverseEntity="CIAnswerChoiceId" syncable="YES"/>
+        <relationship name="answerSet" optional="YES" maxCount="1" deletionRule="Cascade" destinationEntity="CIAnswerSet" inverseName="element" inverseEntity="CIAnswerSet" syncable="YES"/>
+        <relationship name="ciProtocolElement" optional="YES" maxCount="1" deletionRule="Nullify" destinationEntity="CIProtocolElement" inverseName="element" inverseEntity="CIProtocolElement" syncable="YES"/>
+        <relationship name="media" optional="YES" maxCount="1" deletionRule="Cascade" destinationEntity="CIMedia" inverseName="element" inverseEntity="CIMedia" syncable="YES"/>
+        <relationship name="questionElementString" optional="YES" maxCount="1" deletionRule="Cascade" destinationEntity="CIDisplayBlock" inverseName="ciElementForString" inverseEntity="CIDisplayBlock" syncable="YES"/>
+        <relationship name="text" optional="YES" maxCount="1" deletionRule="Cascade" destinationEntity="CIDisplayBlock" inverseName="ciElementForText" inverseEntity="CIDisplayBlock" syncable="YES"/>
+    </entity>
+    <entity name="CIHealthSession" representedClassName=".CIHealthSession" syncable="YES">
+        <attribute name="completionDate" optional="YES" attributeType="Date" syncable="YES"/>
+        <attribute name="completionTimeZone" optional="YES" attributeType="String" syncable="YES"/>
+        <attribute name="identifier" optional="YES" attributeType="String" syncable="YES"/>
+        <attribute name="isPrivate" optional="YES" attributeType="Boolean" syncable="YES"/>
+        <attribute name="startDate" optional="YES" attributeType="Date" syncable="YES"/>
+        <attribute name="startTimeZone" optional="YES" attributeType="String" syncable="YES"/>
+        <attribute name="submissionDate" optional="YES" attributeType="Date" syncable="YES"/>
+        <relationship name="calendarItem" maxCount="1" deletionRule="Nullify" destinationEntity="CICalendarEventOccurrence" inverseName="healthSessions" inverseEntity="CICalendarEventOccurrence" syncable="YES"/>
+        <relationship name="relatedProtocol" maxCount="1" deletionRule="Cascade" destinationEntity="CIHealthSessionProtocol" inverseName="healthSession" inverseEntity="CIHealthSessionProtocol" syncable="YES"/>
+        <relationship name="sessionElements" optional="YES" toMany="YES" deletionRule="Cascade" ordered="YES" destinationEntity="CIHealthSessionElement" inverseName="ciSession" inverseEntity="CIHealthSessionElement" syncable="YES"/>
+    </entity>
+    <entity name="CIHealthSessionElement" representedClassName=".CIHealthSessionElement" syncable="YES">
+        <attribute name="answeredDate" optional="YES" attributeType="Date" syncable="YES"/>
+        <attribute name="answeredTimeZone" optional="YES" attributeType="String" syncable="YES"/>
+        <attribute name="elementId" optional="YES" attributeType="String" syncable="YES"/>
+        <attribute name="externalId" optional="YES" attributeType="String" syncable="YES"/>
+        <attribute name="identifier" optional="YES" attributeType="String" syncable="YES"/>
+        <attribute name="internalId" optional="YES" attributeType="String" syncable="YES"/>
+        <attribute name="mediaId" optional="YES" attributeType="String" syncable="YES"/>
+        <attribute name="mediaName" optional="YES" attributeType="String" syncable="YES"/>
+        <attribute name="mediaType" optional="YES" attributeType="String" syncable="YES"/>
+        <attribute name="protocolElementId" optional="YES" attributeType="String" syncable="YES"/>
+        <attribute name="text" optional="YES" attributeType="String" syncable="YES"/>
+        <attribute name="type" optional="YES" attributeType="String" syncable="YES"/>
+        <relationship name="alert" optional="YES" maxCount="1" deletionRule="Nullify" destinationEntity="CIAlert" inverseName="cIHealthSessionElement" inverseEntity="CIAlert" syncable="YES"/>
+        <relationship name="assessmentMedia" optional="YES" maxCount="1" deletionRule="Nullify" destinationEntity="CIAssessmentMedia" inverseName="healthSessionElement" inverseEntity="CIAssessmentMedia" syncable="YES"/>
+        <relationship name="ciSession" maxCount="1" deletionRule="Nullify" destinationEntity="CIHealthSession" inverseName="sessionElements" inverseEntity="CIHealthSession" syncable="YES"/>
+        <relationship name="question" optional="YES" maxCount="1" deletionRule="Nullify" destinationEntity="CIProtocolElement" inverseName="healthSessionElement" inverseEntity="CIProtocolElement" syncable="YES"/>
+        <relationship name="values" optional="YES" toMany="YES" deletionRule="Cascade" ordered="YES" destinationEntity="CIHealthSessionElementValue" inverseName="ciSessionElement" inverseEntity="CIHealthSessionElementValue" syncable="YES"/>
+    </entity>
+    <entity name="CIHealthSessionElementValue" representedClassName=".CIHealthSessionElementValue" syncable="YES">
+        <attribute name="externalId" optional="YES" attributeType="String" syncable="YES"/>
+        <attribute name="externalScore" optional="YES" attributeType="String" syncable="YES"/>
+        <attribute name="internalId" optional="YES" attributeType="String" syncable="YES"/>
+        <attribute name="internalScore" optional="YES" attributeType="String" syncable="YES"/>
+        <attribute name="text" optional="YES" attributeType="String" syncable="YES"/>
+        <attribute name="type" optional="YES" attributeType="String" syncable="YES"/>
+        <attribute name="value" optional="YES" attributeType="String" syncable="YES"/>
+        <relationship name="ciSessionElement" maxCount="1" deletionRule="Nullify" destinationEntity="CIHealthSessionElement" inverseName="values" inverseEntity="CIHealthSessionElement" syncable="YES"/>
+        <relationship name="measurement" optional="YES" maxCount="1" deletionRule="Cascade" destinationEntity="CIMeasurement" inverseName="healthSessionElementValue" inverseEntity="CIMeasurement" syncable="YES"/>
+    </entity>
+    <entity name="CIHealthSessionProtocol" representedClassName=".CIHealthSessionProtocol" parentEntity="CIProtocol" syncable="YES">
+        <relationship name="healthSession" maxCount="1" deletionRule="Deny" destinationEntity="CIHealthSession" inverseName="relatedProtocol" inverseEntity="CIHealthSession" syncable="YES"/>
+    </entity>
+    <entity name="CIMeasurement" representedClassName="CIMeasurement" syncable="YES">
+        <attribute name="captureTimeZone" attributeType="String" syncable="YES"/>
+        <attribute name="dateCaptured" attributeType="Date" syncable="YES"/>
+        <attribute name="deviceInfo" optional="YES" attributeType="Binary" syncable="YES"/>
+        <attribute name="deviceRawData" optional="YES" attributeType="Binary" syncable="YES"/>
+        <attribute name="manualEntry" attributeType="Boolean" defaultValueString="NO" syncable="YES"/>
+        <attribute name="pendingPost" attributeType="Boolean" defaultValueString="NO" syncable="YES"/>
+        <attribute name="processingType" attributeType="Integer 16" defaultValueString="0" syncable="YES"/>
+        <attribute name="type" attributeType="Integer 32" defaultValueString="0" syncable="YES"/>
+        <attribute name="uid" attributeType="String" syncable="YES"/>
+        <relationship name="healthSessionElementValue" optional="YES" maxCount="1" deletionRule="Nullify" destinationEntity="CIHealthSessionElementValue" inverseName="measurement" inverseEntity="CIHealthSessionElementValue" syncable="YES"/>
+        <relationship name="values" optional="YES" toMany="YES" deletionRule="Cascade" destinationEntity="CIMeasurementValue" inverseName="measurement" inverseEntity="CIMeasurementValue" syncable="YES"/>
+    </entity>
+    <entity name="CIMeasurementValue" representedClassName="CIMeasurementValue" syncable="YES">
+        <attribute name="name" optional="YES" attributeType="String" syncable="YES"/>
+        <attribute name="typeId" attributeType="Integer 32" defaultValueString="0" syncable="YES"/>
+        <attribute name="uid" attributeType="String" syncable="YES"/>
+        <attribute name="unit" attributeType="String" syncable="YES"/>
+        <attribute name="value" attributeType="Double" defaultValueString="0.0" syncable="YES"/>
+        <relationship name="measurement" optional="YES" maxCount="1" deletionRule="Nullify" destinationEntity="CIMeasurement" inverseName="values" inverseEntity="CIMeasurement" syncable="YES"/>
+    </entity>
+    <entity name="CIMedia" representedClassName=".CIMedia" syncable="YES">
+        <attribute name="contentType" optional="YES" attributeType="String" syncable="YES"/>
+        <attribute name="descriptionField" optional="YES" attributeType="String" syncable="YES"/>
+        <attribute name="identifier" optional="YES" attributeType="String" indexed="YES" syncable="YES"/>
+        <attribute name="mediaUrl" optional="YES" attributeType="String" syncable="YES"/>
+        <attribute name="name" optional="YES" attributeType="String" syncable="YES"/>
+        <attribute name="originalFileName" optional="YES" attributeType="String" syncable="YES"/>
+        <attribute name="thumbnailUrl" optional="YES" attributeType="String" syncable="YES"/>
+        <attribute name="type" optional="YES" attributeType="String" syncable="YES"/>
+        <relationship name="element" optional="YES" maxCount="1" deletionRule="Nullify" destinationEntity="CIElement" inverseName="media" inverseEntity="CIElement" syncable="YES"/>
+    </entity>
+    <entity name="CIPatient" representedClassName=".CIPatient" syncable="YES">
+        <attribute name="dateOfBirth" attributeType="Date" syncable="YES"/>
+        <attribute name="firstName" attributeType="String" syncable="YES"/>
+        <attribute name="gender" attributeType="Integer 16" defaultValueString="0" syncable="YES"/>
+        <attribute name="hashedIdentifier" optional="YES" attributeType="String" syncable="YES"/>
+        <attribute name="identifier" attributeType="String" syncable="YES"/>
+        <attribute name="status" attributeType="Integer 16" defaultValueString="0" syncable="YES"/>
+        <relationship name="connectionInfo" maxCount="1" deletionRule="Nullify" destinationEntity="CIConnectionInfo" inverseName="patient" inverseEntity="CIConnectionInfo" syncable="YES"/>
+    </entity>
+    <entity name="CIProtocol" representedClassName=".CIProtocol" isAbstract="YES" syncable="YES">
+        <attribute name="eTag" optional="YES" attributeType="String" syncable="YES"/>
+        <attribute name="firstProtocolElementId" optional="YES" attributeType="String" syncable="YES"/>
+        <attribute name="identifier" attributeType="String" indexed="YES" syncable="YES"/>
+        <attribute name="isPrivate" optional="YES" attributeType="Boolean" syncable="YES"/>
+        <relationship name="name" optional="YES" maxCount="1" deletionRule="Cascade" destinationEntity="CIDisplayBlock" inverseName="ciProtocol" inverseEntity="CIDisplayBlock" syncable="YES"/>
+        <relationship name="protocolElements" optional="YES" toMany="YES" deletionRule="Cascade" ordered="YES" destinationEntity="CIProtocolElement" inverseName="ciProtocol" inverseEntity="CIProtocolElement" syncable="YES"/>
+    </entity>
+    <entity name="CIProtocolElement" representedClassName=".CIProtocolElement" syncable="YES">
+        <attribute name="identifier" optional="YES" attributeType="String" indexed="YES" syncable="YES"/>
+        <attribute name="nextProtocolElementId" optional="YES" attributeType="String" syncable="YES"/>
+        <attribute name="sort" optional="YES" attributeType="Integer 32" defaultValueString="0" syncable="YES"/>
+        <relationship name="alerts" optional="YES" toMany="YES" deletionRule="Cascade" destinationEntity="CIAlert" inverseName="cIProtocolElement" inverseEntity="CIAlert" syncable="YES"/>
+        <relationship name="branches" optional="YES" toMany="YES" deletionRule="Cascade" destinationEntity="CIBranch" inverseName="protocolElement" inverseEntity="CIBranch" syncable="YES"/>
+        <relationship name="ciProtocol" optional="YES" maxCount="1" deletionRule="Nullify" destinationEntity="CIProtocol" inverseName="protocolElements" inverseEntity="CIProtocol" syncable="YES"/>
+        <relationship name="element" optional="YES" maxCount="1" deletionRule="Cascade" destinationEntity="CIElement" inverseName="ciProtocolElement" inverseEntity="CIElement" syncable="YES"/>
+        <relationship name="healthSessionElement" optional="YES" maxCount="1" deletionRule="Cascade" destinationEntity="CIHealthSessionElement" inverseName="question" inverseEntity="CIHealthSessionElement" syncable="YES"/>
+    </entity>
+    <entity name="CIRecurrenceRule" representedClassName=".CIRecurrenceRule" syncable="YES">
+        <attribute name="endDate" optional="YES" attributeType="Date" syncable="YES"/>
+        <attribute name="frequency" attributeType="Integer 16" minValueString="0" maxValueString="3" defaultValueString="0" syncable="YES"/>
+        <attribute name="interval" attributeType="Integer 16" minValueString="0" defaultValueString="0" syncable="YES"/>
+        <attribute name="monthdays" attributeType="Integer 32" defaultValueString="0" syncable="YES"/>
+        <attribute name="startDate" attributeType="Date" syncable="YES"/>
+        <attribute name="weekdays" attributeType="Integer 16" defaultValueString="0" syncable="YES"/>
+        <relationship name="calendarEvent" maxCount="1" deletionRule="Nullify" destinationEntity="CICalendarEvent" inverseName="recurrenceRules" inverseEntity="CICalendarEvent" syncable="YES"/>
+    </entity>
+    <entity name="CIReminder" representedClassName="CIReminder" syncable="YES">
+        <attribute name="dayMask" optional="YES" attributeType="String" syncable="YES"/>
+        <attribute name="endDate" optional="YES" attributeType="Date" syncable="YES"/>
+        <attribute name="expirationInHours" optional="YES" attributeType="Integer 32" defaultValueString="0" syncable="YES"/>
+        <attribute name="isDefault" optional="YES" attributeType="Boolean" syncable="YES"/>
+        <attribute name="isSubmitted" optional="YES" attributeType="Boolean" syncable="YES"/>
+        <attribute name="recurrenceId" optional="YES" attributeType="Integer 32" defaultValueString="0" syncable="YES"/>
+        <attribute name="startDate" optional="YES" attributeType="Date" syncable="YES"/>
+        <attribute name="text" optional="YES" attributeType="String" syncable="YES"/>
+        <attribute name="uid" optional="YES" attributeType="String" syncable="YES"/>
+    </entity>
+    <entity name="CISelectionAnswerChoice" representedClassName=".CISelectionAnswerChoice" syncable="YES">
+        <attribute name="identifier" optional="YES" attributeType="String" indexed="YES" syncable="YES"/>
+        <attribute name="isOpenEnded" optional="YES" attributeType="Boolean" syncable="YES"/>
+        <relationship name="answerString" optional="YES" maxCount="1" deletionRule="Cascade" destinationEntity="CIDisplayBlock" inverseName="ciSelectionChoice" inverseEntity="CIDisplayBlock" syncable="YES"/>
+        <relationship name="cIAnswerSet" maxCount="1" deletionRule="Nullify" destinationEntity="CIAnswerSet" inverseName="selectionAnswerChoices" inverseEntity="CIAnswerSet" syncable="YES"/>
+    </entity>
+    <entity name="CIThreshold" representedClassName="CIThreshold" syncable="YES">
+        <attribute name="customerId" optional="YES" attributeType="Integer 16" defaultValueString="0" syncable="YES"/>
+        <attribute name="identifier" optional="YES" attributeType="String" syncable="YES"/>
+        <attribute name="maxValue" optional="YES" attributeType="Double" defaultValueString="0" syncable="YES"/>
+        <attribute name="minValue" optional="YES" attributeType="Double" defaultValueString="0" syncable="YES"/>
+        <attribute name="name" optional="YES" attributeType="String" syncable="YES"/>
+        <attribute name="type" optional="YES" attributeType="String" syncable="YES"/>
+        <attribute name="unit" optional="YES" attributeType="String" syncable="YES"/>
+        <relationship name="alert" optional="YES" maxCount="1" deletionRule="Nullify" destinationEntity="CIAlert" inverseName="ciThreshold" inverseEntity="CIAlert" syncable="YES"/>
+    </entity>
+    <elements>
+        <element name="CIAction" positionX="0" positionY="0" width="128" height="90"/>
+        <element name="CIAlert" positionX="0" positionY="0" width="128" height="135"/>
+        <element name="CIAnswerChoiceId" positionX="0" positionY="0" width="128" height="150"/>
+        <element name="CIAnswerSet" positionX="0" positionY="0" width="128" height="225"/>
+        <element name="CIAssessmentMedia" positionX="0" positionY="0" width="128" height="165"/>
+        <element name="CIBranch" positionX="0" positionY="0" width="128" height="105"/>
+        <element name="CICalendarEvent" positionX="0" positionY="0" width="128" height="165"/>
+        <element name="CICalendarEventOccurrence" positionX="0" positionY="0" width="128" height="165"/>
+        <element name="CICalendarEventProtocol" positionX="18" positionY="144" width="128" height="60"/>
+        <element name="CICaringNote" positionX="0" positionY="0" width="128" height="75"/>
+        <element name="CICaringNotesQueue" positionX="0" positionY="0" width="128" height="60"/>
+        <element name="CICondition" positionX="0" positionY="0" width="128" height="120"/>
+        <element name="CIConnectionInfo" positionX="0" positionY="0" width="128" height="210"/>
+        <element name="CIDefaultSession" positionX="18" positionY="144" width="128" height="90"/>
+        <element name="CIDefaultSessionProtocol" positionX="27" positionY="153" width="128" height="60"/>
+        <element name="CIDisplayBlock" positionX="0" positionY="0" width="128" height="210"/>
+        <element name="CIElement" positionX="0" positionY="0" width="128" height="255"/>
+        <element name="CIHealthSession" positionX="0" positionY="0" width="128" height="195"/>
+        <element name="CIHealthSessionElement" positionX="0" positionY="0" width="128" height="300"/>
+        <element name="CIHealthSessionElementValue" positionX="0" positionY="0" width="128" height="180"/>
+        <element name="CIHealthSessionProtocol" positionX="9" positionY="135" width="128" height="60"/>
+        <element name="CIMeasurement" positionX="0" positionY="0" width="128" height="210"/>
+        <element name="CIMeasurementValue" positionX="0" positionY="0" width="128" height="135"/>
+        <element name="CIMedia" positionX="0" positionY="0" width="128" height="180"/>
+        <element name="CIPatient" positionX="0" positionY="0" width="128" height="150"/>
+        <element name="CIProtocol" positionX="0" positionY="0" width="128" height="135"/>
+        <element name="CIProtocolElement" positionX="0" positionY="0" width="128" height="165"/>
+        <element name="CIRecurrenceRule" positionX="0" positionY="0" width="128" height="150"/>
+        <element name="CIReminder" positionX="0" positionY="0" width="128" height="180"/>
+        <element name="CISelectionAnswerChoice" positionX="0" positionY="0" width="128" height="105"/>
+        <element name="CIThreshold" positionX="0" positionY="0" width="128" height="165"/>
+    </elements>
+</model>

@@ -1,0 +1,26 @@
+# Generated files in sqlcipher
+################################
+
+sqlcipher/Makefile
+sqlcipher/config.status
+sqlcipher/libtool
+sqlcipher/sqlcipher.pc
+sqlcipher/tsrc/vdbe.c
+sqlcipher/.target_source
+sqlcipher/config.log
+
+.DS_store
+xcuserdata
+xcuserdata/
+
+CIAppliance.xcodeproj/project.xcworkspace/xcshareddata/
+CIAppliance.xcodeproj/project.xcworkspace/xcuserdata/
+CIAppliance.xcodeproj/xcuserdata/orenleavitt.xcuserdatad/
+CorePlot/CorePlot-CocoaTouch.xcodeproj/xcuserdata/orenleavitt.xcuserdatad/
+sqlcipher/sqlcipher.xcodeproj/xcuserdata/orenleavitt.xcuserdatad/
+
+config.log
+
+
+# Emacs
+*~

@@ -1,0 +1,531 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 50;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		3B57339A237B354B00611B4E /* DataExtension.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B573399237B354B00611B4E /* DataExtension.swift */; };
+		3B5733A0237B381100611B4E /* Utilities.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B57339F237B381100611B4E /* Utilities.swift */; };
+		3B5733AC237B3F4300611B4E /* ciKeyGeneration.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B5733AB237B3F4300611B4E /* ciKeyGeneration.swift */; };
+		3B5733B2237B413000611B4E /* ciDeviceGeneration.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B5733B1237B413000611B4E /* ciDeviceGeneration.swift */; };
+		3B5733C4237C735100611B4E /* Log.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B5733C3237C735100611B4E /* Log.swift */; };
+		3B5733D4237C7E0700611B4E /* CIMaestroPatient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B5733D3237C7E0700611B4E /* CIMaestroPatient.swift */; };
+		3B573418237CBF3F00611B4E /* ciJWT.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B573417237CBF3F00611B4E /* ciJWT.swift */; };
+		3B74652823679ED1001CB8F2 /* CIMaestroSDK.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 3B74651E23679ED1001CB8F2 /* CIMaestroSDK.framework */; };
+		3B74652D23679ED1001CB8F2 /* CIMaestroSDKTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B74652C23679ED1001CB8F2 /* CIMaestroSDKTests.swift */; };
+		3B74652F23679ED1001CB8F2 /* CIMaestroSDK.h in Headers */ = {isa = PBXBuildFile; fileRef = 3B74652123679ED1001CB8F2 /* CIMaestroSDK.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3B74653923679FE0001CB8F2 /* Globals.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B74653823679FE0001CB8F2 /* Globals.swift */; };
+		3B74653B2367A649001CB8F2 /* CIMaestroSDK.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B74653A2367A649001CB8F2 /* CIMaestroSDK.swift */; };
+		3B74653D2367A673001CB8F2 /* CIMaestroVital.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B74653C2367A673001CB8F2 /* CIMaestroVital.swift */; };
+		3B74653F2367A7A7001CB8F2 /* CIMaestroDevice.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B74653E2367A7A7001CB8F2 /* CIMaestroDevice.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		3B74652923679ED1001CB8F2 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 3B74651523679ED1001CB8F2 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 3B74651D23679ED1001CB8F2;
+			remoteInfo = CIMaestroSDK;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		3B573399237B354B00611B4E /* DataExtension.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DataExtension.swift; sourceTree = "<group>"; };
+		3B57339F237B381100611B4E /* Utilities.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Utilities.swift; sourceTree = "<group>"; };
+		3B5733AB237B3F4300611B4E /* ciKeyGeneration.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ciKeyGeneration.swift; sourceTree = "<group>"; };
+		3B5733B1237B413000611B4E /* ciDeviceGeneration.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ciDeviceGeneration.swift; sourceTree = "<group>"; };
+		3B5733C3237C735100611B4E /* Log.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = Log.swift; sourceTree = "<group>"; };
+		3B5733D3237C7E0700611B4E /* CIMaestroPatient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CIMaestroPatient.swift; sourceTree = "<group>"; };
+		3B573417237CBF3F00611B4E /* ciJWT.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ciJWT.swift; sourceTree = "<group>"; };
+		3B74651E23679ED1001CB8F2 /* CIMaestroSDK.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = CIMaestroSDK.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		3B74652123679ED1001CB8F2 /* CIMaestroSDK.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CIMaestroSDK.h; sourceTree = "<group>"; };
+		3B74652223679ED1001CB8F2 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		3B74652723679ED1001CB8F2 /* CIMaestroSDKTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = CIMaestroSDKTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		3B74652C23679ED1001CB8F2 /* CIMaestroSDKTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CIMaestroSDKTests.swift; sourceTree = "<group>"; };
+		3B74652E23679ED1001CB8F2 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		3B74653823679FE0001CB8F2 /* Globals.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Globals.swift; sourceTree = "<group>"; };
+		3B74653A2367A649001CB8F2 /* CIMaestroSDK.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CIMaestroSDK.swift; sourceTree = "<group>"; };
+		3B74653C2367A673001CB8F2 /* CIMaestroVital.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CIMaestroVital.swift; sourceTree = "<group>"; };
+		3B74653E2367A7A7001CB8F2 /* CIMaestroDevice.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CIMaestroDevice.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		3B74651B23679ED1001CB8F2 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3B74652423679ED1001CB8F2 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3B74652823679ED1001CB8F2 /* CIMaestroSDK.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		3B5733A9237B3F0100611B4E /* Other */ = {
+			isa = PBXGroup;
+			children = (
+				3B573399237B354B00611B4E /* DataExtension.swift */,
+				3B57339F237B381100611B4E /* Utilities.swift */,
+				3B5733C3237C735100611B4E /* Log.swift */,
+			);
+			path = Other;
+			sourceTree = "<group>";
+		};
+		3B5733AA237B3F1D00611B4E /* Generators */ = {
+			isa = PBXGroup;
+			children = (
+				3B5733AB237B3F4300611B4E /* ciKeyGeneration.swift */,
+				3B573417237CBF3F00611B4E /* ciJWT.swift */,
+				3B5733B1237B413000611B4E /* ciDeviceGeneration.swift */,
+			);
+			path = Generators;
+			sourceTree = "<group>";
+		};
+		3B74651423679ED1001CB8F2 = {
+			isa = PBXGroup;
+			children = (
+				3B74652023679ED1001CB8F2 /* CIMaestroSDK */,
+				3B74652B23679ED1001CB8F2 /* CIMaestroSDKTests */,
+				3B74651F23679ED1001CB8F2 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		3B74651F23679ED1001CB8F2 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				3B74651E23679ED1001CB8F2 /* CIMaestroSDK.framework */,
+				3B74652723679ED1001CB8F2 /* CIMaestroSDKTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		3B74652023679ED1001CB8F2 /* CIMaestroSDK */ = {
+			isa = PBXGroup;
+			children = (
+				3B74652123679ED1001CB8F2 /* CIMaestroSDK.h */,
+				3B74653823679FE0001CB8F2 /* Globals.swift */,
+				3B74653A2367A649001CB8F2 /* CIMaestroSDK.swift */,
+				3B74653C2367A673001CB8F2 /* CIMaestroVital.swift */,
+				3B74653E2367A7A7001CB8F2 /* CIMaestroDevice.swift */,
+				3B5733D3237C7E0700611B4E /* CIMaestroPatient.swift */,
+				3B5733AA237B3F1D00611B4E /* Generators */,
+				3B5733A9237B3F0100611B4E /* Other */,
+				3B74652223679ED1001CB8F2 /* Info.plist */,
+			);
+			path = CIMaestroSDK;
+			sourceTree = "<group>";
+		};
+		3B74652B23679ED1001CB8F2 /* CIMaestroSDKTests */ = {
+			isa = PBXGroup;
+			children = (
+				3B74652C23679ED1001CB8F2 /* CIMaestroSDKTests.swift */,
+				3B74652E23679ED1001CB8F2 /* Info.plist */,
+			);
+			path = CIMaestroSDKTests;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXHeadersBuildPhase section */
+		3B74651923679ED1001CB8F2 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3B74652F23679ED1001CB8F2 /* CIMaestroSDK.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXHeadersBuildPhase section */
+
+/* Begin PBXNativeTarget section */
+		3B74651D23679ED1001CB8F2 /* CIMaestroSDK */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 3B74653223679ED1001CB8F2 /* Build configuration list for PBXNativeTarget "CIMaestroSDK" */;
+			buildPhases = (
+				3B74651923679ED1001CB8F2 /* Headers */,
+				3B74651A23679ED1001CB8F2 /* Sources */,
+				3B74651B23679ED1001CB8F2 /* Frameworks */,
+				3B74651C23679ED1001CB8F2 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = CIMaestroSDK;
+			productName = CIMaestroSDK;
+			productReference = 3B74651E23679ED1001CB8F2 /* CIMaestroSDK.framework */;
+			productType = "com.apple.product-type.framework";
+		};
+		3B74652623679ED1001CB8F2 /* CIMaestroSDKTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 3B74653523679ED1001CB8F2 /* Build configuration list for PBXNativeTarget "CIMaestroSDKTests" */;
+			buildPhases = (
+				3B74652323679ED1001CB8F2 /* Sources */,
+				3B74652423679ED1001CB8F2 /* Frameworks */,
+				3B74652523679ED1001CB8F2 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				3B74652A23679ED1001CB8F2 /* PBXTargetDependency */,
+			);
+			name = CIMaestroSDKTests;
+			productName = CIMaestroSDKTests;
+			productReference = 3B74652723679ED1001CB8F2 /* CIMaestroSDKTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		3B74651523679ED1001CB8F2 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 1110;
+				LastUpgradeCheck = 1110;
+				ORGANIZATIONNAME = "Joseph A Bennett";
+				TargetAttributes = {
+					3B74651D23679ED1001CB8F2 = {
+						CreatedOnToolsVersion = 11.1;
+						LastSwiftMigration = 1110;
+					};
+					3B74652623679ED1001CB8F2 = {
+						CreatedOnToolsVersion = 11.1;
+					};
+				};
+			};
+			buildConfigurationList = 3B74651823679ED1001CB8F2 /* Build configuration list for PBXProject "CIMaestroSDK" */;
+			compatibilityVersion = "Xcode 9.3";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 3B74651423679ED1001CB8F2;
+			productRefGroup = 3B74651F23679ED1001CB8F2 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				3B74651D23679ED1001CB8F2 /* CIMaestroSDK */,
+				3B74652623679ED1001CB8F2 /* CIMaestroSDKTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		3B74651C23679ED1001CB8F2 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3B74652523679ED1001CB8F2 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		3B74651A23679ED1001CB8F2 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3B5733AC237B3F4300611B4E /* ciKeyGeneration.swift in Sources */,
+				3B5733A0237B381100611B4E /* Utilities.swift in Sources */,
+				3B5733C4237C735100611B4E /* Log.swift in Sources */,
+				3B74653D2367A673001CB8F2 /* CIMaestroVital.swift in Sources */,
+				3B573418237CBF3F00611B4E /* ciJWT.swift in Sources */,
+				3B5733B2237B413000611B4E /* ciDeviceGeneration.swift in Sources */,
+				3B74653B2367A649001CB8F2 /* CIMaestroSDK.swift in Sources */,
+				3B57339A237B354B00611B4E /* DataExtension.swift in Sources */,
+				3B74653923679FE0001CB8F2 /* Globals.swift in Sources */,
+				3B74653F2367A7A7001CB8F2 /* CIMaestroDevice.swift in Sources */,
+				3B5733D4237C7E0700611B4E /* CIMaestroPatient.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3B74652323679ED1001CB8F2 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3B74652D23679ED1001CB8F2 /* CIMaestroSDKTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		3B74652A23679ED1001CB8F2 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 3B74651D23679ED1001CB8F2 /* CIMaestroSDK */;
+			targetProxy = 3B74652923679ED1001CB8F2 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		3B74653023679ED1001CB8F2 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		3B74653123679ED1001CB8F2 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		3B74653323679ED1001CB8F2 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUILD_LIBRARY_FOR_DISTRIBUTION = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 7;
+				DEFINES_MODULE = YES;
+				DEVELOPMENT_TEAM = PMXMJKJX56;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				INFOPLIST_FILE = CIMaestroSDK/Info.plist;
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 11.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MARKETING_VERSION = 0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.careinnovations.CIMaestroSDK;
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SKIP_INSTALL = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		3B74653423679ED1001CB8F2 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUILD_LIBRARY_FOR_DISTRIBUTION = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 7;
+				DEFINES_MODULE = YES;
+				DEVELOPMENT_TEAM = PMXMJKJX56;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				INFOPLIST_FILE = CIMaestroSDK/Info.plist;
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 11.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MARKETING_VERSION = 0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.careinnovations.CIMaestroSDK;
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		3B74653623679ED1001CB8F2 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = JFZ3C8EYWJ;
+				INFOPLIST_FILE = CIMaestroSDKTests/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.careinnovations.CICommonDeviceSDK.CIMaestroSDKTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		3B74653723679ED1001CB8F2 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = JFZ3C8EYWJ;
+				INFOPLIST_FILE = CIMaestroSDKTests/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.careinnovations.CICommonDeviceSDK.CIMaestroSDKTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		3B74651823679ED1001CB8F2 /* Build configuration list for PBXProject "CIMaestroSDK" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3B74653023679ED1001CB8F2 /* Debug */,
+				3B74653123679ED1001CB8F2 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		3B74653223679ED1001CB8F2 /* Build configuration list for PBXNativeTarget "CIMaestroSDK" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3B74653323679ED1001CB8F2 /* Debug */,
+				3B74653423679ED1001CB8F2 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		3B74653523679ED1001CB8F2 /* Build configuration list for PBXNativeTarget "CIMaestroSDKTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3B74653623679ED1001CB8F2 /* Debug */,
+				3B74653723679ED1001CB8F2 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 3B74651523679ED1001CB8F2 /* Project object */;
+}

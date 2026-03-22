@@ -1,0 +1,2127 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 50;
+	objects = {
+
+/* Begin PBXAggregateTarget section */
+		65160C80266A755F004B4F65 /* Universal */ = {
+			isa = PBXAggregateTarget;
+			buildConfigurationList = 65160C83266A755F004B4F65 /* Build configuration list for PBXAggregateTarget "Universal" */;
+			buildPhases = (
+				65160C87266A7564004B4F65 /* ShellScript */,
+			);
+			dependencies = (
+			);
+			name = Universal;
+			productName = Universal;
+		};
+/* End PBXAggregateTarget section */
+
+/* Begin PBXBuildFile section */
+		18199925230316A4009D153F /* CICommonDeviceSDK.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 1819991B230316A4009D153F /* CICommonDeviceSDK.framework */; };
+		1819992A230316A4009D153F /* CICommonDeviceSDKTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 18199929230316A4009D153F /* CICommonDeviceSDKTests.swift */; };
+		18199937230317B3009D153F /* CIDeviceSDK.swift in Sources */ = {isa = PBXBuildFile; fileRef = 18199936230317B3009D153F /* CIDeviceSDK.swift */; };
+		1819993923031831009D153F /* Globals.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1819993823031831009D153F /* Globals.swift */; };
+		1819996423032ABE009D153F /* Log.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1819996323032ABE009D153F /* Log.swift */; };
+		1819997523034D22009D153F /* waRPMScale100.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1819997423034D22009D153F /* waRPMScale100.swift */; };
+		1819997723034F3E009D153F /* Bluetooth.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1819997623034F3E009D153F /* Bluetooth.swift */; };
+		1819998523035B79009D153F /* Device.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1819998423035B79009D153F /* Device.swift */; };
+		181999A52305C668009D153F /* ciUtilities.swift in Sources */ = {isa = PBXBuildFile; fileRef = 181999A42305C668009D153F /* ciUtilities.swift */; };
+		182013CD231774C700B6BF2A /* and651BLE.swift in Sources */ = {isa = PBXBuildFile; fileRef = 182013CC231774C700B6BF2A /* and651BLE.swift */; };
+		182013FE231C423300B6BF2A /* obs_battery_service.swift in Sources */ = {isa = PBXBuildFile; fileRef = 182013FD231C423300B6BF2A /* obs_battery_service.swift */; };
+		1820141B231C5BC800B6BF2A /* obs_blood_pressure.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1820141A231C5BC800B6BF2A /* obs_blood_pressure.swift */; };
+		18241F552343F7380074C445 /* obc_glucose_features.swift in Sources */ = {isa = PBXBuildFile; fileRef = 18241F542343F7380074C445 /* obc_glucose_features.swift */; };
+		18241F692344093C0074C445 /* obs_glucose.swift in Sources */ = {isa = PBXBuildFile; fileRef = 18241F682344093C0074C445 /* obs_glucose.swift */; };
+		18241F7B23440F4E0074C445 /* obc_glucose_measurement.swift in Sources */ = {isa = PBXBuildFile; fileRef = 18241F7A23440F4E0074C445 /* obc_glucose_measurement.swift */; };
+		18241F8523455C800074C445 /* CICommonDevice.swift in Sources */ = {isa = PBXBuildFile; fileRef = 18241F8423455C800074C445 /* CICommonDevice.swift */; };
+		185A0D6E233ACD56000C38A0 /* waXferAppToDeviceCharacteristic.swift in Sources */ = {isa = PBXBuildFile; fileRef = 185A0D6D233ACD56000C38A0 /* waXferAppToDeviceCharacteristic.swift */; };
+		185A0D88233ADCCE000C38A0 /* waXferDeviceToAppCharacteristic.swift in Sources */ = {isa = PBXBuildFile; fileRef = 185A0D87233ADCCE000C38A0 /* waXferDeviceToAppCharacteristic.swift */; };
+		187E0BFD235777CD00C8388F /* ci_obc_template.swift in Sources */ = {isa = PBXBuildFile; fileRef = 187E0BFC235777CD00C8388F /* ci_obc_template.swift */; };
+		187E0C102357882000C8388F /* ci_obs_template.swift in Sources */ = {isa = PBXBuildFile; fileRef = 187E0C0F2357882000C8388F /* ci_obs_template.swift */; };
+		187E0C1623578DD400C8388F /* ihMambo2.swift in Sources */ = {isa = PBXBuildFile; fileRef = 187E0C1523578DD400C8388F /* ihMambo2.swift */; };
+		188809A9230B4350009FFD50 /* obs_device_information.swift in Sources */ = {isa = PBXBuildFile; fileRef = 188809A8230B4350009FFD50 /* obs_device_information.swift */; };
+		188809B1230B4DFC009FFD50 /* waSureBP.swift in Sources */ = {isa = PBXBuildFile; fileRef = 188809B0230B4DFC009FFD50 /* waSureBP.swift */; };
+		188809D8230B6CC4009FFD50 /* waCommonDevice.swift in Sources */ = {isa = PBXBuildFile; fileRef = 188809D7230B6CC4009FFD50 /* waCommonDevice.swift */; };
+		1889F1E02326AA65000594FD /* obs_pulse_oximeter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1889F1DF2326AA65000594FD /* obs_pulse_oximeter.swift */; };
+		1889F1E32326AEB6000594FD /* nonin3230.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1889F1E22326AEB6000594FD /* nonin3230.swift */; };
+		1889F1EB2326B99E000594FD /* obs_current_time.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1889F1EA2326B99E000594FD /* obs_current_time.swift */; };
+		18D389C72342938E0063C116 /* waBatteryStatusCharacteristic.swift in Sources */ = {isa = PBXBuildFile; fileRef = 18D389C62342938E0063C116 /* waBatteryStatusCharacteristic.swift */; };
+		18D389C9234295130063C116 /* waWeightMeasurementCharacteristic.swift in Sources */ = {isa = PBXBuildFile; fileRef = 18D389C8234295130063C116 /* waWeightMeasurementCharacteristic.swift */; };
+		18D389D2234297A00063C116 /* waBloodPressureMeasurementCharacteristic.swift in Sources */ = {isa = PBXBuildFile; fileRef = 18D389D1234297A00063C116 /* waBloodPressureMeasurementCharacteristic.swift */; };
+		18D389D923429CB30063C116 /* obc_plx_features.swift in Sources */ = {isa = PBXBuildFile; fileRef = 18D389D823429CB30063C116 /* obc_plx_features.swift */; };
+		18D389DB23429E810063C116 /* obc_plx_spot_check_measurement.swift in Sources */ = {isa = PBXBuildFile; fileRef = 18D389DA23429E810063C116 /* obc_plx_spot_check_measurement.swift */; };
+		18D389DD23429FF30063C116 /* ob_date_time.swift in Sources */ = {isa = PBXBuildFile; fileRef = 18D389DC23429FF30063C116 /* ob_date_time.swift */; };
+		18D389E02342A2470063C116 /* obc_blood_pressure_feature.swift in Sources */ = {isa = PBXBuildFile; fileRef = 18D389DF2342A2470063C116 /* obc_blood_pressure_feature.swift */; };
+		18D389E62342A3F40063C116 /* obc_blood_pressure_measurement.swift in Sources */ = {isa = PBXBuildFile; fileRef = 18D389E52342A3F40063C116 /* obc_blood_pressure_measurement.swift */; };
+		18D389F02342A8260063C116 /* obc_date_time.swift in Sources */ = {isa = PBXBuildFile; fileRef = 18D389EF2342A8260063C116 /* obc_date_time.swift */; };
+		18D389F62342AAA50063C116 /* and651CustomCharacteristic.swift in Sources */ = {isa = PBXBuildFile; fileRef = 18D389F52342AAA50063C116 /* and651CustomCharacteristic.swift */; };
+		18D389FF2342B14E0063C116 /* BluetoothIDs.swift in Sources */ = {isa = PBXBuildFile; fileRef = 18D389FE2342B14E0063C116 /* BluetoothIDs.swift */; };
+		18D38A262343EE060063C116 /* rocheAccuChek.swift in Sources */ = {isa = PBXBuildFile; fileRef = 18D38A252343EE060063C116 /* rocheAccuChek.swift */; };
+		299EAF000F716F1A5F59DA02 /* Pods_CICommonDeviceSDKTests.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = AF1BE71947B0E295F5646AAF /* Pods_CICommonDeviceSDKTests.framework */; };
+		3B019E0726448E83003BD659 /* AliveCor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B019E0626448E83003BD659 /* AliveCor.swift */; };
+		3B019E0B26448F3D003BD659 /* acMonitor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B019E0A26448F3C003BD659 /* acMonitor.swift */; };
+		3B019E532644CF35003BD659 /* acNavViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B019E522644CF35003BD659 /* acNavViewController.swift */; };
+		3B0411712486C288004E7857 /* ihMamboUtilities.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B0411702486C288004E7857 /* ihMamboUtilities.swift */; };
+		3B04137024A17DA7004E7857 /* ihMambo2Measurements.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B04136F24A17DA7004E7857 /* ihMambo2Measurements.swift */; };
+		3B04138024A26790004E7857 /* ihMambo2NotificationPackage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B04137F24A26790004E7857 /* ihMambo2NotificationPackage.swift */; };
+		3B0D7C392542068B0068BDF5 /* foraIR20.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B0D7C382542068B0068BDF5 /* foraIR20.swift */; };
+		3B0D7C3D2542069A0068BDF5 /* foraIR20Service.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B0D7C3C2542069A0068BDF5 /* foraIR20Service.swift */; };
+		3B0D7C41254206A60068BDF5 /* foraIR20Characteristic.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B0D7C40254206A60068BDF5 /* foraIR20Characteristic.swift */; };
+		3B0D7C59254223E60068BDF5 /* foraPremiumV10.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B0D7C58254223E60068BDF5 /* foraPremiumV10.swift */; };
+		3B0D7C5D254223F80068BDF5 /* foraPremiumV10Service.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B0D7C5C254223F80068BDF5 /* foraPremiumV10Service.swift */; };
+		3B0D7C61254224030068BDF5 /* foraPremiumV10Characteristic.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B0D7C60254224030068BDF5 /* foraPremiumV10Characteristic.swift */; };
+		3B29C46F2644883E006BC11B /* AliveCorAuthorize.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B29C46E2644883E006BC11B /* AliveCorAuthorize.swift */; };
+		3B2A99E124C8A0E200191B8E /* adfB06.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B2A99E024C8A0E200191B8E /* adfB06.swift */; };
+		3B2A99E724C8A57700191B8E /* adfB06Measurement.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B2A99E624C8A57700191B8E /* adfB06Measurement.swift */; };
+		3B2A99E924C8A71B00191B8E /* adfB06CustomService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B2A99E824C8A71B00191B8E /* adfB06CustomService.swift */; };
+		3B2BE43D23DF5B0B0072E8D1 /* ptsUtilities.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B2BE43C23DF5B0B0072E8D1 /* ptsUtilities.swift */; };
+		3B2BE44323E1F56F0072E8D1 /* ptsVoltage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B2BE44223E1F56F0072E8D1 /* ptsVoltage.swift */; };
+		3B549CDA243CE48C004E9680 /* iHealthBP5.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B549CD9243CE48C004E9680 /* iHealthBP5.swift */; };
+		3B62A67C2718A5E900A30376 /* bcsdDeviceInformationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B62A67B2718A5E900A30376 /* bcsdDeviceInformationService.swift */; };
+		3B62A67E2718A61300A30376 /* bcsdDISCharacteristic.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B62A67D2718A61300A30376 /* bcsdDISCharacteristic.swift */; };
+		3B6316AF26A894A200BE047A /* AliveCorKitLite.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 3B6316AD26A894A200BE047A /* AliveCorKitLite.framework */; };
+		3B6316B026A894A200BE047A /* AliveCorKitAssets.bundle in Resources */ = {isa = PBXBuildFile; fileRef = 3B6316AE26A894A200BE047A /* AliveCorKitAssets.bundle */; };
+		3B67E96A286A503C00638AD3 /* bcsdTimeService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B67E969286A503C00638AD3 /* bcsdTimeService.swift */; };
+		3B67E96C286A6B7600638AD3 /* bcsdTimeDeviceTimeRequestCharacteristic.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B67E96B286A6B7600638AD3 /* bcsdTimeDeviceTimeRequestCharacteristic.swift */; };
+		3B67E96E286A6B8500638AD3 /* bcsdTimeCurrentDeviceTimeCharacteristic.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B67E96D286A6B8500638AD3 /* bcsdTimeCurrentDeviceTimeCharacteristic.swift */; };
+		3B67E970286A6B9400638AD3 /* bcsdTimeTimeServiceRequestCharacteristic.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B67E96F286A6B9400638AD3 /* bcsdTimeTimeServiceRequestCharacteristic.swift */; };
+		3B6B00E82459D28300CFE13D /* omronBP.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B6B00E72459D28300CFE13D /* omronBP.swift */; };
+		3B757C7724D08018001B50A6 /* README.md in Resources */ = {isa = PBXBuildFile; fileRef = 3B757C7624D08018001B50A6 /* README.md */; };
+		3B757C7924D08169001B50A6 /* adfB102W.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B757C7824D08169001B50A6 /* adfB102W.swift */; };
+		3B757C7B24D081D6001B50A6 /* adfB102WCustomService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B757C7A24D081D6001B50A6 /* adfB102WCustomService.swift */; };
+		3B757C7D24D084E3001B50A6 /* adfB102WMeasurementCharacteristic.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B757C7C24D084E3001B50A6 /* adfB102WMeasurementCharacteristic.swift */; };
+		3B757C9324D1CA8E001B50A6 /* adfB883.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B757C9224D1CA8E001B50A6 /* adfB883.swift */; };
+		3B757C9524D1D9CB001B50A6 /* adfB883CustomService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B757C9424D1D9CB001B50A6 /* adfB883CustomService.swift */; };
+		3B757C9724D1DA1D001B50A6 /* adfB883MeasurementCharacteristic.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B757C9624D1DA1C001B50A6 /* adfB883MeasurementCharacteristic.swift */; };
+		3B757CAD24D21E53001B50A6 /* adfCommon.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B757CAC24D21E53001B50A6 /* adfCommon.swift */; };
+		3B7A00DC2874D9BE00615D85 /* bcsdScanner.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B7A00DB2874D9BE00615D85 /* bcsdScanner.swift */; };
+		3B88492527DACB6B002D791C /* bcsd_char_template.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B88492427DACB6B002D791C /* bcsd_char_template.swift */; };
+		3B88492727DACBE2002D791C /* bcsd_serv_template.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B88492627DACBE2002D791C /* bcsd_serv_template.swift */; };
+		3BA3846A24E30DC000B5AC4D /* j1790.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BA3846924E30DC000B5AC4D /* j1790.swift */; };
+		3BA3846C24E30E6300B5AC4D /* obs_heart_rate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BA3846B24E30E6300B5AC4D /* obs_heart_rate.swift */; };
+		3BA3846E24E30EEE00B5AC4D /* obc_heart_rate_measurement.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BA3846D24E30EEE00B5AC4D /* obc_heart_rate_measurement.swift */; };
+		3BA3847024E30EFA00B5AC4D /* obc_body_sensor_location.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BA3846F24E30EFA00B5AC4D /* obc_body_sensor_location.swift */; };
+		3BA3847224E3101100B5AC4D /* j1790CustomService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BA3847124E3101100B5AC4D /* j1790CustomService.swift */; };
+		3BA3849024E3398900B5AC4D /* j1790TxCharacteristic.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BA3848F24E3398900B5AC4D /* j1790TxCharacteristic.swift */; };
+		3BA3849224E3399600B5AC4D /* j1790RxCharacteristic.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BA3849124E3399600B5AC4D /* j1790RxCharacteristic.swift */; };
+		3BA5EC2B24205CBF001B6088 /* iHealthTS28B.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BA5EC2A24205CBF001B6088 /* iHealthTS28B.swift */; };
+		3BABD62124AC02890057612B /* obs_weight_scale.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BABD62024AC02890057612B /* obs_weight_scale.swift */; };
+		3BABD62324AC03740057612B /* obc_weight_scale_feature.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BABD62224AC03740057612B /* obc_weight_scale_feature.swift */; };
+		3BABD62524AC03EB0057612B /* obc_weight_measurement.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BABD62424AC03EB0057612B /* obc_weight_measurement.swift */; };
+		3BABD62724ACE2F50057612B /* and352BLE.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BABD62624ACE2F50057612B /* and352BLE.swift */; };
+		3BABD6DE24BE3F850057612B /* obs_health_thermometer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BABD6DD24BE3F850057612B /* obs_health_thermometer.swift */; };
+		3BABD6E024BE42FF0057612B /* obc_temperature_measurement.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BABD6DF24BE42FF0057612B /* obc_temperature_measurement.swift */; };
+		3BABD6E224BE43230057612B /* obc_temperature_type.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BABD6E124BE43230057612B /* obc_temperature_type.swift */; };
+		3BABD6E424BE43540057612B /* obc_measurement_interval.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BABD6E324BE43540057612B /* obc_measurement_interval.swift */; };
+		3BABD6E724BE48970057612B /* adfB38A.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BABD6E624BE48970057612B /* adfB38A.swift */; };
+		3BABD6F924BE578D0057612B /* obc_battery_level.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BABD6F824BE578D0057612B /* obc_battery_level.swift */; };
+		3BB690C323C653C500DE7EBB /* ptsA1CNowPlus.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BB690C223C653C500DE7EBB /* ptsA1CNowPlus.swift */; };
+		3BC0F53725366CC100C8B655 /* iHealthKN550BT.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BC0F53625366CC100C8B655 /* iHealthKN550BT.swift */; };
+		3BC0F5452536758A00C8B655 /* obc_record_access_control_point.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BC0F5442536758A00C8B655 /* obc_record_access_control_point.swift */; };
+		3BC0F54A2537A0A700C8B655 /* foraP20B.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BC0F5492537A0A700C8B655 /* foraP20B.swift */; };
+		3BC0F560253A1E2E00C8B655 /* foraTNGSPO2.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BC0F55F253A1E2E00C8B655 /* foraTNGSPO2.swift */; };
+		3BC0F564253A1EBE00C8B655 /* foraTNGSPO2Service.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BC0F563253A1EBE00C8B655 /* foraTNGSPO2Service.swift */; };
+		3BC0F568253A1F6400C8B655 /* foraTNGSPO2Characteristic.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BC0F567253A1F6400C8B655 /* foraTNGSPO2Characteristic.swift */; };
+		3BC0F5B4253A4A6B00C8B655 /* foraCommonCharacteristic.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BC0F5B3253A4A6B00C8B655 /* foraCommonCharacteristic.swift */; };
+		3BC0F5BC253A55E600C8B655 /* foraP20BService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BC0F5BB253A55E600C8B655 /* foraP20BService.swift */; };
+		3BC0F5C0253A55F100C8B655 /* foraP20BCharacteristic.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BC0F5BF253A55F100C8B655 /* foraP20BCharacteristic.swift */; };
+		3BC5F60E27173669007C24BE /* biocorp_smartdot.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BC5F60D27173669007C24BE /* biocorp_smartdot.swift */; };
+		3BC5F61027173742007C24BE /* bcsdConnectionService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BC5F60F27173742007C24BE /* bcsdConnectionService.swift */; };
+		3BC5F6122717374D007C24BE /* bcsdSessionSeedService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BC5F6112717374D007C24BE /* bcsdSessionSeedService.swift */; };
+		3BC5F6142717375C007C24BE /* bcsdPowerManagementService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BC5F6132717375C007C24BE /* bcsdPowerManagementService.swift */; };
+		3BC5F6162717376E007C24BE /* bcsdInjectionEventsService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BC5F6152717376E007C24BE /* bcsdInjectionEventsService.swift */; };
+		3BC5F6182717377D007C24BE /* bcsdConfigurationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BC5F6172717377D007C24BE /* bcsdConfigurationService.swift */; };
+		3BC5F61A27173788007C24BE /* bcsdTraceEventsService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BC5F61927173788007C24BE /* bcsdTraceEventsService.swift */; };
+		3BC5F61C27173791007C24BE /* bcsdErrorEventsService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BC5F61B27173791007C24BE /* bcsdErrorEventsService.swift */; };
+		3BC5F61E27173A9E007C24BE /* bcsdConnectionStatusCharacteristic.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BC5F61D27173A9E007C24BE /* bcsdConnectionStatusCharacteristic.swift */; };
+		3BC5F62027173AAD007C24BE /* bcsdRegistrationCharacteristic.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BC5F61F27173AAD007C24BE /* bcsdRegistrationCharacteristic.swift */; };
+		3BC5F62227173ABB007C24BE /* bcsdSessionSeedCharacteristic.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BC5F62127173ABB007C24BE /* bcsdSessionSeedCharacteristic.swift */; };
+		3BC5F62427173ACE007C24BE /* bcsdPowerManagementValuesCharacteristic.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BC5F62327173ACE007C24BE /* bcsdPowerManagementValuesCharacteristic.swift */; };
+		3BC5F62627173AE1007C24BE /* bcsdInjectionEventRequestCharacteristic.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BC5F62527173AE1007C24BE /* bcsdInjectionEventRequestCharacteristic.swift */; };
+		3BC5F62827173B03007C24BE /* bcsdInjectionEventCharacteristic.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BC5F62727173B03007C24BE /* bcsdInjectionEventCharacteristic.swift */; };
+		3BC5F62E27173B2B007C24BE /* bcsdTraceEventRequestCharacteristic.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BC5F62D27173B2B007C24BE /* bcsdTraceEventRequestCharacteristic.swift */; };
+		3BC5F63027173B34007C24BE /* bcsdTraceEventCharacteristic.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BC5F62F27173B34007C24BE /* bcsdTraceEventCharacteristic.swift */; };
+		3BC5F63227173B40007C24BE /* bcsdErrorEventRequestCharacteristic.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BC5F63127173B40007C24BE /* bcsdErrorEventRequestCharacteristic.swift */; };
+		3BC5F63427173B54007C24BE /* bcsdErrorEventCharacteristic.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BC5F63327173B54007C24BE /* bcsdErrorEventCharacteristic.swift */; };
+		3BC5F65627174A02007C24BE /* ml800CmdService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BC5F65527174A02007C24BE /* ml800CmdService.swift */; };
+		3BC5F66C2717525C007C24BE /* bcsdUtilities.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BC5F66B2717525C007C24BE /* bcsdUtilities.swift */; };
+		3BC5F6AC27179291007C24BE /* DataExtention.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BC5F6AB27179291007C24BE /* DataExtention.swift */; };
+		3BD6E7A525E6B99A005F9D9E /* beurer_by90.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BD6E7A425E6B99A005F9D9E /* beurer_by90.swift */; };
+		3BD6E7AB25E6BA5E005F9D9E /* obc_current_time.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BD6E7AA25E6BA5E005F9D9E /* obc_current_time.swift */; };
+		3BD6E7AF25E6BAAB005F9D9E /* obc_reference_time_information.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BD6E7AE25E6BAAB005F9D9E /* obc_reference_time_information.swift */; };
+		3BD9C4F22541E4E700E23013 /* foraTNGScale.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BD9C4F12541E4E700E23013 /* foraTNGScale.swift */; };
+		3BD9C4F62541E51400E23013 /* foraTNGScaleService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BD9C4F52541E51400E23013 /* foraTNGScaleService.swift */; };
+		3BD9C4FA2541E51F00E23013 /* foraTNGScaleCharacteristic.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BD9C4F92541E51F00E23013 /* foraTNGScaleCharacteristic.swift */; };
+		3BDC70CA2450E5E60053F1D9 /* AM5Header.h in Headers */ = {isa = PBXBuildFile; fileRef = 3BDC703D2450E5DC0053F1D9 /* AM5Header.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3BDC70CB2450E5E60053F1D9 /* BP5C.h in Headers */ = {isa = PBXBuildFile; fileRef = 3BDC703E2450E5DC0053F1D9 /* BP5C.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3BDC70CC2450E5E60053F1D9 /* IDOBluetoothServices.h in Headers */ = {isa = PBXBuildFile; fileRef = 3BDC703F2450E5DD0053F1D9 /* IDOBluetoothServices.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3BDC70CD2450E5E60053F1D9 /* IDOSyncSportDataModel.h in Headers */ = {isa = PBXBuildFile; fileRef = 3BDC70402450E5DD0053F1D9 /* IDOSyncSportDataModel.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3BDC70CE2450E5E60053F1D9 /* BGHeader.h in Headers */ = {isa = PBXBuildFile; fileRef = 3BDC70412450E5DD0053F1D9 /* BGHeader.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3BDC70CF2450E5E60053F1D9 /* HS4Controller.h in Headers */ = {isa = PBXBuildFile; fileRef = 3BDC70422450E5DD0053F1D9 /* HS4Controller.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3BDC70D02450E5E60053F1D9 /* ConnectDeviceController.h in Headers */ = {isa = PBXBuildFile; fileRef = 3BDC70432450E5DD0053F1D9 /* ConnectDeviceController.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3BDC70D12450E5E60053F1D9 /* BG1SController.h in Headers */ = {isa = PBXBuildFile; fileRef = 3BDC70442450E5DD0053F1D9 /* BG1SController.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3BDC70D22450E5E60053F1D9 /* IDOSyncGpsDataModel.h in Headers */ = {isa = PBXBuildFile; fileRef = 3BDC70452450E5DD0053F1D9 /* IDOSyncGpsDataModel.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3BDC70D32450E5E60053F1D9 /* HS2Controller.h in Headers */ = {isa = PBXBuildFile; fileRef = 3BDC70462450E5DD0053F1D9 /* HS2Controller.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3BDC70D42450E5E60053F1D9 /* ECG3.h in Headers */ = {isa = PBXBuildFile; fileRef = 3BDC70472450E5DD0053F1D9 /* ECG3.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3BDC70D52450E5E60053F1D9 /* DFUController.h in Headers */ = {isa = PBXBuildFile; fileRef = 3BDC70482450E5DD0053F1D9 /* DFUController.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3BDC70D62450E5E60053F1D9 /* AM5Controller.h in Headers */ = {isa = PBXBuildFile; fileRef = 3BDC70492450E5DD0053F1D9 /* AM5Controller.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3BDC70D72450E5E60053F1D9 /* BP5SRW.h in Headers */ = {isa = PBXBuildFile; fileRef = 3BDC704A2450E5DD0053F1D9 /* BP5SRW.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3BDC70D82450E5E60053F1D9 /* ABPMController.h in Headers */ = {isa = PBXBuildFile; fileRef = 3BDC704B2450E5DD0053F1D9 /* ABPMController.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3BDC70D92450E5E60053F1D9 /* AMMacroFile.h in Headers */ = {isa = PBXBuildFile; fileRef = 3BDC704C2450E5DD0053F1D9 /* AMMacroFile.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3BDC70DA2450E5E60053F1D9 /* BPLoopMeasureSettingModel.h in Headers */ = {isa = PBXBuildFile; fileRef = 3BDC704D2450E5DE0053F1D9 /* BPLoopMeasureSettingModel.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3BDC70DB2450E5E60053F1D9 /* AMHeader.h in Headers */ = {isa = PBXBuildFile; fileRef = 3BDC704E2450E5DE0053F1D9 /* AMHeader.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3BDC70DC2450E5E60053F1D9 /* BPM1AE.h in Headers */ = {isa = PBXBuildFile; fileRef = 3BDC704F2450E5DE0053F1D9 /* BPM1AE.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3BDC70DD2450E5E60053F1D9 /* IDOWeightBluetoothModel.h in Headers */ = {isa = PBXBuildFile; fileRef = 3BDC70502450E5DE0053F1D9 /* IDOWeightBluetoothModel.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3BDC70DE2450E5E60053F1D9 /* NT13BController.h in Headers */ = {isa = PBXBuildFile; fileRef = 3BDC70512450E5DE0053F1D9 /* NT13BController.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3BDC70DF2450E5E60053F1D9 /* iHealthHS6.h in Headers */ = {isa = PBXBuildFile; fileRef = 3BDC70522450E5DE0053F1D9 /* iHealthHS6.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3BDC70E02450E5E60053F1D9 /* BP5.h in Headers */ = {isa = PBXBuildFile; fileRef = 3BDC70532450E5DE0053F1D9 /* BP5.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3BDC70E12450E5E60053F1D9 /* BP5SRWController.h in Headers */ = {isa = PBXBuildFile; fileRef = 3BDC70542450E5DE0053F1D9 /* BP5SRWController.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3BDC70E22450E5E60053F1D9 /* BP3L.h in Headers */ = {isa = PBXBuildFile; fileRef = 3BDC70552450E5DE0053F1D9 /* BP3L.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3BDC70E32450E5E60053F1D9 /* BP7Controller.h in Headers */ = {isa = PBXBuildFile; fileRef = 3BDC70562450E5DE0053F1D9 /* BP7Controller.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3BDC70E42450E5E60053F1D9 /* BPController.h in Headers */ = {isa = PBXBuildFile; fileRef = 3BDC70572450E5DF0053F1D9 /* BPController.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3BDC70E52450E5E60053F1D9 /* ECG3USB.h in Headers */ = {isa = PBXBuildFile; fileRef = 3BDC70582450E5DF0053F1D9 /* ECG3USB.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3BDC70E62450E5E60053F1D9 /* THV3Macro.h in Headers */ = {isa = PBXBuildFile; fileRef = 3BDC70592450E5DF0053F1D9 /* THV3Macro.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3BDC70E72450E5E60053F1D9 /* AM3.h in Headers */ = {isa = PBXBuildFile; fileRef = 3BDC705A2450E5DF0053F1D9 /* AM3.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3BDC70E82450E5E60053F1D9 /* BP5SController.h in Headers */ = {isa = PBXBuildFile; fileRef = 3BDC705B2450E5DF0053F1D9 /* BP5SController.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3BDC70E92450E5E60053F1D9 /* IDOLogEnum.h in Headers */ = {isa = PBXBuildFile; fileRef = 3BDC705C2450E5DF0053F1D9 /* IDOLogEnum.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3BDC70EA2450E5E60053F1D9 /* BGController.h in Headers */ = {isa = PBXBuildFile; fileRef = 3BDC705D2450E5DF0053F1D9 /* BGController.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3BDC70EB2450E5E60053F1D9 /* TS28BController.h in Headers */ = {isa = PBXBuildFile; fileRef = 3BDC705E2450E5DF0053F1D9 /* TS28BController.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3BDC70EC2450E5E60053F1D9 /* IDORecordDeviceLog.h in Headers */ = {isa = PBXBuildFile; fileRef = 3BDC705F2450E5DF0053F1D9 /* IDORecordDeviceLog.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3BDC70ED2450E5E60053F1D9 /* IDOSyncSleepDataModel.h in Headers */ = {isa = PBXBuildFile; fileRef = 3BDC70602450E5DF0053F1D9 /* IDOSyncSleepDataModel.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3BDC70EE2450E5E60053F1D9 /* HS2SController.h in Headers */ = {isa = PBXBuildFile; fileRef = 3BDC70612450E5DF0053F1D9 /* HS2SController.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3BDC70EF2450E5E60053F1D9 /* SDKUpdateDevice.h in Headers */ = {isa = PBXBuildFile; fileRef = 3BDC70622450E5E00053F1D9 /* SDKUpdateDevice.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3BDC70F02450E5E60053F1D9 /* SDKInfo.h in Headers */ = {isa = PBXBuildFile; fileRef = 3BDC70632450E5E00053F1D9 /* SDKInfo.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3BDC70F12450E5E60053F1D9 /* PO3.h in Headers */ = {isa = PBXBuildFile; fileRef = 3BDC70642450E5E00053F1D9 /* PO3.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3BDC70F22450E5E60053F1D9 /* TS28BHeader.h in Headers */ = {isa = PBXBuildFile; fileRef = 3BDC70652450E5E00053F1D9 /* TS28BHeader.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3BDC70F32450E5E60053F1D9 /* BPMacroFile.h in Headers */ = {isa = PBXBuildFile; fileRef = 3BDC70662450E5E00053F1D9 /* BPMacroFile.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3BDC70F42450E5E60053F1D9 /* IDOSyncEnum.h in Headers */ = {isa = PBXBuildFile; fileRef = 3BDC70672450E5E00053F1D9 /* IDOSyncEnum.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3BDC70F52450E5E60053F1D9 /* IDOGetInfoBluetoothModel.h in Headers */ = {isa = PBXBuildFile; fileRef = 3BDC70682450E5E00053F1D9 /* IDOGetInfoBluetoothModel.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3BDC70F62450E5E60053F1D9 /* AM4Controller.h in Headers */ = {isa = PBXBuildFile; fileRef = 3BDC70692450E5E00053F1D9 /* AM4Controller.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3BDC70F72450E5E60053F1D9 /* DFUServerFirmwareInfo.h in Headers */ = {isa = PBXBuildFile; fileRef = 3BDC706A2450E5E00053F1D9 /* DFUServerFirmwareInfo.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3BDC70F82450E5E60053F1D9 /* BPContinua.h in Headers */ = {isa = PBXBuildFile; fileRef = 3BDC706B2450E5E00053F1D9 /* BPContinua.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3BDC70F92450E5E60053F1D9 /* SDKFlowUpdateDevice.h in Headers */ = {isa = PBXBuildFile; fileRef = 3BDC706C2450E5E00053F1D9 /* SDKFlowUpdateDevice.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3BDC70FA2450E5E60053F1D9 /* BG1.h in Headers */ = {isa = PBXBuildFile; fileRef = 3BDC706D2450E5E00053F1D9 /* BG1.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3BDC70FB2450E5E60053F1D9 /* BG3Controller.h in Headers */ = {isa = PBXBuildFile; fileRef = 3BDC706E2450E5E00053F1D9 /* BG3Controller.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3BDC70FC2450E5E60053F1D9 /* IDOSyncPressureDataModel.h in Headers */ = {isa = PBXBuildFile; fileRef = 3BDC706F2450E5E10053F1D9 /* IDOSyncPressureDataModel.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3BDC70FD2450E5E60053F1D9 /* DFUDeviceFirmwareInfo.h in Headers */ = {isa = PBXBuildFile; fileRef = 3BDC70702450E5E10053F1D9 /* DFUDeviceFirmwareInfo.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3BDC70FE2450E5E60053F1D9 /* BG3.h in Headers */ = {isa = PBXBuildFile; fileRef = 3BDC70712450E5E10053F1D9 /* BG3.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3BDC70FF2450E5E60053F1D9 /* IDOErrorCodeToStr.h in Headers */ = {isa = PBXBuildFile; fileRef = 3BDC70722450E5E10053F1D9 /* IDOErrorCodeToStr.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3BDC71002450E5E60053F1D9 /* BP7.h in Headers */ = {isa = PBXBuildFile; fileRef = 3BDC70732450E5E10053F1D9 /* BP7.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3BDC71012450E5E60053F1D9 /* HS5.h in Headers */ = {isa = PBXBuildFile; fileRef = 3BDC70742450E5E10053F1D9 /* HS5.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3BDC71022450E5E60053F1D9 /* HS4.h in Headers */ = {isa = PBXBuildFile; fileRef = 3BDC70752450E5E10053F1D9 /* HS4.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3BDC71032450E5E60053F1D9 /* ECG3USBController.h in Headers */ = {isa = PBXBuildFile; fileRef = 3BDC70762450E5E10053F1D9 /* ECG3USBController.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3BDC71042450E5E60053F1D9 /* IHSDKCloudUser.h in Headers */ = {isa = PBXBuildFile; fileRef = 3BDC70772450E5E10053F1D9 /* IHSDKCloudUser.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3BDC71052450E5E60053F1D9 /* ECGMacroFile.h in Headers */ = {isa = PBXBuildFile; fileRef = 3BDC70782450E5E10053F1D9 /* ECGMacroFile.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3BDC71062450E5E60053F1D9 /* IDOBluetoothManager.h in Headers */ = {isa = PBXBuildFile; fileRef = 3BDC70792450E5E10053F1D9 /* IDOBluetoothManager.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3BDC71072450E5E60053F1D9 /* IDOSyncHeartRateDataModel.h in Headers */ = {isa = PBXBuildFile; fileRef = 3BDC707A2450E5E10053F1D9 /* IDOSyncHeartRateDataModel.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3BDC71082450E5E60053F1D9 /* BP7S.h in Headers */ = {isa = PBXBuildFile; fileRef = 3BDC707B2450E5E10053F1D9 /* BP7S.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3BDC71092450E5E60053F1D9 /* HSHeader.h in Headers */ = {isa = PBXBuildFile; fileRef = 3BDC707C2450E5E10053F1D9 /* HSHeader.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3BDC710A2450E5E60053F1D9 /* IDODataExchangeModel.h in Headers */ = {isa = PBXBuildFile; fileRef = 3BDC707D2450E5E10053F1D9 /* IDODataExchangeModel.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3BDC710B2450E5E60053F1D9 /* BPHeader.h in Headers */ = {isa = PBXBuildFile; fileRef = 3BDC707E2450E5E20053F1D9 /* BPHeader.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3BDC710C2450E5E60053F1D9 /* IDOCalculateBluetoothModel.h in Headers */ = {isa = PBXBuildFile; fileRef = 3BDC707F2450E5E20053F1D9 /* IDOCalculateBluetoothModel.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3BDC710D2450E5E60053F1D9 /* ECG3Controller.h in Headers */ = {isa = PBXBuildFile; fileRef = 3BDC70802450E5E20053F1D9 /* ECG3Controller.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3BDC710E2450E5E60053F1D9 /* AM3SController_V2.h in Headers */ = {isa = PBXBuildFile; fileRef = 3BDC70812450E5E20053F1D9 /* AM3SController_V2.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3BDC710F2450E5E60053F1D9 /* AM4.h in Headers */ = {isa = PBXBuildFile; fileRef = 3BDC70822450E5E20053F1D9 /* AM4.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3BDC71102450E5E60053F1D9 /* HSMacroFile.h in Headers */ = {isa = PBXBuildFile; fileRef = 3BDC70832450E5E20053F1D9 /* HSMacroFile.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3BDC71112450E5E60053F1D9 /* IDOBindEnum.h in Headers */ = {isa = PBXBuildFile; fileRef = 3BDC70842450E5E20053F1D9 /* IDOBindEnum.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3BDC71122450E5E60053F1D9 /* IDOSyncManager.h in Headers */ = {isa = PBXBuildFile; fileRef = 3BDC70852450E5E20053F1D9 /* IDOSyncManager.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3BDC71132450E5E60053F1D9 /* THV3Controller.h in Headers */ = {isa = PBXBuildFile; fileRef = 3BDC70862450E5E20053F1D9 /* THV3Controller.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3BDC71142450E5E60053F1D9 /* THV3.h in Headers */ = {isa = PBXBuildFile; fileRef = 3BDC70872450E5E20053F1D9 /* THV3.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3BDC71152450E5E60053F1D9 /* BP3Controller.h in Headers */ = {isa = PBXBuildFile; fileRef = 3BDC70882450E5E20053F1D9 /* BP3Controller.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3BDC71162450E5E60053F1D9 /* AM5.h in Headers */ = {isa = PBXBuildFile; fileRef = 3BDC70892450E5E20053F1D9 /* AM5.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3BDC71172450E5E60053F1D9 /* IDOCommonMacro.h in Headers */ = {isa = PBXBuildFile; fileRef = 3BDC708A2450E5E20053F1D9 /* IDOCommonMacro.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3BDC71182450E5E60053F1D9 /* TS28B.h in Headers */ = {isa = PBXBuildFile; fileRef = 3BDC708B2450E5E20053F1D9 /* TS28B.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3BDC71192450E5E60053F1D9 /* IDOTranEnum.h in Headers */ = {isa = PBXBuildFile; fileRef = 3BDC708C2450E5E20053F1D9 /* IDOTranEnum.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3BDC711A2450E5E60053F1D9 /* IDOFoundationCommand.h in Headers */ = {isa = PBXBuildFile; fileRef = 3BDC708D2450E5E30053F1D9 /* IDOFoundationCommand.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3BDC711B2450E5E60053F1D9 /* POHeader.h in Headers */ = {isa = PBXBuildFile; fileRef = 3BDC708E2450E5E30053F1D9 /* POHeader.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3BDC711C2450E5E60053F1D9 /* BP5Controller.h in Headers */ = {isa = PBXBuildFile; fileRef = 3BDC708F2450E5E30053F1D9 /* BP5Controller.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3BDC711D2450E5E60053F1D9 /* BG1Controller.h in Headers */ = {isa = PBXBuildFile; fileRef = 3BDC70902450E5E30053F1D9 /* BG1Controller.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3BDC711E2450E5E60053F1D9 /* NT13B.h in Headers */ = {isa = PBXBuildFile; fileRef = 3BDC70912450E5E30053F1D9 /* NT13B.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3BDC711F2450E5E60053F1D9 /* AM3Controller.h in Headers */ = {isa = PBXBuildFile; fileRef = 3BDC70922450E5E30053F1D9 /* AM3Controller.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3BDC71202450E5E60053F1D9 /* IDOSyncActivityDataModel.h in Headers */ = {isa = PBXBuildFile; fileRef = 3BDC70932450E5E30053F1D9 /* IDOSyncActivityDataModel.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3BDC71212450E5E60053F1D9 /* BPBTLEDevice.h in Headers */ = {isa = PBXBuildFile; fileRef = 3BDC70942450E5E30053F1D9 /* BPBTLEDevice.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3BDC71222450E5E60053F1D9 /* AM3S_V2.h in Headers */ = {isa = PBXBuildFile; fileRef = 3BDC70952450E5E30053F1D9 /* AM3S_V2.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3BDC71232450E5E60053F1D9 /* DFUMacro.h in Headers */ = {isa = PBXBuildFile; fileRef = 3BDC70962450E5E30053F1D9 /* DFUMacro.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3BDC71242450E5E60053F1D9 /* BPBV10Device.h in Headers */ = {isa = PBXBuildFile; fileRef = 3BDC70972450E5E30053F1D9 /* BPBV10Device.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3BDC71252450E5E60053F1D9 /* POMacroFile.h in Headers */ = {isa = PBXBuildFile; fileRef = 3BDC70982450E5E30053F1D9 /* POMacroFile.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3BDC71262450E5E60053F1D9 /* ScanDeviceController.h in Headers */ = {isa = PBXBuildFile; fileRef = 3BDC70992450E5E30053F1D9 /* ScanDeviceController.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3BDC71272450E5E60053F1D9 /* BP5CController.h in Headers */ = {isa = PBXBuildFile; fileRef = 3BDC709A2450E5E30053F1D9 /* BP5CController.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3BDC71282450E5E60053F1D9 /* NT13BMacroFile.h in Headers */ = {isa = PBXBuildFile; fileRef = 3BDC709B2450E5E30053F1D9 /* NT13BMacroFile.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3BDC71292450E5E60053F1D9 /* BP5S.h in Headers */ = {isa = PBXBuildFile; fileRef = 3BDC709C2450E5E40053F1D9 /* BP5S.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3BDC712A2450E5E60053F1D9 /* IDOSyncSwimDataModel.h in Headers */ = {isa = PBXBuildFile; fileRef = 3BDC709D2450E5E40053F1D9 /* IDOSyncSwimDataModel.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3BDC712B2450E5E60053F1D9 /* IDOBlueDataResponse.h in Headers */ = {isa = PBXBuildFile; fileRef = 3BDC709E2450E5E40053F1D9 /* IDOBlueDataResponse.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3BDC712C2450E5E60053F1D9 /* BP7SController.h in Headers */ = {isa = PBXBuildFile; fileRef = 3BDC709F2450E5E40053F1D9 /* BP7SController.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3BDC712D2450E5E60053F1D9 /* BPDevice.h in Headers */ = {isa = PBXBuildFile; fileRef = 3BDC70A02450E5E40053F1D9 /* BPDevice.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3BDC712E2450E5E60053F1D9 /* BPAV10Device.h in Headers */ = {isa = PBXBuildFile; fileRef = 3BDC70A12450E5E40053F1D9 /* BPAV10Device.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3BDC712F2450E5E60053F1D9 /* ManageDeviceController.h in Headers */ = {isa = PBXBuildFile; fileRef = 3BDC70A22450E5E40053F1D9 /* ManageDeviceController.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3BDC71302450E5E60053F1D9 /* IDOWatchDialInfoModel.h in Headers */ = {isa = PBXBuildFile; fileRef = 3BDC70A32450E5E40053F1D9 /* IDOWatchDialInfoModel.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3BDC71312450E5E60053F1D9 /* BPV24Device.h in Headers */ = {isa = PBXBuildFile; fileRef = 3BDC70A42450E5E40053F1D9 /* BPV24Device.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3BDC71322450E5E60053F1D9 /* HS3.h in Headers */ = {isa = PBXBuildFile; fileRef = 3BDC70A52450E5E40053F1D9 /* HS3.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3BDC71332450E5E60053F1D9 /* IDODataMigrationManager.h in Headers */ = {isa = PBXBuildFile; fileRef = 3BDC70A62450E5E40053F1D9 /* IDODataMigrationManager.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3BDC71342450E5E60053F1D9 /* HS5Controller.h in Headers */ = {isa = PBXBuildFile; fileRef = 3BDC70A72450E5E40053F1D9 /* HS5Controller.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3BDC71352450E5E60053F1D9 /* HS2.h in Headers */ = {isa = PBXBuildFile; fileRef = 3BDC70A82450E5E40053F1D9 /* HS2.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3BDC71362450E5E60053F1D9 /* IDOBlueEnum.h in Headers */ = {isa = PBXBuildFile; fileRef = 3BDC70A92450E5E40053F1D9 /* IDOBlueEnum.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3BDC71372450E5E60053F1D9 /* BG5Controller.h in Headers */ = {isa = PBXBuildFile; fileRef = 3BDC70AA2450E5E40053F1D9 /* BG5Controller.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3BDC71382450E5E60053F1D9 /* PO3Controller.h in Headers */ = {isa = PBXBuildFile; fileRef = 3BDC70AB2450E5E40053F1D9 /* PO3Controller.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3BDC71392450E5E60053F1D9 /* BP3.h in Headers */ = {isa = PBXBuildFile; fileRef = 3BDC70AC2450E5E40053F1D9 /* BP3.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3BDC713A2450E5E60053F1D9 /* HealthHeader.h in Headers */ = {isa = PBXBuildFile; fileRef = 3BDC70AD2450E5E40053F1D9 /* HealthHeader.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3BDC713B2450E5E60053F1D9 /* KN550BTController.h in Headers */ = {isa = PBXBuildFile; fileRef = 3BDC70AE2450E5E40053F1D9 /* KN550BTController.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3BDC713C2450E5E60053F1D9 /* ABPM.h in Headers */ = {isa = PBXBuildFile; fileRef = 3BDC70AF2450E5E40053F1D9 /* ABPM.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3BDC713D2450E5E60053F1D9 /* BGDevice.h in Headers */ = {isa = PBXBuildFile; fileRef = 3BDC70B02450E5E50053F1D9 /* BGDevice.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3BDC713E2450E5E60053F1D9 /* BPV25Device.h in Headers */ = {isa = PBXBuildFile; fileRef = 3BDC70B12450E5E50053F1D9 /* BPV25Device.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3BDC713F2450E5E60053F1D9 /* BPContinuaController.h in Headers */ = {isa = PBXBuildFile; fileRef = 3BDC70B22450E5E50053F1D9 /* BPContinuaController.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3BDC71402450E5E60053F1D9 /* HS3Controller.h in Headers */ = {isa = PBXBuildFile; fileRef = 3BDC70B32450E5E50053F1D9 /* HS3Controller.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3BDC71412450E5E60053F1D9 /* IDOPeripheralModel.h in Headers */ = {isa = PBXBuildFile; fileRef = 3BDC70B42450E5E50053F1D9 /* IDOPeripheralModel.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3BDC71422450E5E60053F1D9 /* IDOSetInfoBluetoothModel.h in Headers */ = {isa = PBXBuildFile; fileRef = 3BDC70B52450E5E50053F1D9 /* IDOSetInfoBluetoothModel.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3BDC71432450E5E60053F1D9 /* IDOTransferFileManager.h in Headers */ = {isa = PBXBuildFile; fileRef = 3BDC70B62450E5E50053F1D9 /* IDOTransferFileManager.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3BDC71442450E5E60053F1D9 /* ABI.h in Headers */ = {isa = PBXBuildFile; fileRef = 3BDC70B72450E5E50053F1D9 /* ABI.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3BDC71452450E5E60053F1D9 /* BG5.h in Headers */ = {isa = PBXBuildFile; fileRef = 3BDC70B82450E5E50053F1D9 /* BG5.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3BDC71462450E5E60053F1D9 /* ECGHeader.h in Headers */ = {isa = PBXBuildFile; fileRef = 3BDC70B92450E5E50053F1D9 /* ECGHeader.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3BDC71472450E5E60053F1D9 /* DFUHeader.h in Headers */ = {isa = PBXBuildFile; fileRef = 3BDC70BA2450E5E50053F1D9 /* DFUHeader.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3BDC71482450E5E60053F1D9 /* IDOSyncSpo2DataModel.h in Headers */ = {isa = PBXBuildFile; fileRef = 3BDC70BB2450E5E50053F1D9 /* IDOSyncSpo2DataModel.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3BDC71492450E5E60053F1D9 /* BG5S.h in Headers */ = {isa = PBXBuildFile; fileRef = 3BDC70BC2450E5E50053F1D9 /* BG5S.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3BDC714A2450E5E60053F1D9 /* IDOBluetoothEngine.h in Headers */ = {isa = PBXBuildFile; fileRef = 3BDC70BD2450E5E50053F1D9 /* IDOBluetoothEngine.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3BDC714B2450E5E60053F1D9 /* IDOSyncBpDataModel.h in Headers */ = {isa = PBXBuildFile; fileRef = 3BDC70BE2450E5E50053F1D9 /* IDOSyncBpDataModel.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3BDC714C2450E5E60053F1D9 /* IDOWatchDialManager.h in Headers */ = {isa = PBXBuildFile; fileRef = 3BDC70BF2450E5E50053F1D9 /* IDOWatchDialManager.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3BDC714D2450E5E60053F1D9 /* KN550BT.h in Headers */ = {isa = PBXBuildFile; fileRef = 3BDC70C02450E5E50053F1D9 /* KN550BT.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3BDC714E2450E5E60053F1D9 /* NT13BHeader.h in Headers */ = {isa = PBXBuildFile; fileRef = 3BDC70C12450E5E60053F1D9 /* NT13BHeader.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3BDC714F2450E5E60053F1D9 /* ABIController.h in Headers */ = {isa = PBXBuildFile; fileRef = 3BDC70C22450E5E60053F1D9 /* ABIController.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3BDC71502450E5E60053F1D9 /* BGMacroFile.h in Headers */ = {isa = PBXBuildFile; fileRef = 3BDC70C32450E5E60053F1D9 /* BGMacroFile.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3BDC71512450E5E60053F1D9 /* HS2S.h in Headers */ = {isa = PBXBuildFile; fileRef = 3BDC70C42450E5E60053F1D9 /* HS2S.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3BDC71522450E5E60053F1D9 /* BG5SController.h in Headers */ = {isa = PBXBuildFile; fileRef = 3BDC70C52450E5E60053F1D9 /* BG5SController.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3BDC71532450E5E60053F1D9 /* BP3LController.h in Headers */ = {isa = PBXBuildFile; fileRef = 3BDC70C62450E5E60053F1D9 /* BP3LController.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3BDC71542450E5E60053F1D9 /* IDOBluetoothBaseModel.h in Headers */ = {isa = PBXBuildFile; fileRef = 3BDC70C72450E5E60053F1D9 /* IDOBluetoothBaseModel.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3BDC71552450E5E60053F1D9 /* HealthUser.h in Headers */ = {isa = PBXBuildFile; fileRef = 3BDC70C82450E5E60053F1D9 /* HealthUser.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3BDC71562450E5E60053F1D9 /* BG1S.h in Headers */ = {isa = PBXBuildFile; fileRef = 3BDC70C92450E5E60053F1D9 /* BG1S.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3BE124B02575D255004BEF1D /* waCommonService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BE124AF2575D255004BEF1D /* waCommonService.swift */; };
+		3BE124B62576C5BC004BEF1D /* waCommonCharacteristic.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BE124B52576C5BC004BEF1D /* waCommonCharacteristic.swift */; };
+		3BE124FD25771440004BEF1D /* and651CustomService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BE124FC25771440004BEF1D /* and651CustomService.swift */; };
+		3BE3AEF9265C1F130047F336 /* microlifeBP800.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BE3AEF8265C1F130047F336 /* microlifeBP800.swift */; };
+		3BE3AEFB265C303A0047F336 /* ml800OTAService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BE3AEFA265C303A0047F336 /* ml800OTAService.swift */; };
+		3BE3AF2B265C4E0A0047F336 /* ml800CmdCharacteristic.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BE3AF2A265C4E0A0047F336 /* ml800CmdCharacteristic.swift */; };
+		3BF808CE27B193F800595493 /* bcsdConfigurationOrderCharacteristic.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BF808CD27B193F800595493 /* bcsdConfigurationOrderCharacteristic.swift */; };
+		3BF808D127B195A600595493 /* bcsdStatusService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BF808D027B195A600595493 /* bcsdStatusService.swift */; };
+		3BF808D327B195E000595493 /* bcsdStatusEasyLogCharacteristic.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BF808D227B195E000595493 /* bcsdStatusEasyLogCharacteristic.swift */; };
+		3BF89DAD23F318A400221587 /* ptsTestResult.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BF89DAC23F318A400221587 /* ptsTestResult.swift */; };
+		3BF89DD523FF344A00221587 /* iHealthPO3.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BF89DD323FF344A00221587 /* iHealthPO3.swift */; };
+		3BF89DD623FF344A00221587 /* iHealthHS4.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BF89DD423FF344A00221587 /* iHealthHS4.swift */; };
+		3BF89DD823FF354C00221587 /* iHealthAuthorize.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BF89DD723FF354C00221587 /* iHealthAuthorize.swift */; };
+		3BF89DE523FF38C900221587 /* libcompression.tbd in Frameworks */ = {isa = PBXBuildFile; fileRef = 3BF89DE423FF38BD00221587 /* libcompression.tbd */; };
+		3BF89DE723FF38DC00221587 /* libc++.1.tbd in Frameworks */ = {isa = PBXBuildFile; fileRef = 3BF89DE623FF38D600221587 /* libc++.1.tbd */; };
+		3BF89EFC24006E2700221587 /* iHealthSDK-Bridging-Header.h in Headers */ = {isa = PBXBuildFile; fileRef = 3BF89DDD23FF35C900221587 /* iHealthSDK-Bridging-Header.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3BF89EFD24006E4500221587 /* CICommonDeviceSDK.h in Headers */ = {isa = PBXBuildFile; fileRef = 1819991E230316A4009D153F /* CICommonDeviceSDK.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3BF9416926025C8D00BC4558 /* iHealthHS2S.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BF9416826025C8D00BC4558 /* iHealthHS2S.swift */; };
+		3BF9419A26026FB400BC4558 /* iHealthSDK2.7.3.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 3BF9419926026FB400BC4558 /* iHealthSDK2.7.3.a */; settings = {ATTRIBUTES = (Weak, ); }; };
+		3BF9423B260E668900BC4558 /* PO1Controller.h in Headers */ = {isa = PBXBuildFile; fileRef = 3BF94239260E668900BC4558 /* PO1Controller.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3BF9423C260E668900BC4558 /* PO1.h in Headers */ = {isa = PBXBuildFile; fileRef = 3BF9423A260E668900BC4558 /* PO1.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3BF94242260E66A900BC4558 /* PT3SBTController.h in Headers */ = {isa = PBXBuildFile; fileRef = 3BF9423F260E66A900BC4558 /* PT3SBTController.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3BF94243260E66A900BC4558 /* PT3SBT.h in Headers */ = {isa = PBXBuildFile; fileRef = 3BF94240260E66A900BC4558 /* PT3SBT.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3BF94244260E66A900BC4558 /* PT3SBTMacroFile.h in Headers */ = {isa = PBXBuildFile; fileRef = 3BF94241260E66A900BC4558 /* PT3SBTMacroFile.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3BFE423F28BA75550075DB6D /* bcsdDataStructures.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BFE423E28BA75550075DB6D /* bcsdDataStructures.swift */; };
+		3BFFC9D123E2042A00CC89CF /* ptsDateTime.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BFFC9D023E2042A00CC89CF /* ptsDateTime.swift */; };
+		3BFFC9D323E207B100CC89CF /* ptsSerialNumber.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BFFC9D223E207B100CC89CF /* ptsSerialNumber.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		18199926230316A4009D153F /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 18199912230316A4009D153F /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 1819991A230316A4009D153F;
+			remoteInfo = CICommonDeviceSDK;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		1819991B230316A4009D153F /* CICommonDeviceSDK.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = CICommonDeviceSDK.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		1819991E230316A4009D153F /* CICommonDeviceSDK.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CICommonDeviceSDK.h; sourceTree = "<group>"; };
+		1819991F230316A4009D153F /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		18199924230316A4009D153F /* CICommonDeviceSDKTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = CICommonDeviceSDKTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		18199929230316A4009D153F /* CICommonDeviceSDKTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CICommonDeviceSDKTests.swift; sourceTree = "<group>"; };
+		1819992B230316A4009D153F /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		18199936230317B3009D153F /* CIDeviceSDK.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CIDeviceSDK.swift; sourceTree = "<group>"; };
+		1819993823031831009D153F /* Globals.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Globals.swift; sourceTree = "<group>"; };
+		1819996323032ABE009D153F /* Log.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Log.swift; sourceTree = "<group>"; };
+		1819997423034D22009D153F /* waRPMScale100.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = waRPMScale100.swift; sourceTree = "<group>"; };
+		1819997623034F3E009D153F /* Bluetooth.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Bluetooth.swift; sourceTree = "<group>"; };
+		1819998423035B79009D153F /* Device.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Device.swift; sourceTree = "<group>"; };
+		181999A42305C668009D153F /* ciUtilities.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ciUtilities.swift; sourceTree = "<group>"; };
+		182013CC231774C700B6BF2A /* and651BLE.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = and651BLE.swift; sourceTree = "<group>"; };
+		182013FD231C423300B6BF2A /* obs_battery_service.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = obs_battery_service.swift; sourceTree = "<group>"; };
+		1820141A231C5BC800B6BF2A /* obs_blood_pressure.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = obs_blood_pressure.swift; sourceTree = "<group>"; };
+		18241F542343F7380074C445 /* obc_glucose_features.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = obc_glucose_features.swift; sourceTree = "<group>"; };
+		18241F682344093C0074C445 /* obs_glucose.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = obs_glucose.swift; sourceTree = "<group>"; };
+		18241F7A23440F4E0074C445 /* obc_glucose_measurement.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = obc_glucose_measurement.swift; sourceTree = "<group>"; };
+		18241F8423455C800074C445 /* CICommonDevice.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CICommonDevice.swift; sourceTree = "<group>"; };
+		185A0D6D233ACD56000C38A0 /* waXferAppToDeviceCharacteristic.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = waXferAppToDeviceCharacteristic.swift; sourceTree = "<group>"; };
+		185A0D87233ADCCE000C38A0 /* waXferDeviceToAppCharacteristic.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = waXferDeviceToAppCharacteristic.swift; sourceTree = "<group>"; };
+		187E0BFC235777CD00C8388F /* ci_obc_template.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ci_obc_template.swift; sourceTree = "<group>"; };
+		187E0C0F2357882000C8388F /* ci_obs_template.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ci_obs_template.swift; sourceTree = "<group>"; };
+		187E0C1523578DD400C8388F /* ihMambo2.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ihMambo2.swift; sourceTree = "<group>"; };
+		188809A8230B4350009FFD50 /* obs_device_information.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = obs_device_information.swift; sourceTree = "<group>"; };
+		188809B0230B4DFC009FFD50 /* waSureBP.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = waSureBP.swift; sourceTree = "<group>"; };
+		188809D7230B6CC4009FFD50 /* waCommonDevice.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = waCommonDevice.swift; sourceTree = "<group>"; };
+		1889F1DF2326AA65000594FD /* obs_pulse_oximeter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = obs_pulse_oximeter.swift; sourceTree = "<group>"; };
+		1889F1E22326AEB6000594FD /* nonin3230.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = nonin3230.swift; sourceTree = "<group>"; };
+		1889F1EA2326B99E000594FD /* obs_current_time.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = obs_current_time.swift; sourceTree = "<group>"; };
+		18D389C62342938E0063C116 /* waBatteryStatusCharacteristic.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = waBatteryStatusCharacteristic.swift; sourceTree = "<group>"; };
+		18D389C8234295130063C116 /* waWeightMeasurementCharacteristic.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = waWeightMeasurementCharacteristic.swift; sourceTree = "<group>"; };
+		18D389D1234297A00063C116 /* waBloodPressureMeasurementCharacteristic.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = waBloodPressureMeasurementCharacteristic.swift; sourceTree = "<group>"; };
+		18D389D823429CB30063C116 /* obc_plx_features.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = obc_plx_features.swift; sourceTree = "<group>"; };
+		18D389DA23429E810063C116 /* obc_plx_spot_check_measurement.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = obc_plx_spot_check_measurement.swift; sourceTree = "<group>"; };
+		18D389DC23429FF30063C116 /* ob_date_time.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ob_date_time.swift; sourceTree = "<group>"; };
+		18D389DF2342A2470063C116 /* obc_blood_pressure_feature.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = obc_blood_pressure_feature.swift; sourceTree = "<group>"; };
+		18D389E52342A3F40063C116 /* obc_blood_pressure_measurement.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = obc_blood_pressure_measurement.swift; sourceTree = "<group>"; };
+		18D389EF2342A8260063C116 /* obc_date_time.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = obc_date_time.swift; sourceTree = "<group>"; };
+		18D389F52342AAA50063C116 /* and651CustomCharacteristic.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = and651CustomCharacteristic.swift; sourceTree = "<group>"; };
+		18D389FE2342B14E0063C116 /* BluetoothIDs.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BluetoothIDs.swift; sourceTree = "<group>"; };
+		18D38A252343EE060063C116 /* rocheAccuChek.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = rocheAccuChek.swift; sourceTree = "<group>"; };
+		2C26BC82E1783979D3A1B7B6 /* Pods_CICommonDeviceSDK.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_CICommonDeviceSDK.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		36F18E8999F1DB46FA0F715A /* Pods-CICommonDeviceSDKTests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-CICommonDeviceSDKTests.release.xcconfig"; path = "Target Support Files/Pods-CICommonDeviceSDKTests/Pods-CICommonDeviceSDKTests.release.xcconfig"; sourceTree = "<group>"; };
+		3B019E0626448E83003BD659 /* AliveCor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AliveCor.swift; sourceTree = "<group>"; };
+		3B019E0A26448F3C003BD659 /* acMonitor.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = acMonitor.swift; sourceTree = "<group>"; };
+		3B019E522644CF35003BD659 /* acNavViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = acNavViewController.swift; sourceTree = "<group>"; };
+		3B0411702486C288004E7857 /* ihMamboUtilities.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ihMamboUtilities.swift; sourceTree = "<group>"; };
+		3B04136F24A17DA7004E7857 /* ihMambo2Measurements.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ihMambo2Measurements.swift; sourceTree = "<group>"; };
+		3B04137F24A26790004E7857 /* ihMambo2NotificationPackage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ihMambo2NotificationPackage.swift; sourceTree = "<group>"; };
+		3B0D7C382542068B0068BDF5 /* foraIR20.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = foraIR20.swift; sourceTree = "<group>"; };
+		3B0D7C3C2542069A0068BDF5 /* foraIR20Service.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = foraIR20Service.swift; sourceTree = "<group>"; };
+		3B0D7C40254206A60068BDF5 /* foraIR20Characteristic.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = foraIR20Characteristic.swift; sourceTree = "<group>"; };
+		3B0D7C58254223E60068BDF5 /* foraPremiumV10.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = foraPremiumV10.swift; sourceTree = "<group>"; };
+		3B0D7C5C254223F80068BDF5 /* foraPremiumV10Service.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = foraPremiumV10Service.swift; sourceTree = "<group>"; };
+		3B0D7C60254224030068BDF5 /* foraPremiumV10Characteristic.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = foraPremiumV10Characteristic.swift; sourceTree = "<group>"; };
+		3B29C46E2644883E006BC11B /* AliveCorAuthorize.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AliveCorAuthorize.swift; sourceTree = "<group>"; };
+		3B2A99E024C8A0E200191B8E /* adfB06.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = adfB06.swift; sourceTree = "<group>"; };
+		3B2A99E624C8A57700191B8E /* adfB06Measurement.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = adfB06Measurement.swift; sourceTree = "<group>"; };
+		3B2A99E824C8A71B00191B8E /* adfB06CustomService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = adfB06CustomService.swift; sourceTree = "<group>"; };
+		3B2BE43C23DF5B0B0072E8D1 /* ptsUtilities.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = ptsUtilities.swift; sourceTree = "<group>"; };
+		3B2BE44223E1F56F0072E8D1 /* ptsVoltage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ptsVoltage.swift; sourceTree = "<group>"; };
+		3B549CD9243CE48C004E9680 /* iHealthBP5.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = iHealthBP5.swift; sourceTree = "<group>"; };
+		3B62A67B2718A5E900A30376 /* bcsdDeviceInformationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = bcsdDeviceInformationService.swift; sourceTree = "<group>"; };
+		3B62A67D2718A61300A30376 /* bcsdDISCharacteristic.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = bcsdDISCharacteristic.swift; sourceTree = "<group>"; };
+		3B6316AD26A894A200BE047A /* AliveCorKitLite.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; path = AliveCorKitLite.framework; sourceTree = "<group>"; };
+		3B6316AE26A894A200BE047A /* AliveCorKitAssets.bundle */ = {isa = PBXFileReference; lastKnownFileType = "wrapper.plug-in"; path = AliveCorKitAssets.bundle; sourceTree = "<group>"; };
+		3B67E969286A503C00638AD3 /* bcsdTimeService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = bcsdTimeService.swift; sourceTree = "<group>"; };
+		3B67E96B286A6B7600638AD3 /* bcsdTimeDeviceTimeRequestCharacteristic.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = bcsdTimeDeviceTimeRequestCharacteristic.swift; sourceTree = "<group>"; };
+		3B67E96D286A6B8500638AD3 /* bcsdTimeCurrentDeviceTimeCharacteristic.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = bcsdTimeCurrentDeviceTimeCharacteristic.swift; sourceTree = "<group>"; };
+		3B67E96F286A6B9400638AD3 /* bcsdTimeTimeServiceRequestCharacteristic.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = bcsdTimeTimeServiceRequestCharacteristic.swift; sourceTree = "<group>"; };
+		3B6B00E72459D28300CFE13D /* omronBP.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = omronBP.swift; sourceTree = "<group>"; };
+		3B757C7624D08018001B50A6 /* README.md */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
+		3B757C7824D08169001B50A6 /* adfB102W.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = adfB102W.swift; sourceTree = "<group>"; };
+		3B757C7A24D081D6001B50A6 /* adfB102WCustomService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = adfB102WCustomService.swift; sourceTree = "<group>"; };
+		3B757C7C24D084E3001B50A6 /* adfB102WMeasurementCharacteristic.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = adfB102WMeasurementCharacteristic.swift; sourceTree = "<group>"; };
+		3B757C9224D1CA8E001B50A6 /* adfB883.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = adfB883.swift; sourceTree = "<group>"; };
+		3B757C9424D1D9CB001B50A6 /* adfB883CustomService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = adfB883CustomService.swift; sourceTree = "<group>"; };
+		3B757C9624D1DA1C001B50A6 /* adfB883MeasurementCharacteristic.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = adfB883MeasurementCharacteristic.swift; sourceTree = "<group>"; };
+		3B757CAC24D21E53001B50A6 /* adfCommon.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = adfCommon.swift; sourceTree = "<group>"; };
+		3B7A00DB2874D9BE00615D85 /* bcsdScanner.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = bcsdScanner.swift; sourceTree = "<group>"; };
+		3B88492427DACB6B002D791C /* bcsd_char_template.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = bcsd_char_template.swift; sourceTree = "<group>"; };
+		3B88492627DACBE2002D791C /* bcsd_serv_template.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = bcsd_serv_template.swift; sourceTree = "<group>"; };
+		3BA3846924E30DC000B5AC4D /* j1790.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = j1790.swift; sourceTree = "<group>"; };
+		3BA3846B24E30E6300B5AC4D /* obs_heart_rate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = obs_heart_rate.swift; sourceTree = "<group>"; };
+		3BA3846D24E30EEE00B5AC4D /* obc_heart_rate_measurement.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = obc_heart_rate_measurement.swift; sourceTree = "<group>"; };
+		3BA3846F24E30EFA00B5AC4D /* obc_body_sensor_location.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = obc_body_sensor_location.swift; sourceTree = "<group>"; };
+		3BA3847124E3101100B5AC4D /* j1790CustomService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = j1790CustomService.swift; sourceTree = "<group>"; };
+		3BA3848F24E3398900B5AC4D /* j1790TxCharacteristic.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = j1790TxCharacteristic.swift; sourceTree = "<group>"; };
+		3BA3849124E3399600B5AC4D /* j1790RxCharacteristic.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = j1790RxCharacteristic.swift; sourceTree = "<group>"; };
+		3BA5EC2A24205CBF001B6088 /* iHealthTS28B.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = iHealthTS28B.swift; sourceTree = "<group>"; };
+		3BABD62024AC02890057612B /* obs_weight_scale.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = obs_weight_scale.swift; sourceTree = "<group>"; };
+		3BABD62224AC03740057612B /* obc_weight_scale_feature.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = obc_weight_scale_feature.swift; sourceTree = "<group>"; };
+		3BABD62424AC03EB0057612B /* obc_weight_measurement.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = obc_weight_measurement.swift; sourceTree = "<group>"; };
+		3BABD62624ACE2F50057612B /* and352BLE.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = and352BLE.swift; sourceTree = "<group>"; };
+		3BABD6DD24BE3F850057612B /* obs_health_thermometer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = obs_health_thermometer.swift; sourceTree = "<group>"; };
+		3BABD6DF24BE42FF0057612B /* obc_temperature_measurement.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = obc_temperature_measurement.swift; sourceTree = "<group>"; };
+		3BABD6E124BE43230057612B /* obc_temperature_type.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = obc_temperature_type.swift; sourceTree = "<group>"; };
+		3BABD6E324BE43540057612B /* obc_measurement_interval.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = obc_measurement_interval.swift; sourceTree = "<group>"; };
+		3BABD6E624BE48970057612B /* adfB38A.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = adfB38A.swift; sourceTree = "<group>"; };
+		3BABD6F824BE578D0057612B /* obc_battery_level.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = obc_battery_level.swift; sourceTree = "<group>"; };
+		3BB690C223C653C500DE7EBB /* ptsA1CNowPlus.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ptsA1CNowPlus.swift; sourceTree = "<group>"; };
+		3BC0F53625366CC100C8B655 /* iHealthKN550BT.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = iHealthKN550BT.swift; sourceTree = "<group>"; };
+		3BC0F5442536758A00C8B655 /* obc_record_access_control_point.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = obc_record_access_control_point.swift; sourceTree = "<group>"; };
+		3BC0F5492537A0A700C8B655 /* foraP20B.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = foraP20B.swift; sourceTree = "<group>"; };
+		3BC0F55F253A1E2E00C8B655 /* foraTNGSPO2.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = foraTNGSPO2.swift; sourceTree = "<group>"; };
+		3BC0F563253A1EBE00C8B655 /* foraTNGSPO2Service.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = foraTNGSPO2Service.swift; sourceTree = "<group>"; };
+		3BC0F567253A1F6400C8B655 /* foraTNGSPO2Characteristic.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = foraTNGSPO2Characteristic.swift; sourceTree = "<group>"; };
+		3BC0F5B3253A4A6B00C8B655 /* foraCommonCharacteristic.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = foraCommonCharacteristic.swift; sourceTree = "<group>"; };
+		3BC0F5BB253A55E600C8B655 /* foraP20BService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = foraP20BService.swift; sourceTree = "<group>"; };
+		3BC0F5BF253A55F100C8B655 /* foraP20BCharacteristic.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = foraP20BCharacteristic.swift; sourceTree = "<group>"; };
+		3BC5F60D27173669007C24BE /* biocorp_smartdot.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = biocorp_smartdot.swift; sourceTree = "<group>"; };
+		3BC5F60F27173742007C24BE /* bcsdConnectionService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = bcsdConnectionService.swift; sourceTree = "<group>"; };
+		3BC5F6112717374D007C24BE /* bcsdSessionSeedService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = bcsdSessionSeedService.swift; sourceTree = "<group>"; };
+		3BC5F6132717375C007C24BE /* bcsdPowerManagementService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = bcsdPowerManagementService.swift; sourceTree = "<group>"; };
+		3BC5F6152717376E007C24BE /* bcsdInjectionEventsService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = bcsdInjectionEventsService.swift; sourceTree = "<group>"; };
+		3BC5F6172717377D007C24BE /* bcsdConfigurationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = bcsdConfigurationService.swift; sourceTree = "<group>"; };
+		3BC5F61927173788007C24BE /* bcsdTraceEventsService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = bcsdTraceEventsService.swift; sourceTree = "<group>"; };
+		3BC5F61B27173791007C24BE /* bcsdErrorEventsService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = bcsdErrorEventsService.swift; sourceTree = "<group>"; };
+		3BC5F61D27173A9E007C24BE /* bcsdConnectionStatusCharacteristic.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = bcsdConnectionStatusCharacteristic.swift; sourceTree = "<group>"; };
+		3BC5F61F27173AAD007C24BE /* bcsdRegistrationCharacteristic.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = bcsdRegistrationCharacteristic.swift; sourceTree = "<group>"; };
+		3BC5F62127173ABB007C24BE /* bcsdSessionSeedCharacteristic.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = bcsdSessionSeedCharacteristic.swift; sourceTree = "<group>"; };
+		3BC5F62327173ACE007C24BE /* bcsdPowerManagementValuesCharacteristic.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = bcsdPowerManagementValuesCharacteristic.swift; sourceTree = "<group>"; };
+		3BC5F62527173AE1007C24BE /* bcsdInjectionEventRequestCharacteristic.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = bcsdInjectionEventRequestCharacteristic.swift; sourceTree = "<group>"; };
+		3BC5F62727173B03007C24BE /* bcsdInjectionEventCharacteristic.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = bcsdInjectionEventCharacteristic.swift; sourceTree = "<group>"; };
+		3BC5F62D27173B2B007C24BE /* bcsdTraceEventRequestCharacteristic.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = bcsdTraceEventRequestCharacteristic.swift; sourceTree = "<group>"; };
+		3BC5F62F27173B34007C24BE /* bcsdTraceEventCharacteristic.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = bcsdTraceEventCharacteristic.swift; sourceTree = "<group>"; };
+		3BC5F63127173B40007C24BE /* bcsdErrorEventRequestCharacteristic.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = bcsdErrorEventRequestCharacteristic.swift; sourceTree = "<group>"; };
+		3BC5F63327173B54007C24BE /* bcsdErrorEventCharacteristic.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = bcsdErrorEventCharacteristic.swift; sourceTree = "<group>"; };
+		3BC5F65527174A02007C24BE /* ml800CmdService.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = ml800CmdService.swift; sourceTree = "<group>"; };
+		3BC5F66B2717525C007C24BE /* bcsdUtilities.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = bcsdUtilities.swift; sourceTree = "<group>"; };
+		3BC5F6AB27179291007C24BE /* DataExtention.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DataExtention.swift; sourceTree = "<group>"; };
+		3BD6E7A425E6B99A005F9D9E /* beurer_by90.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = beurer_by90.swift; sourceTree = "<group>"; };
+		3BD6E7AA25E6BA5E005F9D9E /* obc_current_time.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = obc_current_time.swift; sourceTree = "<group>"; };
+		3BD6E7AE25E6BAAB005F9D9E /* obc_reference_time_information.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = obc_reference_time_information.swift; sourceTree = "<group>"; };
+		3BD9C4F12541E4E700E23013 /* foraTNGScale.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = foraTNGScale.swift; sourceTree = "<group>"; };
+		3BD9C4F52541E51400E23013 /* foraTNGScaleService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = foraTNGScaleService.swift; sourceTree = "<group>"; };
+		3BD9C4F92541E51F00E23013 /* foraTNGScaleCharacteristic.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = foraTNGScaleCharacteristic.swift; sourceTree = "<group>"; };
+		3BDC703D2450E5DC0053F1D9 /* AM5Header.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = AM5Header.h; sourceTree = "<group>"; };
+		3BDC703E2450E5DC0053F1D9 /* BP5C.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = BP5C.h; sourceTree = "<group>"; };
+		3BDC703F2450E5DD0053F1D9 /* IDOBluetoothServices.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = IDOBluetoothServices.h; sourceTree = "<group>"; };
+		3BDC70402450E5DD0053F1D9 /* IDOSyncSportDataModel.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = IDOSyncSportDataModel.h; sourceTree = "<group>"; };
+		3BDC70412450E5DD0053F1D9 /* BGHeader.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = BGHeader.h; sourceTree = "<group>"; };
+		3BDC70422450E5DD0053F1D9 /* HS4Controller.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = HS4Controller.h; sourceTree = "<group>"; };
+		3BDC70432450E5DD0053F1D9 /* ConnectDeviceController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ConnectDeviceController.h; sourceTree = "<group>"; };
+		3BDC70442450E5DD0053F1D9 /* BG1SController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = BG1SController.h; sourceTree = "<group>"; };
+		3BDC70452450E5DD0053F1D9 /* IDOSyncGpsDataModel.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = IDOSyncGpsDataModel.h; sourceTree = "<group>"; };
+		3BDC70462450E5DD0053F1D9 /* HS2Controller.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = HS2Controller.h; sourceTree = "<group>"; };
+		3BDC70472450E5DD0053F1D9 /* ECG3.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ECG3.h; sourceTree = "<group>"; };
+		3BDC70482450E5DD0053F1D9 /* DFUController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = DFUController.h; sourceTree = "<group>"; };
+		3BDC70492450E5DD0053F1D9 /* AM5Controller.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = AM5Controller.h; sourceTree = "<group>"; };
+		3BDC704A2450E5DD0053F1D9 /* BP5SRW.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = BP5SRW.h; sourceTree = "<group>"; };
+		3BDC704B2450E5DD0053F1D9 /* ABPMController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ABPMController.h; sourceTree = "<group>"; };
+		3BDC704C2450E5DD0053F1D9 /* AMMacroFile.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = AMMacroFile.h; sourceTree = "<group>"; };
+		3BDC704D2450E5DE0053F1D9 /* BPLoopMeasureSettingModel.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = BPLoopMeasureSettingModel.h; sourceTree = "<group>"; };
+		3BDC704E2450E5DE0053F1D9 /* AMHeader.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = AMHeader.h; sourceTree = "<group>"; };
+		3BDC704F2450E5DE0053F1D9 /* BPM1AE.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = BPM1AE.h; sourceTree = "<group>"; };
+		3BDC70502450E5DE0053F1D9 /* IDOWeightBluetoothModel.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = IDOWeightBluetoothModel.h; sourceTree = "<group>"; };
+		3BDC70512450E5DE0053F1D9 /* NT13BController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = NT13BController.h; sourceTree = "<group>"; };
+		3BDC70522450E5DE0053F1D9 /* iHealthHS6.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = iHealthHS6.h; sourceTree = "<group>"; };
+		3BDC70532450E5DE0053F1D9 /* BP5.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = BP5.h; sourceTree = "<group>"; };
+		3BDC70542450E5DE0053F1D9 /* BP5SRWController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = BP5SRWController.h; sourceTree = "<group>"; };
+		3BDC70552450E5DE0053F1D9 /* BP3L.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = BP3L.h; sourceTree = "<group>"; };
+		3BDC70562450E5DE0053F1D9 /* BP7Controller.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = BP7Controller.h; sourceTree = "<group>"; };
+		3BDC70572450E5DF0053F1D9 /* BPController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = BPController.h; sourceTree = "<group>"; };
+		3BDC70582450E5DF0053F1D9 /* ECG3USB.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ECG3USB.h; sourceTree = "<group>"; };
+		3BDC70592450E5DF0053F1D9 /* THV3Macro.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = THV3Macro.h; sourceTree = "<group>"; };
+		3BDC705A2450E5DF0053F1D9 /* AM3.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = AM3.h; sourceTree = "<group>"; };
+		3BDC705B2450E5DF0053F1D9 /* BP5SController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = BP5SController.h; sourceTree = "<group>"; };
+		3BDC705C2450E5DF0053F1D9 /* IDOLogEnum.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = IDOLogEnum.h; sourceTree = "<group>"; };
+		3BDC705D2450E5DF0053F1D9 /* BGController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = BGController.h; sourceTree = "<group>"; };
+		3BDC705E2450E5DF0053F1D9 /* TS28BController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = TS28BController.h; sourceTree = "<group>"; };
+		3BDC705F2450E5DF0053F1D9 /* IDORecordDeviceLog.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = IDORecordDeviceLog.h; sourceTree = "<group>"; };
+		3BDC70602450E5DF0053F1D9 /* IDOSyncSleepDataModel.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = IDOSyncSleepDataModel.h; sourceTree = "<group>"; };
+		3BDC70612450E5DF0053F1D9 /* HS2SController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = HS2SController.h; sourceTree = "<group>"; };
+		3BDC70622450E5E00053F1D9 /* SDKUpdateDevice.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = SDKUpdateDevice.h; sourceTree = "<group>"; };
+		3BDC70632450E5E00053F1D9 /* SDKInfo.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = SDKInfo.h; sourceTree = "<group>"; };
+		3BDC70642450E5E00053F1D9 /* PO3.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = PO3.h; sourceTree = "<group>"; };
+		3BDC70652450E5E00053F1D9 /* TS28BHeader.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = TS28BHeader.h; sourceTree = "<group>"; };
+		3BDC70662450E5E00053F1D9 /* BPMacroFile.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = BPMacroFile.h; sourceTree = "<group>"; };
+		3BDC70672450E5E00053F1D9 /* IDOSyncEnum.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = IDOSyncEnum.h; sourceTree = "<group>"; };
+		3BDC70682450E5E00053F1D9 /* IDOGetInfoBluetoothModel.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = IDOGetInfoBluetoothModel.h; sourceTree = "<group>"; };
+		3BDC70692450E5E00053F1D9 /* AM4Controller.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = AM4Controller.h; sourceTree = "<group>"; };
+		3BDC706A2450E5E00053F1D9 /* DFUServerFirmwareInfo.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = DFUServerFirmwareInfo.h; sourceTree = "<group>"; };
+		3BDC706B2450E5E00053F1D9 /* BPContinua.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = BPContinua.h; sourceTree = "<group>"; };
+		3BDC706C2450E5E00053F1D9 /* SDKFlowUpdateDevice.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = SDKFlowUpdateDevice.h; sourceTree = "<group>"; };
+		3BDC706D2450E5E00053F1D9 /* BG1.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = BG1.h; sourceTree = "<group>"; };
+		3BDC706E2450E5E00053F1D9 /* BG3Controller.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = BG3Controller.h; sourceTree = "<group>"; };
+		3BDC706F2450E5E10053F1D9 /* IDOSyncPressureDataModel.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = IDOSyncPressureDataModel.h; sourceTree = "<group>"; };
+		3BDC70702450E5E10053F1D9 /* DFUDeviceFirmwareInfo.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = DFUDeviceFirmwareInfo.h; sourceTree = "<group>"; };
+		3BDC70712450E5E10053F1D9 /* BG3.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = BG3.h; sourceTree = "<group>"; };
+		3BDC70722450E5E10053F1D9 /* IDOErrorCodeToStr.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = IDOErrorCodeToStr.h; sourceTree = "<group>"; };
+		3BDC70732450E5E10053F1D9 /* BP7.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = BP7.h; sourceTree = "<group>"; };
+		3BDC70742450E5E10053F1D9 /* HS5.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = HS5.h; sourceTree = "<group>"; };
+		3BDC70752450E5E10053F1D9 /* HS4.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = HS4.h; sourceTree = "<group>"; };
+		3BDC70762450E5E10053F1D9 /* ECG3USBController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ECG3USBController.h; sourceTree = "<group>"; };
+		3BDC70772450E5E10053F1D9 /* IHSDKCloudUser.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = IHSDKCloudUser.h; sourceTree = "<group>"; };
+		3BDC70782450E5E10053F1D9 /* ECGMacroFile.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ECGMacroFile.h; sourceTree = "<group>"; };
+		3BDC70792450E5E10053F1D9 /* IDOBluetoothManager.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = IDOBluetoothManager.h; sourceTree = "<group>"; };
+		3BDC707A2450E5E10053F1D9 /* IDOSyncHeartRateDataModel.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = IDOSyncHeartRateDataModel.h; sourceTree = "<group>"; };
+		3BDC707B2450E5E10053F1D9 /* BP7S.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = BP7S.h; sourceTree = "<group>"; };
+		3BDC707C2450E5E10053F1D9 /* HSHeader.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = HSHeader.h; sourceTree = "<group>"; };
+		3BDC707D2450E5E10053F1D9 /* IDODataExchangeModel.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = IDODataExchangeModel.h; sourceTree = "<group>"; };
+		3BDC707E2450E5E20053F1D9 /* BPHeader.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = BPHeader.h; sourceTree = "<group>"; };
+		3BDC707F2450E5E20053F1D9 /* IDOCalculateBluetoothModel.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = IDOCalculateBluetoothModel.h; sourceTree = "<group>"; };
+		3BDC70802450E5E20053F1D9 /* ECG3Controller.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ECG3Controller.h; sourceTree = "<group>"; };
+		3BDC70812450E5E20053F1D9 /* AM3SController_V2.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = AM3SController_V2.h; sourceTree = "<group>"; };
+		3BDC70822450E5E20053F1D9 /* AM4.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = AM4.h; sourceTree = "<group>"; };
+		3BDC70832450E5E20053F1D9 /* HSMacroFile.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = HSMacroFile.h; sourceTree = "<group>"; };
+		3BDC70842450E5E20053F1D9 /* IDOBindEnum.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = IDOBindEnum.h; sourceTree = "<group>"; };
+		3BDC70852450E5E20053F1D9 /* IDOSyncManager.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = IDOSyncManager.h; sourceTree = "<group>"; };
+		3BDC70862450E5E20053F1D9 /* THV3Controller.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = THV3Controller.h; sourceTree = "<group>"; };
+		3BDC70872450E5E20053F1D9 /* THV3.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = THV3.h; sourceTree = "<group>"; };
+		3BDC70882450E5E20053F1D9 /* BP3Controller.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = BP3Controller.h; sourceTree = "<group>"; };
+		3BDC70892450E5E20053F1D9 /* AM5.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = AM5.h; sourceTree = "<group>"; };
+		3BDC708A2450E5E20053F1D9 /* IDOCommonMacro.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = IDOCommonMacro.h; sourceTree = "<group>"; };
+		3BDC708B2450E5E20053F1D9 /* TS28B.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = TS28B.h; sourceTree = "<group>"; };
+		3BDC708C2450E5E20053F1D9 /* IDOTranEnum.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = IDOTranEnum.h; sourceTree = "<group>"; };
+		3BDC708D2450E5E30053F1D9 /* IDOFoundationCommand.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = IDOFoundationCommand.h; sourceTree = "<group>"; };
+		3BDC708E2450E5E30053F1D9 /* POHeader.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = POHeader.h; sourceTree = "<group>"; };
+		3BDC708F2450E5E30053F1D9 /* BP5Controller.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = BP5Controller.h; sourceTree = "<group>"; };
+		3BDC70902450E5E30053F1D9 /* BG1Controller.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = BG1Controller.h; sourceTree = "<group>"; };
+		3BDC70912450E5E30053F1D9 /* NT13B.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = NT13B.h; sourceTree = "<group>"; };
+		3BDC70922450E5E30053F1D9 /* AM3Controller.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = AM3Controller.h; sourceTree = "<group>"; };
+		3BDC70932450E5E30053F1D9 /* IDOSyncActivityDataModel.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = IDOSyncActivityDataModel.h; sourceTree = "<group>"; };
+		3BDC70942450E5E30053F1D9 /* BPBTLEDevice.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = BPBTLEDevice.h; sourceTree = "<group>"; };
+		3BDC70952450E5E30053F1D9 /* AM3S_V2.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = AM3S_V2.h; sourceTree = "<group>"; };
+		3BDC70962450E5E30053F1D9 /* DFUMacro.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = DFUMacro.h; sourceTree = "<group>"; };
+		3BDC70972450E5E30053F1D9 /* BPBV10Device.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = BPBV10Device.h; sourceTree = "<group>"; };
+		3BDC70982450E5E30053F1D9 /* POMacroFile.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = POMacroFile.h; sourceTree = "<group>"; };
+		3BDC70992450E5E30053F1D9 /* ScanDeviceController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ScanDeviceController.h; sourceTree = "<group>"; };
+		3BDC709A2450E5E30053F1D9 /* BP5CController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = BP5CController.h; sourceTree = "<group>"; };
+		3BDC709B2450E5E30053F1D9 /* NT13BMacroFile.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = NT13BMacroFile.h; sourceTree = "<group>"; };
+		3BDC709C2450E5E40053F1D9 /* BP5S.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = BP5S.h; sourceTree = "<group>"; };
+		3BDC709D2450E5E40053F1D9 /* IDOSyncSwimDataModel.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = IDOSyncSwimDataModel.h; sourceTree = "<group>"; };
+		3BDC709E2450E5E40053F1D9 /* IDOBlueDataResponse.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = IDOBlueDataResponse.h; sourceTree = "<group>"; };
+		3BDC709F2450E5E40053F1D9 /* BP7SController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = BP7SController.h; sourceTree = "<group>"; };
+		3BDC70A02450E5E40053F1D9 /* BPDevice.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = BPDevice.h; sourceTree = "<group>"; };
+		3BDC70A12450E5E40053F1D9 /* BPAV10Device.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = BPAV10Device.h; sourceTree = "<group>"; };
+		3BDC70A22450E5E40053F1D9 /* ManageDeviceController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ManageDeviceController.h; sourceTree = "<group>"; };
+		3BDC70A32450E5E40053F1D9 /* IDOWatchDialInfoModel.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = IDOWatchDialInfoModel.h; sourceTree = "<group>"; };
+		3BDC70A42450E5E40053F1D9 /* BPV24Device.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = BPV24Device.h; sourceTree = "<group>"; };
+		3BDC70A52450E5E40053F1D9 /* HS3.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = HS3.h; sourceTree = "<group>"; };
+		3BDC70A62450E5E40053F1D9 /* IDODataMigrationManager.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = IDODataMigrationManager.h; sourceTree = "<group>"; };
+		3BDC70A72450E5E40053F1D9 /* HS5Controller.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = HS5Controller.h; sourceTree = "<group>"; };
+		3BDC70A82450E5E40053F1D9 /* HS2.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = HS2.h; sourceTree = "<group>"; };
+		3BDC70A92450E5E40053F1D9 /* IDOBlueEnum.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = IDOBlueEnum.h; sourceTree = "<group>"; };
+		3BDC70AA2450E5E40053F1D9 /* BG5Controller.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = BG5Controller.h; sourceTree = "<group>"; };
+		3BDC70AB2450E5E40053F1D9 /* PO3Controller.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = PO3Controller.h; sourceTree = "<group>"; };
+		3BDC70AC2450E5E40053F1D9 /* BP3.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = BP3.h; sourceTree = "<group>"; };
+		3BDC70AD2450E5E40053F1D9 /* HealthHeader.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = HealthHeader.h; sourceTree = "<group>"; };
+		3BDC70AE2450E5E40053F1D9 /* KN550BTController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = KN550BTController.h; sourceTree = "<group>"; };
+		3BDC70AF2450E5E40053F1D9 /* ABPM.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ABPM.h; sourceTree = "<group>"; };
+		3BDC70B02450E5E50053F1D9 /* BGDevice.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = BGDevice.h; sourceTree = "<group>"; };
+		3BDC70B12450E5E50053F1D9 /* BPV25Device.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = BPV25Device.h; sourceTree = "<group>"; };
+		3BDC70B22450E5E50053F1D9 /* BPContinuaController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = BPContinuaController.h; sourceTree = "<group>"; };
+		3BDC70B32450E5E50053F1D9 /* HS3Controller.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = HS3Controller.h; sourceTree = "<group>"; };
+		3BDC70B42450E5E50053F1D9 /* IDOPeripheralModel.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = IDOPeripheralModel.h; sourceTree = "<group>"; };
+		3BDC70B52450E5E50053F1D9 /* IDOSetInfoBluetoothModel.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = IDOSetInfoBluetoothModel.h; sourceTree = "<group>"; };
+		3BDC70B62450E5E50053F1D9 /* IDOTransferFileManager.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = IDOTransferFileManager.h; sourceTree = "<group>"; };
+		3BDC70B72450E5E50053F1D9 /* ABI.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ABI.h; sourceTree = "<group>"; };
+		3BDC70B82450E5E50053F1D9 /* BG5.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = BG5.h; sourceTree = "<group>"; };
+		3BDC70B92450E5E50053F1D9 /* ECGHeader.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ECGHeader.h; sourceTree = "<group>"; };
+		3BDC70BA2450E5E50053F1D9 /* DFUHeader.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = DFUHeader.h; sourceTree = "<group>"; };
+		3BDC70BB2450E5E50053F1D9 /* IDOSyncSpo2DataModel.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = IDOSyncSpo2DataModel.h; sourceTree = "<group>"; };
+		3BDC70BC2450E5E50053F1D9 /* BG5S.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = BG5S.h; sourceTree = "<group>"; };
+		3BDC70BD2450E5E50053F1D9 /* IDOBluetoothEngine.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = IDOBluetoothEngine.h; sourceTree = "<group>"; };
+		3BDC70BE2450E5E50053F1D9 /* IDOSyncBpDataModel.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = IDOSyncBpDataModel.h; sourceTree = "<group>"; };
+		3BDC70BF2450E5E50053F1D9 /* IDOWatchDialManager.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = IDOWatchDialManager.h; sourceTree = "<group>"; };
+		3BDC70C02450E5E50053F1D9 /* KN550BT.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = KN550BT.h; sourceTree = "<group>"; };
+		3BDC70C12450E5E60053F1D9 /* NT13BHeader.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = NT13BHeader.h; sourceTree = "<group>"; };
+		3BDC70C22450E5E60053F1D9 /* ABIController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ABIController.h; sourceTree = "<group>"; };
+		3BDC70C32450E5E60053F1D9 /* BGMacroFile.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = BGMacroFile.h; sourceTree = "<group>"; };
+		3BDC70C42450E5E60053F1D9 /* HS2S.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = HS2S.h; sourceTree = "<group>"; };
+		3BDC70C52450E5E60053F1D9 /* BG5SController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = BG5SController.h; sourceTree = "<group>"; };
+		3BDC70C62450E5E60053F1D9 /* BP3LController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = BP3LController.h; sourceTree = "<group>"; };
+		3BDC70C72450E5E60053F1D9 /* IDOBluetoothBaseModel.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = IDOBluetoothBaseModel.h; sourceTree = "<group>"; };
+		3BDC70C82450E5E60053F1D9 /* HealthUser.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = HealthUser.h; sourceTree = "<group>"; };
+		3BDC70C92450E5E60053F1D9 /* BG1S.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = BG1S.h; sourceTree = "<group>"; };
+		3BE124AF2575D255004BEF1D /* waCommonService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = waCommonService.swift; sourceTree = "<group>"; };
+		3BE124B52576C5BC004BEF1D /* waCommonCharacteristic.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = waCommonCharacteristic.swift; sourceTree = "<group>"; };
+		3BE124FC25771440004BEF1D /* and651CustomService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = and651CustomService.swift; sourceTree = "<group>"; };
+		3BE3AEF8265C1F130047F336 /* microlifeBP800.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = microlifeBP800.swift; sourceTree = "<group>"; };
+		3BE3AEFA265C303A0047F336 /* ml800OTAService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ml800OTAService.swift; sourceTree = "<group>"; };
+		3BE3AF2A265C4E0A0047F336 /* ml800CmdCharacteristic.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ml800CmdCharacteristic.swift; sourceTree = "<group>"; };
+		3BF808CD27B193F800595493 /* bcsdConfigurationOrderCharacteristic.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = bcsdConfigurationOrderCharacteristic.swift; sourceTree = "<group>"; };
+		3BF808D027B195A600595493 /* bcsdStatusService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = bcsdStatusService.swift; sourceTree = "<group>"; };
+		3BF808D227B195E000595493 /* bcsdStatusEasyLogCharacteristic.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = bcsdStatusEasyLogCharacteristic.swift; sourceTree = "<group>"; };
+		3BF89DAC23F318A400221587 /* ptsTestResult.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ptsTestResult.swift; sourceTree = "<group>"; };
+		3BF89DD323FF344A00221587 /* iHealthPO3.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = iHealthPO3.swift; sourceTree = "<group>"; };
+		3BF89DD423FF344A00221587 /* iHealthHS4.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = iHealthHS4.swift; sourceTree = "<group>"; };
+		3BF89DD723FF354C00221587 /* iHealthAuthorize.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = iHealthAuthorize.swift; sourceTree = "<group>"; };
+		3BF89DDA23FF35C700221587 /* Headers */ = {isa = PBXFileReference; lastKnownFileType = folder; path = Headers; sourceTree = "<group>"; };
+		3BF89DDD23FF35C900221587 /* iHealthSDK-Bridging-Header.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = "iHealthSDK-Bridging-Header.h"; sourceTree = "<group>"; };
+		3BF89DE423FF38BD00221587 /* libcompression.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libcompression.tbd; path = Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.15.sdk/usr/lib/libcompression.tbd; sourceTree = DEVELOPER_DIR; };
+		3BF89DE623FF38D600221587 /* libc++.1.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = "libc++.1.tbd"; path = "Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.15.sdk/usr/lib/libc++.1.tbd"; sourceTree = DEVELOPER_DIR; };
+		3BF9416826025C8D00BC4558 /* iHealthHS2S.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = iHealthHS2S.swift; sourceTree = "<group>"; };
+		3BF9419926026FB400BC4558 /* iHealthSDK2.7.3.a */ = {isa = PBXFileReference; lastKnownFileType = archive.ar; path = iHealthSDK2.7.3.a; sourceTree = "<group>"; };
+		3BF94239260E668900BC4558 /* PO1Controller.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = PO1Controller.h; sourceTree = "<group>"; };
+		3BF9423A260E668900BC4558 /* PO1.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = PO1.h; sourceTree = "<group>"; };
+		3BF9423F260E66A900BC4558 /* PT3SBTController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = PT3SBTController.h; sourceTree = "<group>"; };
+		3BF94240260E66A900BC4558 /* PT3SBT.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = PT3SBT.h; sourceTree = "<group>"; };
+		3BF94241260E66A900BC4558 /* PT3SBTMacroFile.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = PT3SBTMacroFile.h; sourceTree = "<group>"; };
+		3BFE423E28BA75550075DB6D /* bcsdDataStructures.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = bcsdDataStructures.swift; sourceTree = "<group>"; };
+		3BFFC9D023E2042A00CC89CF /* ptsDateTime.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ptsDateTime.swift; sourceTree = "<group>"; };
+		3BFFC9D223E207B100CC89CF /* ptsSerialNumber.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ptsSerialNumber.swift; sourceTree = "<group>"; };
+		4434973449516C727DADFE41 /* Pods-CICommonDeviceSDKTests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-CICommonDeviceSDKTests.debug.xcconfig"; path = "Target Support Files/Pods-CICommonDeviceSDKTests/Pods-CICommonDeviceSDKTests.debug.xcconfig"; sourceTree = "<group>"; };
+		44FB32196619A001BC9FEF36 /* Pods-CICommonDeviceSDK.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-CICommonDeviceSDK.release.xcconfig"; path = "Target Support Files/Pods-CICommonDeviceSDK/Pods-CICommonDeviceSDK.release.xcconfig"; sourceTree = "<group>"; };
+		AF1BE71947B0E295F5646AAF /* Pods_CICommonDeviceSDKTests.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_CICommonDeviceSDKTests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		E99DBFC782D0C0B81804B6A5 /* Pods-CICommonDeviceSDK.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-CICommonDeviceSDK.debug.xcconfig"; path = "Target Support Files/Pods-CICommonDeviceSDK/Pods-CICommonDeviceSDK.debug.xcconfig"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		18199918230316A4009D153F /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3B6316AF26A894A200BE047A /* AliveCorKitLite.framework in Frameworks */,
+				3BF89DE523FF38C900221587 /* libcompression.tbd in Frameworks */,
+				3BF9419A26026FB400BC4558 /* iHealthSDK2.7.3.a in Frameworks */,
+				3BF89DE723FF38DC00221587 /* libc++.1.tbd in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		18199921230316A4009D153F /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				18199925230316A4009D153F /* CICommonDeviceSDK.framework in Frameworks */,
+				299EAF000F716F1A5F59DA02 /* Pods_CICommonDeviceSDKTests.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		18199911230316A4009D153F = {
+			isa = PBXGroup;
+			children = (
+				3B757C7624D08018001B50A6 /* README.md */,
+				1819991D230316A4009D153F /* CICommonDeviceSDK */,
+				18199928230316A4009D153F /* CICommonDeviceSDKTests */,
+				1819991C230316A4009D153F /* Products */,
+				4897DC2CFF34977A6FA79767 /* Pods */,
+				FDC257A68DA7C51970948675 /* Frameworks */,
+			);
+			sourceTree = "<group>";
+		};
+		1819991C230316A4009D153F /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				1819991B230316A4009D153F /* CICommonDeviceSDK.framework */,
+				18199924230316A4009D153F /* CICommonDeviceSDKTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		1819991D230316A4009D153F /* CICommonDeviceSDK */ = {
+			isa = PBXGroup;
+			children = (
+				1819991E230316A4009D153F /* CICommonDeviceSDK.h */,
+				1819991F230316A4009D153F /* Info.plist */,
+				1819993523031799009D153F /* Source */,
+			);
+			path = CICommonDeviceSDK;
+			sourceTree = "<group>";
+		};
+		18199928230316A4009D153F /* CICommonDeviceSDKTests */ = {
+			isa = PBXGroup;
+			children = (
+				18199929230316A4009D153F /* CICommonDeviceSDKTests.swift */,
+				1819992B230316A4009D153F /* Info.plist */,
+			);
+			path = CICommonDeviceSDKTests;
+			sourceTree = "<group>";
+		};
+		1819993523031799009D153F /* Source */ = {
+			isa = PBXGroup;
+			children = (
+				1819993823031831009D153F /* Globals.swift */,
+				181999A42305C668009D153F /* ciUtilities.swift */,
+				3BC5F6AB27179291007C24BE /* DataExtention.swift */,
+				18199936230317B3009D153F /* CIDeviceSDK.swift */,
+				18241F8423455C800074C445 /* CICommonDevice.swift */,
+				18D389FE2342B14E0063C116 /* BluetoothIDs.swift */,
+				1819996323032ABE009D153F /* Log.swift */,
+				1819997623034F3E009D153F /* Bluetooth.swift */,
+				1819998423035B79009D153F /* Device.swift */,
+				3B6B00E62459D21300CFE13D /* Standard Bluetooth */,
+				3B019DFA26448D92003BD659 /* AliveCorSDK */,
+				3B29C46D264487FA006BC11B /* AliveCor */,
+				182013CB231774B900B6BF2A /* AnD */,
+				3BABD6E524BE48790057612B /* AndesFit */,
+				3BD6E7A325E6B97A005F9D9E /* Beurer */,
+				3BC0F5482537A08A00C8B655 /* Fora */,
+				3BF89DD923FF35AC00221587 /* iHealthSDK */,
+				3BF89DD223FF341E00221587 /* iHealth */,
+				187E0C0E235787C300C8388F /* Indie Health */,
+				3BA3846824E30DA100B5AC4D /* J1790 */,
+				3BC5F60C2717362E007C24BE /* Merck */,
+				3BE3AEF7265C1EF40047F336 /* Microlife */,
+				1889F1E12326AE9B000594FD /* Nonin */,
+				3B6B00E52459D1E600CFE13D /* Omron */,
+				3BB690C123C653A300DE7EBB /* PTS */,
+				18D38A222343E6760063C116 /* Roche */,
+				188809D6230B6C16009FFD50 /* WelchAllyn */,
+			);
+			path = Source;
+			sourceTree = "<group>";
+		};
+		182013CB231774B900B6BF2A /* AnD */ = {
+			isa = PBXGroup;
+			children = (
+				182013CC231774C700B6BF2A /* and651BLE.swift */,
+				3BE124FC25771440004BEF1D /* and651CustomService.swift */,
+				18D389F52342AAA50063C116 /* and651CustomCharacteristic.swift */,
+				3BABD62624ACE2F50057612B /* and352BLE.swift */,
+			);
+			path = AnD;
+			sourceTree = "<group>";
+		};
+		182013FC231C422000B6BF2A /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				188809A8230B4350009FFD50 /* obs_device_information.swift */,
+				182013FD231C423300B6BF2A /* obs_battery_service.swift */,
+				1820141A231C5BC800B6BF2A /* obs_blood_pressure.swift */,
+				1889F1EA2326B99E000594FD /* obs_current_time.swift */,
+				18241F682344093C0074C445 /* obs_glucose.swift */,
+				3BABD6DD24BE3F850057612B /* obs_health_thermometer.swift */,
+				3BA3846B24E30E6300B5AC4D /* obs_heart_rate.swift */,
+				1889F1DF2326AA65000594FD /* obs_pulse_oximeter.swift */,
+				3BABD62024AC02890057612B /* obs_weight_scale.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		187E0C0E235787C300C8388F /* Indie Health */ = {
+			isa = PBXGroup;
+			children = (
+				187E0C1523578DD400C8388F /* ihMambo2.swift */,
+				3B04136F24A17DA7004E7857 /* ihMambo2Measurements.swift */,
+				3B04137F24A26790004E7857 /* ihMambo2NotificationPackage.swift */,
+				3B0411702486C288004E7857 /* ihMamboUtilities.swift */,
+			);
+			path = "Indie Health";
+			sourceTree = "<group>";
+		};
+		188809D6230B6C16009FFD50 /* WelchAllyn */ = {
+			isa = PBXGroup;
+			children = (
+				188809D7230B6CC4009FFD50 /* waCommonDevice.swift */,
+				1819997423034D22009D153F /* waRPMScale100.swift */,
+				188809B0230B4DFC009FFD50 /* waSureBP.swift */,
+				3BE124AF2575D255004BEF1D /* waCommonService.swift */,
+				3BE124B92576C67B004BEF1D /* Characteristics */,
+			);
+			path = WelchAllyn;
+			sourceTree = "<group>";
+		};
+		1889F1E12326AE9B000594FD /* Nonin */ = {
+			isa = PBXGroup;
+			children = (
+				1889F1E22326AEB6000594FD /* nonin3230.swift */,
+			);
+			path = Nonin;
+			sourceTree = "<group>";
+		};
+		18D389D723429C5D0063C116 /* Characteristics */ = {
+			isa = PBXGroup;
+			children = (
+				3BABD6F824BE578D0057612B /* obc_battery_level.swift */,
+				18D389D823429CB30063C116 /* obc_plx_features.swift */,
+				18D389DA23429E810063C116 /* obc_plx_spot_check_measurement.swift */,
+				18D389DF2342A2470063C116 /* obc_blood_pressure_feature.swift */,
+				18D389E52342A3F40063C116 /* obc_blood_pressure_measurement.swift */,
+				3BA3846F24E30EFA00B5AC4D /* obc_body_sensor_location.swift */,
+				3BD6E7AA25E6BA5E005F9D9E /* obc_current_time.swift */,
+				18D389EF2342A8260063C116 /* obc_date_time.swift */,
+				18241F542343F7380074C445 /* obc_glucose_features.swift */,
+				18241F7A23440F4E0074C445 /* obc_glucose_measurement.swift */,
+				3BA3846D24E30EEE00B5AC4D /* obc_heart_rate_measurement.swift */,
+				3BABD6E324BE43540057612B /* obc_measurement_interval.swift */,
+				3BC0F5442536758A00C8B655 /* obc_record_access_control_point.swift */,
+				3BD6E7AE25E6BAAB005F9D9E /* obc_reference_time_information.swift */,
+				3BABD6DF24BE42FF0057612B /* obc_temperature_measurement.swift */,
+				3BABD6E124BE43230057612B /* obc_temperature_type.swift */,
+				3BABD62224AC03740057612B /* obc_weight_scale_feature.swift */,
+				3BABD62424AC03EB0057612B /* obc_weight_measurement.swift */,
+			);
+			path = Characteristics;
+			sourceTree = "<group>";
+		};
+		18D389DE2342A0020063C116 /* Other */ = {
+			isa = PBXGroup;
+			children = (
+				18D389DC23429FF30063C116 /* ob_date_time.swift */,
+			);
+			path = Other;
+			sourceTree = "<group>";
+		};
+		18D38A222343E6760063C116 /* Roche */ = {
+			isa = PBXGroup;
+			children = (
+				18D38A252343EE060063C116 /* rocheAccuChek.swift */,
+			);
+			path = Roche;
+			sourceTree = "<group>";
+		};
+		3B019DFA26448D92003BD659 /* AliveCorSDK */ = {
+			isa = PBXGroup;
+			children = (
+				3B6316AE26A894A200BE047A /* AliveCorKitAssets.bundle */,
+				3B6316AD26A894A200BE047A /* AliveCorKitLite.framework */,
+			);
+			path = AliveCorSDK;
+			sourceTree = "<group>";
+		};
+		3B29C46D264487FA006BC11B /* AliveCor */ = {
+			isa = PBXGroup;
+			children = (
+				3B29C46E2644883E006BC11B /* AliveCorAuthorize.swift */,
+				3B019E0626448E83003BD659 /* AliveCor.swift */,
+				3B019E0A26448F3C003BD659 /* acMonitor.swift */,
+				3B019E522644CF35003BD659 /* acNavViewController.swift */,
+			);
+			path = AliveCor;
+			sourceTree = "<group>";
+		};
+		3B62A67A2718A5C400A30376 /* Device Information */ = {
+			isa = PBXGroup;
+			children = (
+				3B62A67B2718A5E900A30376 /* bcsdDeviceInformationService.swift */,
+				3B62A67D2718A61300A30376 /* bcsdDISCharacteristic.swift */,
+			);
+			path = "Device Information";
+			sourceTree = "<group>";
+		};
+		3B67E968286A501600638AD3 /* Time Service */ = {
+			isa = PBXGroup;
+			children = (
+				3B67E969286A503C00638AD3 /* bcsdTimeService.swift */,
+				3B67E96B286A6B7600638AD3 /* bcsdTimeDeviceTimeRequestCharacteristic.swift */,
+				3B67E96D286A6B8500638AD3 /* bcsdTimeCurrentDeviceTimeCharacteristic.swift */,
+				3B67E96F286A6B9400638AD3 /* bcsdTimeTimeServiceRequestCharacteristic.swift */,
+			);
+			path = "Time Service";
+			sourceTree = "<group>";
+		};
+		3B6B00E52459D1E600CFE13D /* Omron */ = {
+			isa = PBXGroup;
+			children = (
+				3B6B00E72459D28300CFE13D /* omronBP.swift */,
+			);
+			path = Omron;
+			sourceTree = "<group>";
+		};
+		3B6B00E62459D21300CFE13D /* Standard Bluetooth */ = {
+			isa = PBXGroup;
+			children = (
+				187E0BFC235777CD00C8388F /* ci_obc_template.swift */,
+				187E0C0F2357882000C8388F /* ci_obs_template.swift */,
+				182013FC231C422000B6BF2A /* Services */,
+				18D389D723429C5D0063C116 /* Characteristics */,
+				18D389DE2342A0020063C116 /* Other */,
+			);
+			path = "Standard Bluetooth";
+			sourceTree = "<group>";
+		};
+		3BA3846824E30DA100B5AC4D /* J1790 */ = {
+			isa = PBXGroup;
+			children = (
+				3BA3846924E30DC000B5AC4D /* j1790.swift */,
+				3BA3847124E3101100B5AC4D /* j1790CustomService.swift */,
+				3BA3848F24E3398900B5AC4D /* j1790TxCharacteristic.swift */,
+				3BA3849124E3399600B5AC4D /* j1790RxCharacteristic.swift */,
+			);
+			path = J1790;
+			sourceTree = "<group>";
+		};
+		3BABD6E524BE48790057612B /* AndesFit */ = {
+			isa = PBXGroup;
+			children = (
+				3B757CAC24D21E53001B50A6 /* adfCommon.swift */,
+				3BABD6E624BE48970057612B /* adfB38A.swift */,
+				3B2A99E024C8A0E200191B8E /* adfB06.swift */,
+				3B2A99E624C8A57700191B8E /* adfB06Measurement.swift */,
+				3B2A99E824C8A71B00191B8E /* adfB06CustomService.swift */,
+				3B757C7824D08169001B50A6 /* adfB102W.swift */,
+				3B757C7C24D084E3001B50A6 /* adfB102WMeasurementCharacteristic.swift */,
+				3B757C7A24D081D6001B50A6 /* adfB102WCustomService.swift */,
+				3B757C9224D1CA8E001B50A6 /* adfB883.swift */,
+				3B757C9424D1D9CB001B50A6 /* adfB883CustomService.swift */,
+				3B757C9624D1DA1C001B50A6 /* adfB883MeasurementCharacteristic.swift */,
+			);
+			path = AndesFit;
+			sourceTree = "<group>";
+		};
+		3BB690C123C653A300DE7EBB /* PTS */ = {
+			isa = PBXGroup;
+			children = (
+				3BB690C223C653C500DE7EBB /* ptsA1CNowPlus.swift */,
+				3B2BE43C23DF5B0B0072E8D1 /* ptsUtilities.swift */,
+				3B2BE44223E1F56F0072E8D1 /* ptsVoltage.swift */,
+				3BFFC9D023E2042A00CC89CF /* ptsDateTime.swift */,
+				3BFFC9D223E207B100CC89CF /* ptsSerialNumber.swift */,
+				3BF89DAC23F318A400221587 /* ptsTestResult.swift */,
+			);
+			path = PTS;
+			sourceTree = "<group>";
+		};
+		3BC0F5482537A08A00C8B655 /* Fora */ = {
+			isa = PBXGroup;
+			children = (
+				3BC0F5B3253A4A6B00C8B655 /* foraCommonCharacteristic.swift */,
+				3BC0F5492537A0A700C8B655 /* foraP20B.swift */,
+				3BC0F5BB253A55E600C8B655 /* foraP20BService.swift */,
+				3BC0F5BF253A55F100C8B655 /* foraP20BCharacteristic.swift */,
+				3BC0F55F253A1E2E00C8B655 /* foraTNGSPO2.swift */,
+				3BC0F563253A1EBE00C8B655 /* foraTNGSPO2Service.swift */,
+				3BC0F567253A1F6400C8B655 /* foraTNGSPO2Characteristic.swift */,
+				3BD9C4F12541E4E700E23013 /* foraTNGScale.swift */,
+				3BD9C4F52541E51400E23013 /* foraTNGScaleService.swift */,
+				3BD9C4F92541E51F00E23013 /* foraTNGScaleCharacteristic.swift */,
+				3B0D7C382542068B0068BDF5 /* foraIR20.swift */,
+				3B0D7C3C2542069A0068BDF5 /* foraIR20Service.swift */,
+				3B0D7C40254206A60068BDF5 /* foraIR20Characteristic.swift */,
+				3B0D7C58254223E60068BDF5 /* foraPremiumV10.swift */,
+				3B0D7C5C254223F80068BDF5 /* foraPremiumV10Service.swift */,
+				3B0D7C60254224030068BDF5 /* foraPremiumV10Characteristic.swift */,
+			);
+			path = Fora;
+			sourceTree = "<group>";
+		};
+		3BC5F60C2717362E007C24BE /* Merck */ = {
+			isa = PBXGroup;
+			children = (
+				3BC5F60D27173669007C24BE /* biocorp_smartdot.swift */,
+				3B7A00DB2874D9BE00615D85 /* bcsdScanner.swift */,
+				3BFE423E28BA75550075DB6D /* bcsdDataStructures.swift */,
+				3BC5F66B2717525C007C24BE /* bcsdUtilities.swift */,
+				3B88492627DACBE2002D791C /* bcsd_serv_template.swift */,
+				3B88492427DACB6B002D791C /* bcsd_char_template.swift */,
+				3BF808CF27B1959600595493 /* Status */,
+				3BC5F63B27173B9E007C24BE /* Connection */,
+				3B62A67A2718A5C400A30376 /* Device Information */,
+				3BC5F63A27173B8F007C24BE /* Session Seed */,
+				3BC5F63927173B88007C24BE /* Power Management */,
+				3BC5F63727173B76007C24BE /* Configuration */,
+				3B67E968286A501600638AD3 /* Time Service */,
+				3BC5F63827173B80007C24BE /* Injection */,
+				3BC5F63627173B6D007C24BE /* Trace Events */,
+				3BC5F63527173B59007C24BE /* Error Events */,
+			);
+			path = Merck;
+			sourceTree = "<group>";
+		};
+		3BC5F63527173B59007C24BE /* Error Events */ = {
+			isa = PBXGroup;
+			children = (
+				3BC5F61B27173791007C24BE /* bcsdErrorEventsService.swift */,
+				3BC5F63127173B40007C24BE /* bcsdErrorEventRequestCharacteristic.swift */,
+				3BC5F63327173B54007C24BE /* bcsdErrorEventCharacteristic.swift */,
+			);
+			path = "Error Events";
+			sourceTree = "<group>";
+		};
+		3BC5F63627173B6D007C24BE /* Trace Events */ = {
+			isa = PBXGroup;
+			children = (
+				3BC5F61927173788007C24BE /* bcsdTraceEventsService.swift */,
+				3BC5F62D27173B2B007C24BE /* bcsdTraceEventRequestCharacteristic.swift */,
+				3BC5F62F27173B34007C24BE /* bcsdTraceEventCharacteristic.swift */,
+			);
+			path = "Trace Events";
+			sourceTree = "<group>";
+		};
+		3BC5F63727173B76007C24BE /* Configuration */ = {
+			isa = PBXGroup;
+			children = (
+				3BC5F6172717377D007C24BE /* bcsdConfigurationService.swift */,
+				3BF808CD27B193F800595493 /* bcsdConfigurationOrderCharacteristic.swift */,
+			);
+			path = Configuration;
+			sourceTree = "<group>";
+		};
+		3BC5F63827173B80007C24BE /* Injection */ = {
+			isa = PBXGroup;
+			children = (
+				3BC5F6152717376E007C24BE /* bcsdInjectionEventsService.swift */,
+				3BC5F62527173AE1007C24BE /* bcsdInjectionEventRequestCharacteristic.swift */,
+				3BC5F62727173B03007C24BE /* bcsdInjectionEventCharacteristic.swift */,
+			);
+			path = Injection;
+			sourceTree = "<group>";
+		};
+		3BC5F63927173B88007C24BE /* Power Management */ = {
+			isa = PBXGroup;
+			children = (
+				3BC5F6132717375C007C24BE /* bcsdPowerManagementService.swift */,
+				3BC5F62327173ACE007C24BE /* bcsdPowerManagementValuesCharacteristic.swift */,
+			);
+			path = "Power Management";
+			sourceTree = "<group>";
+		};
+		3BC5F63A27173B8F007C24BE /* Session Seed */ = {
+			isa = PBXGroup;
+			children = (
+				3BC5F6112717374D007C24BE /* bcsdSessionSeedService.swift */,
+				3BC5F62127173ABB007C24BE /* bcsdSessionSeedCharacteristic.swift */,
+			);
+			path = "Session Seed";
+			sourceTree = "<group>";
+		};
+		3BC5F63B27173B9E007C24BE /* Connection */ = {
+			isa = PBXGroup;
+			children = (
+				3BC5F60F27173742007C24BE /* bcsdConnectionService.swift */,
+				3BC5F61D27173A9E007C24BE /* bcsdConnectionStatusCharacteristic.swift */,
+				3BC5F61F27173AAD007C24BE /* bcsdRegistrationCharacteristic.swift */,
+			);
+			path = Connection;
+			sourceTree = "<group>";
+		};
+		3BD6E7A325E6B97A005F9D9E /* Beurer */ = {
+			isa = PBXGroup;
+			children = (
+				3BD6E7A425E6B99A005F9D9E /* beurer_by90.swift */,
+			);
+			path = Beurer;
+			sourceTree = "<group>";
+		};
+		3BE124B92576C67B004BEF1D /* Characteristics */ = {
+			isa = PBXGroup;
+			children = (
+				3BE124B52576C5BC004BEF1D /* waCommonCharacteristic.swift */,
+				18D389C62342938E0063C116 /* waBatteryStatusCharacteristic.swift */,
+				18D389D1234297A00063C116 /* waBloodPressureMeasurementCharacteristic.swift */,
+				18D389C8234295130063C116 /* waWeightMeasurementCharacteristic.swift */,
+				185A0D6D233ACD56000C38A0 /* waXferAppToDeviceCharacteristic.swift */,
+				185A0D87233ADCCE000C38A0 /* waXferDeviceToAppCharacteristic.swift */,
+			);
+			path = Characteristics;
+			sourceTree = "<group>";
+		};
+		3BE3AEF7265C1EF40047F336 /* Microlife */ = {
+			isa = PBXGroup;
+			children = (
+				3BE3AEF8265C1F130047F336 /* microlifeBP800.swift */,
+				3BE3AEFA265C303A0047F336 /* ml800OTAService.swift */,
+				3BC5F65527174A02007C24BE /* ml800CmdService.swift */,
+				3BE3AF2A265C4E0A0047F336 /* ml800CmdCharacteristic.swift */,
+			);
+			path = Microlife;
+			sourceTree = "<group>";
+		};
+		3BF5D4482423CE9D0030723E /* iHealth Device Headers */ = {
+			isa = PBXGroup;
+			children = (
+				3BDC70B72450E5E50053F1D9 /* ABI.h */,
+				3BDC70C22450E5E60053F1D9 /* ABIController.h */,
+				3BDC70AF2450E5E40053F1D9 /* ABPM.h */,
+				3BDC704B2450E5DD0053F1D9 /* ABPMController.h */,
+				3BDC705A2450E5DF0053F1D9 /* AM3.h */,
+				3BDC70922450E5E30053F1D9 /* AM3Controller.h */,
+				3BDC70952450E5E30053F1D9 /* AM3S_V2.h */,
+				3BDC70812450E5E20053F1D9 /* AM3SController_V2.h */,
+				3BDC70822450E5E20053F1D9 /* AM4.h */,
+				3BDC70692450E5E00053F1D9 /* AM4Controller.h */,
+				3BDC70892450E5E20053F1D9 /* AM5.h */,
+				3BDC70492450E5DD0053F1D9 /* AM5Controller.h */,
+				3BDC703D2450E5DC0053F1D9 /* AM5Header.h */,
+				3BDC704E2450E5DE0053F1D9 /* AMHeader.h */,
+				3BDC704C2450E5DD0053F1D9 /* AMMacroFile.h */,
+				3BDC706D2450E5E00053F1D9 /* BG1.h */,
+				3BDC70902450E5E30053F1D9 /* BG1Controller.h */,
+				3BDC70C92450E5E60053F1D9 /* BG1S.h */,
+				3BDC70442450E5DD0053F1D9 /* BG1SController.h */,
+				3BDC70712450E5E10053F1D9 /* BG3.h */,
+				3BDC706E2450E5E00053F1D9 /* BG3Controller.h */,
+				3BDC70B82450E5E50053F1D9 /* BG5.h */,
+				3BDC70AA2450E5E40053F1D9 /* BG5Controller.h */,
+				3BDC70BC2450E5E50053F1D9 /* BG5S.h */,
+				3BDC70C52450E5E60053F1D9 /* BG5SController.h */,
+				3BDC705D2450E5DF0053F1D9 /* BGController.h */,
+				3BDC70B02450E5E50053F1D9 /* BGDevice.h */,
+				3BDC70412450E5DD0053F1D9 /* BGHeader.h */,
+				3BDC70C32450E5E60053F1D9 /* BGMacroFile.h */,
+				3BDC70AC2450E5E40053F1D9 /* BP3.h */,
+				3BDC70882450E5E20053F1D9 /* BP3Controller.h */,
+				3BDC70552450E5DE0053F1D9 /* BP3L.h */,
+				3BDC70C62450E5E60053F1D9 /* BP3LController.h */,
+				3BDC70532450E5DE0053F1D9 /* BP5.h */,
+				3BDC703E2450E5DC0053F1D9 /* BP5C.h */,
+				3BDC709A2450E5E30053F1D9 /* BP5CController.h */,
+				3BDC708F2450E5E30053F1D9 /* BP5Controller.h */,
+				3BDC709C2450E5E40053F1D9 /* BP5S.h */,
+				3BDC705B2450E5DF0053F1D9 /* BP5SController.h */,
+				3BDC704A2450E5DD0053F1D9 /* BP5SRW.h */,
+				3BDC70542450E5DE0053F1D9 /* BP5SRWController.h */,
+				3BDC70732450E5E10053F1D9 /* BP7.h */,
+				3BDC70562450E5DE0053F1D9 /* BP7Controller.h */,
+				3BDC707B2450E5E10053F1D9 /* BP7S.h */,
+				3BDC709F2450E5E40053F1D9 /* BP7SController.h */,
+				3BDC70A12450E5E40053F1D9 /* BPAV10Device.h */,
+				3BDC70942450E5E30053F1D9 /* BPBTLEDevice.h */,
+				3BDC70972450E5E30053F1D9 /* BPBV10Device.h */,
+				3BDC706B2450E5E00053F1D9 /* BPContinua.h */,
+				3BDC70B22450E5E50053F1D9 /* BPContinuaController.h */,
+				3BDC70572450E5DF0053F1D9 /* BPController.h */,
+				3BDC70A02450E5E40053F1D9 /* BPDevice.h */,
+				3BDC707E2450E5E20053F1D9 /* BPHeader.h */,
+				3BDC704D2450E5DE0053F1D9 /* BPLoopMeasureSettingModel.h */,
+				3BDC704F2450E5DE0053F1D9 /* BPM1AE.h */,
+				3BDC70662450E5E00053F1D9 /* BPMacroFile.h */,
+				3BDC70A42450E5E40053F1D9 /* BPV24Device.h */,
+				3BDC70B12450E5E50053F1D9 /* BPV25Device.h */,
+				3BDC70432450E5DD0053F1D9 /* ConnectDeviceController.h */,
+				3BDC70482450E5DD0053F1D9 /* DFUController.h */,
+				3BDC70702450E5E10053F1D9 /* DFUDeviceFirmwareInfo.h */,
+				3BDC70BA2450E5E50053F1D9 /* DFUHeader.h */,
+				3BDC70962450E5E30053F1D9 /* DFUMacro.h */,
+				3BDC706A2450E5E00053F1D9 /* DFUServerFirmwareInfo.h */,
+				3BDC70472450E5DD0053F1D9 /* ECG3.h */,
+				3BDC70802450E5E20053F1D9 /* ECG3Controller.h */,
+				3BDC70582450E5DF0053F1D9 /* ECG3USB.h */,
+				3BDC70762450E5E10053F1D9 /* ECG3USBController.h */,
+				3BDC70B92450E5E50053F1D9 /* ECGHeader.h */,
+				3BDC70782450E5E10053F1D9 /* ECGMacroFile.h */,
+				3BDC70AD2450E5E40053F1D9 /* HealthHeader.h */,
+				3BDC70C82450E5E60053F1D9 /* HealthUser.h */,
+				3BDC70A82450E5E40053F1D9 /* HS2.h */,
+				3BDC70462450E5DD0053F1D9 /* HS2Controller.h */,
+				3BDC70C42450E5E60053F1D9 /* HS2S.h */,
+				3BDC70612450E5DF0053F1D9 /* HS2SController.h */,
+				3BDC70A52450E5E40053F1D9 /* HS3.h */,
+				3BDC70B32450E5E50053F1D9 /* HS3Controller.h */,
+				3BDC70752450E5E10053F1D9 /* HS4.h */,
+				3BDC70422450E5DD0053F1D9 /* HS4Controller.h */,
+				3BDC70742450E5E10053F1D9 /* HS5.h */,
+				3BDC70A72450E5E40053F1D9 /* HS5Controller.h */,
+				3BDC707C2450E5E10053F1D9 /* HSHeader.h */,
+				3BDC70832450E5E20053F1D9 /* HSMacroFile.h */,
+				3BDC70842450E5E20053F1D9 /* IDOBindEnum.h */,
+				3BDC709E2450E5E40053F1D9 /* IDOBlueDataResponse.h */,
+				3BDC70A92450E5E40053F1D9 /* IDOBlueEnum.h */,
+				3BDC70C72450E5E60053F1D9 /* IDOBluetoothBaseModel.h */,
+				3BDC70BD2450E5E50053F1D9 /* IDOBluetoothEngine.h */,
+				3BDC70792450E5E10053F1D9 /* IDOBluetoothManager.h */,
+				3BDC703F2450E5DD0053F1D9 /* IDOBluetoothServices.h */,
+				3BDC707F2450E5E20053F1D9 /* IDOCalculateBluetoothModel.h */,
+				3BDC708A2450E5E20053F1D9 /* IDOCommonMacro.h */,
+				3BDC707D2450E5E10053F1D9 /* IDODataExchangeModel.h */,
+				3BDC70A62450E5E40053F1D9 /* IDODataMigrationManager.h */,
+				3BDC70722450E5E10053F1D9 /* IDOErrorCodeToStr.h */,
+				3BDC708D2450E5E30053F1D9 /* IDOFoundationCommand.h */,
+				3BDC70682450E5E00053F1D9 /* IDOGetInfoBluetoothModel.h */,
+				3BDC705C2450E5DF0053F1D9 /* IDOLogEnum.h */,
+				3BDC70B42450E5E50053F1D9 /* IDOPeripheralModel.h */,
+				3BDC705F2450E5DF0053F1D9 /* IDORecordDeviceLog.h */,
+				3BDC70B52450E5E50053F1D9 /* IDOSetInfoBluetoothModel.h */,
+				3BDC70932450E5E30053F1D9 /* IDOSyncActivityDataModel.h */,
+				3BDC70BE2450E5E50053F1D9 /* IDOSyncBpDataModel.h */,
+				3BDC70672450E5E00053F1D9 /* IDOSyncEnum.h */,
+				3BDC70452450E5DD0053F1D9 /* IDOSyncGpsDataModel.h */,
+				3BDC707A2450E5E10053F1D9 /* IDOSyncHeartRateDataModel.h */,
+				3BDC70852450E5E20053F1D9 /* IDOSyncManager.h */,
+				3BDC706F2450E5E10053F1D9 /* IDOSyncPressureDataModel.h */,
+				3BDC70602450E5DF0053F1D9 /* IDOSyncSleepDataModel.h */,
+				3BDC70BB2450E5E50053F1D9 /* IDOSyncSpo2DataModel.h */,
+				3BDC70402450E5DD0053F1D9 /* IDOSyncSportDataModel.h */,
+				3BDC709D2450E5E40053F1D9 /* IDOSyncSwimDataModel.h */,
+				3BDC708C2450E5E20053F1D9 /* IDOTranEnum.h */,
+				3BDC70B62450E5E50053F1D9 /* IDOTransferFileManager.h */,
+				3BDC70A32450E5E40053F1D9 /* IDOWatchDialInfoModel.h */,
+				3BDC70BF2450E5E50053F1D9 /* IDOWatchDialManager.h */,
+				3BDC70502450E5DE0053F1D9 /* IDOWeightBluetoothModel.h */,
+				3BDC70522450E5DE0053F1D9 /* iHealthHS6.h */,
+				3BDC70772450E5E10053F1D9 /* IHSDKCloudUser.h */,
+				3BDC70C02450E5E50053F1D9 /* KN550BT.h */,
+				3BDC70AE2450E5E40053F1D9 /* KN550BTController.h */,
+				3BDC70A22450E5E40053F1D9 /* ManageDeviceController.h */,
+				3BDC70912450E5E30053F1D9 /* NT13B.h */,
+				3BDC70512450E5DE0053F1D9 /* NT13BController.h */,
+				3BDC70C12450E5E60053F1D9 /* NT13BHeader.h */,
+				3BDC709B2450E5E30053F1D9 /* NT13BMacroFile.h */,
+				3BF9423A260E668900BC4558 /* PO1.h */,
+				3BF94239260E668900BC4558 /* PO1Controller.h */,
+				3BDC70642450E5E00053F1D9 /* PO3.h */,
+				3BDC70AB2450E5E40053F1D9 /* PO3Controller.h */,
+				3BDC708E2450E5E30053F1D9 /* POHeader.h */,
+				3BDC70982450E5E30053F1D9 /* POMacroFile.h */,
+				3BF94240260E66A900BC4558 /* PT3SBT.h */,
+				3BF9423F260E66A900BC4558 /* PT3SBTController.h */,
+				3BF94241260E66A900BC4558 /* PT3SBTMacroFile.h */,
+				3BDC70992450E5E30053F1D9 /* ScanDeviceController.h */,
+				3BDC706C2450E5E00053F1D9 /* SDKFlowUpdateDevice.h */,
+				3BDC70632450E5E00053F1D9 /* SDKInfo.h */,
+				3BDC70622450E5E00053F1D9 /* SDKUpdateDevice.h */,
+				3BDC70872450E5E20053F1D9 /* THV3.h */,
+				3BDC70862450E5E20053F1D9 /* THV3Controller.h */,
+				3BDC70592450E5DF0053F1D9 /* THV3Macro.h */,
+				3BDC708B2450E5E20053F1D9 /* TS28B.h */,
+				3BDC705E2450E5DF0053F1D9 /* TS28BController.h */,
+				3BDC70652450E5E00053F1D9 /* TS28BHeader.h */,
+			);
+			name = "iHealth Device Headers";
+			path = ../../..;
+			sourceTree = "<group>";
+		};
+		3BF808CF27B1959600595493 /* Status */ = {
+			isa = PBXGroup;
+			children = (
+				3BF808D027B195A600595493 /* bcsdStatusService.swift */,
+				3BF808D227B195E000595493 /* bcsdStatusEasyLogCharacteristic.swift */,
+			);
+			path = Status;
+			sourceTree = "<group>";
+		};
+		3BF89DD223FF341E00221587 /* iHealth */ = {
+			isa = PBXGroup;
+			children = (
+				3BF89DD723FF354C00221587 /* iHealthAuthorize.swift */,
+				3B549CD9243CE48C004E9680 /* iHealthBP5.swift */,
+				3BC0F53625366CC100C8B655 /* iHealthKN550BT.swift */,
+				3BF9416826025C8D00BC4558 /* iHealthHS2S.swift */,
+				3BF89DD423FF344A00221587 /* iHealthHS4.swift */,
+				3BF89DD323FF344A00221587 /* iHealthPO3.swift */,
+				3BA5EC2A24205CBF001B6088 /* iHealthTS28B.swift */,
+			);
+			path = iHealth;
+			sourceTree = "<group>";
+		};
+		3BF89DD923FF35AC00221587 /* iHealthSDK */ = {
+			isa = PBXGroup;
+			children = (
+				3BF5D4482423CE9D0030723E /* iHealth Device Headers */,
+				3BF89DDA23FF35C700221587 /* Headers */,
+				3BF9419926026FB400BC4558 /* iHealthSDK2.7.3.a */,
+				3BF89DDD23FF35C900221587 /* iHealthSDK-Bridging-Header.h */,
+			);
+			path = iHealthSDK;
+			sourceTree = "<group>";
+		};
+		4897DC2CFF34977A6FA79767 /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				E99DBFC782D0C0B81804B6A5 /* Pods-CICommonDeviceSDK.debug.xcconfig */,
+				44FB32196619A001BC9FEF36 /* Pods-CICommonDeviceSDK.release.xcconfig */,
+				4434973449516C727DADFE41 /* Pods-CICommonDeviceSDKTests.debug.xcconfig */,
+				36F18E8999F1DB46FA0F715A /* Pods-CICommonDeviceSDKTests.release.xcconfig */,
+			);
+			path = Pods;
+			sourceTree = "<group>";
+		};
+		FDC257A68DA7C51970948675 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				3BF89DE623FF38D600221587 /* libc++.1.tbd */,
+				3BF89DE423FF38BD00221587 /* libcompression.tbd */,
+				2C26BC82E1783979D3A1B7B6 /* Pods_CICommonDeviceSDK.framework */,
+				AF1BE71947B0E295F5646AAF /* Pods_CICommonDeviceSDKTests.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXHeadersBuildPhase section */
+		18199916230316A4009D153F /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3BDC71082450E5E60053F1D9 /* BP7S.h in Headers */,
+				3BDC71302450E5E60053F1D9 /* IDOWatchDialInfoModel.h in Headers */,
+				3BDC71442450E5E60053F1D9 /* ABI.h in Headers */,
+				3BDC70DC2450E5E60053F1D9 /* BPM1AE.h in Headers */,
+				3BDC70D52450E5E60053F1D9 /* DFUController.h in Headers */,
+				3BDC70D72450E5E60053F1D9 /* BP5SRW.h in Headers */,
+				3BDC70F12450E5E60053F1D9 /* PO3.h in Headers */,
+				3BDC714A2450E5E60053F1D9 /* IDOBluetoothEngine.h in Headers */,
+				3BDC713B2450E5E60053F1D9 /* KN550BTController.h in Headers */,
+				3BDC71332450E5E60053F1D9 /* IDODataMigrationManager.h in Headers */,
+				3BDC70D42450E5E60053F1D9 /* ECG3.h in Headers */,
+				3BDC70EC2450E5E60053F1D9 /* IDORecordDeviceLog.h in Headers */,
+				3BDC70CF2450E5E60053F1D9 /* HS4Controller.h in Headers */,
+				3BDC713A2450E5E60053F1D9 /* HealthHeader.h in Headers */,
+				3BDC711B2450E5E60053F1D9 /* POHeader.h in Headers */,
+				3BDC70F32450E5E60053F1D9 /* BPMacroFile.h in Headers */,
+				3BDC71392450E5E60053F1D9 /* BP3.h in Headers */,
+				3BDC70D62450E5E60053F1D9 /* AM5Controller.h in Headers */,
+				3BDC70E52450E5E60053F1D9 /* ECG3USB.h in Headers */,
+				3BDC71232450E5E60053F1D9 /* DFUMacro.h in Headers */,
+				3BDC71092450E5E60053F1D9 /* HSHeader.h in Headers */,
+				3BDC70F82450E5E60053F1D9 /* BPContinua.h in Headers */,
+				3BDC71402450E5E60053F1D9 /* HS3Controller.h in Headers */,
+				3BDC71532450E5E60053F1D9 /* BP3LController.h in Headers */,
+				3BDC70E02450E5E60053F1D9 /* BP5.h in Headers */,
+				3BDC70D32450E5E60053F1D9 /* HS2Controller.h in Headers */,
+				3BDC71562450E5E60053F1D9 /* BG1S.h in Headers */,
+				3BDC70DB2450E5E60053F1D9 /* AMHeader.h in Headers */,
+				3BDC71342450E5E60053F1D9 /* HS5Controller.h in Headers */,
+				3BDC71012450E5E60053F1D9 /* HS5.h in Headers */,
+				3BDC70F62450E5E60053F1D9 /* AM4Controller.h in Headers */,
+				3BDC713F2450E5E60053F1D9 /* BPContinuaController.h in Headers */,
+				3BDC70F92450E5E60053F1D9 /* SDKFlowUpdateDevice.h in Headers */,
+				3BDC70FD2450E5E60053F1D9 /* DFUDeviceFirmwareInfo.h in Headers */,
+				3BDC71282450E5E60053F1D9 /* NT13BMacroFile.h in Headers */,
+				3BDC712A2450E5E60053F1D9 /* IDOSyncSwimDataModel.h in Headers */,
+				3BDC71322450E5E60053F1D9 /* HS3.h in Headers */,
+				3BDC710F2450E5E60053F1D9 /* AM4.h in Headers */,
+				3BDC70EF2450E5E60053F1D9 /* SDKUpdateDevice.h in Headers */,
+				3BDC71042450E5E60053F1D9 /* IHSDKCloudUser.h in Headers */,
+				3BDC711A2450E5E60053F1D9 /* IDOFoundationCommand.h in Headers */,
+				3BDC71072450E5E60053F1D9 /* IDOSyncHeartRateDataModel.h in Headers */,
+				3BDC70CD2450E5E60053F1D9 /* IDOSyncSportDataModel.h in Headers */,
+				3BDC71362450E5E60053F1D9 /* IDOBlueEnum.h in Headers */,
+				3BDC71032450E5E60053F1D9 /* ECG3USBController.h in Headers */,
+				3BDC71432450E5E60053F1D9 /* IDOTransferFileManager.h in Headers */,
+				3BDC71552450E5E60053F1D9 /* HealthUser.h in Headers */,
+				3BDC70E42450E5E60053F1D9 /* BPController.h in Headers */,
+				3BDC70DF2450E5E60053F1D9 /* iHealthHS6.h in Headers */,
+				3BDC70FE2450E5E60053F1D9 /* BG3.h in Headers */,
+				3BDC710C2450E5E60053F1D9 /* IDOCalculateBluetoothModel.h in Headers */,
+				3BDC71162450E5E60053F1D9 /* AM5.h in Headers */,
+				3BDC70DE2450E5E60053F1D9 /* NT13BController.h in Headers */,
+				3BDC71382450E5E60053F1D9 /* PO3Controller.h in Headers */,
+				3BDC71242450E5E60053F1D9 /* BPBV10Device.h in Headers */,
+				3BDC710E2450E5E60053F1D9 /* AM3SController_V2.h in Headers */,
+				3BDC71292450E5E60053F1D9 /* BP5S.h in Headers */,
+				3BDC70E32450E5E60053F1D9 /* BP7Controller.h in Headers */,
+				3BDC713C2450E5E60053F1D9 /* ABPM.h in Headers */,
+				3BDC71122450E5E60053F1D9 /* IDOSyncManager.h in Headers */,
+				3BDC71112450E5E60053F1D9 /* IDOBindEnum.h in Headers */,
+				3BDC70E22450E5E60053F1D9 /* BP3L.h in Headers */,
+				3BDC70DA2450E5E60053F1D9 /* BPLoopMeasureSettingModel.h in Headers */,
+				3BDC71132450E5E60053F1D9 /* THV3Controller.h in Headers */,
+				3BDC70ED2450E5E60053F1D9 /* IDOSyncSleepDataModel.h in Headers */,
+				3BDC710D2450E5E60053F1D9 /* ECG3Controller.h in Headers */,
+				3BDC71372450E5E60053F1D9 /* BG5Controller.h in Headers */,
+				3BDC710A2450E5E60053F1D9 /* IDODataExchangeModel.h in Headers */,
+				3BDC71492450E5E60053F1D9 /* BG5S.h in Headers */,
+				3BDC70FA2450E5E60053F1D9 /* BG1.h in Headers */,
+				3BDC712B2450E5E60053F1D9 /* IDOBlueDataResponse.h in Headers */,
+				3BDC71212450E5E60053F1D9 /* BPBTLEDevice.h in Headers */,
+				3BDC70E92450E5E60053F1D9 /* IDOLogEnum.h in Headers */,
+				3BDC71462450E5E60053F1D9 /* ECGHeader.h in Headers */,
+				3BDC71512450E5E60053F1D9 /* HS2S.h in Headers */,
+				3BDC71452450E5E60053F1D9 /* BG5.h in Headers */,
+				3BDC70DD2450E5E60053F1D9 /* IDOWeightBluetoothModel.h in Headers */,
+				3BDC71422450E5E60053F1D9 /* IDOSetInfoBluetoothModel.h in Headers */,
+				3BDC71472450E5E60053F1D9 /* DFUHeader.h in Headers */,
+				3BDC714B2450E5E60053F1D9 /* IDOSyncBpDataModel.h in Headers */,
+				3BDC71252450E5E60053F1D9 /* POMacroFile.h in Headers */,
+				3BDC70D92450E5E60053F1D9 /* AMMacroFile.h in Headers */,
+				3BDC70F72450E5E60053F1D9 /* DFUServerFirmwareInfo.h in Headers */,
+				3BDC711E2450E5E60053F1D9 /* NT13B.h in Headers */,
+				3BDC71482450E5E60053F1D9 /* IDOSyncSpo2DataModel.h in Headers */,
+				3BDC712D2450E5E60053F1D9 /* BPDevice.h in Headers */,
+				3BDC70D22450E5E60053F1D9 /* IDOSyncGpsDataModel.h in Headers */,
+				3BDC71352450E5E60053F1D9 /* HS2.h in Headers */,
+				3BDC70EE2450E5E60053F1D9 /* HS2SController.h in Headers */,
+				3BDC710B2450E5E60053F1D9 /* BPHeader.h in Headers */,
+				3BDC70F52450E5E60053F1D9 /* IDOGetInfoBluetoothModel.h in Headers */,
+				3BDC70F02450E5E60053F1D9 /* SDKInfo.h in Headers */,
+				3BDC70F22450E5E60053F1D9 /* TS28BHeader.h in Headers */,
+				3BDC70CE2450E5E60053F1D9 /* BGHeader.h in Headers */,
+				3BDC70D02450E5E60053F1D9 /* ConnectDeviceController.h in Headers */,
+				3BDC71412450E5E60053F1D9 /* IDOPeripheralModel.h in Headers */,
+				3BDC712E2450E5E60053F1D9 /* BPAV10Device.h in Headers */,
+				3BDC70CB2450E5E60053F1D9 /* BP5C.h in Headers */,
+				3BDC70EB2450E5E60053F1D9 /* TS28BController.h in Headers */,
+				3BDC70E82450E5E60053F1D9 /* BP5SController.h in Headers */,
+				3BDC71062450E5E60053F1D9 /* IDOBluetoothManager.h in Headers */,
+				3BDC70F42450E5E60053F1D9 /* IDOSyncEnum.h in Headers */,
+				3BDC712F2450E5E60053F1D9 /* ManageDeviceController.h in Headers */,
+				3BDC71312450E5E60053F1D9 /* BPV24Device.h in Headers */,
+				3BDC71222450E5E60053F1D9 /* AM3S_V2.h in Headers */,
+				3BDC71002450E5E60053F1D9 /* BP7.h in Headers */,
+				3BDC711F2450E5E60053F1D9 /* AM3Controller.h in Headers */,
+				3BDC71202450E5E60053F1D9 /* IDOSyncActivityDataModel.h in Headers */,
+				3BDC71192450E5E60053F1D9 /* IDOTranEnum.h in Headers */,
+				3BDC70EA2450E5E60053F1D9 /* BGController.h in Headers */,
+				3BDC71102450E5E60053F1D9 /* HSMacroFile.h in Headers */,
+				3BDC70CC2450E5E60053F1D9 /* IDOBluetoothServices.h in Headers */,
+				3BDC714D2450E5E60053F1D9 /* KN550BT.h in Headers */,
+				3BDC71502450E5E60053F1D9 /* BGMacroFile.h in Headers */,
+				3BDC71022450E5E60053F1D9 /* HS4.h in Headers */,
+				3BDC711C2450E5E60053F1D9 /* BP5Controller.h in Headers */,
+				3BDC70FB2450E5E60053F1D9 /* BG3Controller.h in Headers */,
+				3BDC70CA2450E5E60053F1D9 /* AM5Header.h in Headers */,
+				3BDC71182450E5E60053F1D9 /* TS28B.h in Headers */,
+				3BDC70FC2450E5E60053F1D9 /* IDOSyncPressureDataModel.h in Headers */,
+				3BDC713E2450E5E60053F1D9 /* BPV25Device.h in Headers */,
+				3BDC70E12450E5E60053F1D9 /* BP5SRWController.h in Headers */,
+				3BDC71272450E5E60053F1D9 /* BP5CController.h in Headers */,
+				3BDC70E72450E5E60053F1D9 /* AM3.h in Headers */,
+				3BDC71052450E5E60053F1D9 /* ECGMacroFile.h in Headers */,
+				3BDC70D82450E5E60053F1D9 /* ABPMController.h in Headers */,
+				3BDC714E2450E5E60053F1D9 /* NT13BHeader.h in Headers */,
+				3BDC70E62450E5E60053F1D9 /* THV3Macro.h in Headers */,
+				3BDC71262450E5E60053F1D9 /* ScanDeviceController.h in Headers */,
+				3BDC71152450E5E60053F1D9 /* BP3Controller.h in Headers */,
+				3BDC71142450E5E60053F1D9 /* THV3.h in Headers */,
+				3BDC71172450E5E60053F1D9 /* IDOCommonMacro.h in Headers */,
+				3BDC71542450E5E60053F1D9 /* IDOBluetoothBaseModel.h in Headers */,
+				3BDC714C2450E5E60053F1D9 /* IDOWatchDialManager.h in Headers */,
+				3BDC713D2450E5E60053F1D9 /* BGDevice.h in Headers */,
+				3BDC712C2450E5E60053F1D9 /* BP7SController.h in Headers */,
+				3BDC711D2450E5E60053F1D9 /* BG1Controller.h in Headers */,
+				3BDC714F2450E5E60053F1D9 /* ABIController.h in Headers */,
+				3BF9423C260E668900BC4558 /* PO1.h in Headers */,
+				3BF9423B260E668900BC4558 /* PO1Controller.h in Headers */,
+				3BF94243260E66A900BC4558 /* PT3SBT.h in Headers */,
+				3BF94242260E66A900BC4558 /* PT3SBTController.h in Headers */,
+				3BF94244260E66A900BC4558 /* PT3SBTMacroFile.h in Headers */,
+				3BDC71522450E5E60053F1D9 /* BG5SController.h in Headers */,
+				3BDC70FF2450E5E60053F1D9 /* IDOErrorCodeToStr.h in Headers */,
+				3BDC70D12450E5E60053F1D9 /* BG1SController.h in Headers */,
+				3BF89EFD24006E4500221587 /* CICommonDeviceSDK.h in Headers */,
+				3BF89EFC24006E2700221587 /* iHealthSDK-Bridging-Header.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXHeadersBuildPhase section */
+
+/* Begin PBXNativeTarget section */
+		1819991A230316A4009D153F /* CICommonDeviceSDK */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1819992F230316A4009D153F /* Build configuration list for PBXNativeTarget "CICommonDeviceSDK" */;
+			buildPhases = (
+				ADAAAE6C2313CED655C8C05C /* [CP] Check Pods Manifest.lock */,
+				18199916230316A4009D153F /* Headers */,
+				18199917230316A4009D153F /* Sources */,
+				18199918230316A4009D153F /* Frameworks */,
+				18199919230316A4009D153F /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = CICommonDeviceSDK;
+			productName = CICommonDeviceSDK;
+			productReference = 1819991B230316A4009D153F /* CICommonDeviceSDK.framework */;
+			productType = "com.apple.product-type.framework";
+		};
+		18199923230316A4009D153F /* CICommonDeviceSDKTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 18199932230316A4009D153F /* Build configuration list for PBXNativeTarget "CICommonDeviceSDKTests" */;
+			buildPhases = (
+				9DA5F35EB564CFD25E0512B5 /* [CP] Check Pods Manifest.lock */,
+				18199920230316A4009D153F /* Sources */,
+				18199921230316A4009D153F /* Frameworks */,
+				18199922230316A4009D153F /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				18199927230316A4009D153F /* PBXTargetDependency */,
+			);
+			name = CICommonDeviceSDKTests;
+			productName = CICommonDeviceSDKTests;
+			productReference = 18199924230316A4009D153F /* CICommonDeviceSDKTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		18199912230316A4009D153F /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 1030;
+				LastUpgradeCheck = 1030;
+				ORGANIZATIONNAME = "Care Innovations";
+				TargetAttributes = {
+					1819991A230316A4009D153F = {
+						CreatedOnToolsVersion = 10.3;
+						LastSwiftMigration = 1030;
+					};
+					18199923230316A4009D153F = {
+						CreatedOnToolsVersion = 10.3;
+					};
+					65160C80266A755F004B4F65 = {
+						CreatedOnToolsVersion = 12.3;
+					};
+				};
+			};
+			buildConfigurationList = 18199915230316A4009D153F /* Build configuration list for PBXProject "CICommonDeviceSDK" */;
+			compatibilityVersion = "Xcode 9.3";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+			);
+			mainGroup = 18199911230316A4009D153F;
+			productRefGroup = 1819991C230316A4009D153F /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				1819991A230316A4009D153F /* CICommonDeviceSDK */,
+				18199923230316A4009D153F /* CICommonDeviceSDKTests */,
+				65160C80266A755F004B4F65 /* Universal */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		18199919230316A4009D153F /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3B6316B026A894A200BE047A /* AliveCorKitAssets.bundle in Resources */,
+				3B757C7724D08018001B50A6 /* README.md in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		18199922230316A4009D153F /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		65160C87266A7564004B4F65 /* ShellScript */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+			);
+			outputFileListPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "#!/bin/sh\nOUTPUT_FOLDER=\"/Builds/$(date +%F)\"\nUNIVERSAL_OUTPUTFOLDER=${BUILD_DIR}/${CONFIGURATION}-universal\n\n# make sure the output directory exists\nrm -rf \"${UNIVERSAL_OUTPUTFOLDER}\"\nmkdir -p \"${UNIVERSAL_OUTPUTFOLDER}\"\n\n# Clear output folder\nrm -rf \"${PROJECT_DIR}${OUTPUT_FOLDER}\"\nmkdir -p \"${PROJECT_DIR}${OUTPUT_FOLDER}\"\n\n# Clear Build Directories or it may fail\nrm -rf \"${BUILD_DIR}/${CONFIGURATION}-iphonesimulator\"\nrm -rf \"${BUILD_DIR}/${CONFIGURATION}-iphoneos\"\n\nopen \"${BUILD_DIR}/${CONFIGURATION}-iphonesimulator\"\nopen \"${BUILD_DIR}/${CONFIGURATION}-iphoneos\"\n\n# Step 1. Build Device and Simulator versions\nxcodebuild -target \"${PROJECT_NAME}\" ONLY_ACTIVE_ARCH=NO -configuration ${CONFIGURATION} -sdk iphoneos  BUILD_DIR=\"${BUILD_DIR}\" BUILD_ROOT=\"${BUILD_ROOT}\" clean build\nxcodebuild -target \"${PROJECT_NAME}\" -configuration ${CONFIGURATION} -sdk iphonesimulator ONLY_ACTIVE_ARCH=NO BUILD_DIR=\"${BUILD_DIR}\" BUILD_ROOT=\"${BUILD_ROOT}\" clean build\n\n# Step 2. Copy the framework structure (from iphoneos build) to the universal folder\ncp -R \"${BUILD_DIR}/${CONFIGURATION}-iphoneos/${PROJECT_NAME}.framework\" \"${UNIVERSAL_OUTPUTFOLDER}/\"\n\n# Step 3. Copy Swift modules from iphonesimulator build (if it exists) to the copied framework directory\nSIMULATOR_SWIFT_MODULES_DIR=\"${BUILD_DIR}/${CONFIGURATION}-iphonesimulator/${PROJECT_NAME}.framework/Modules/${PROJECT_NAME}.swiftmodule/.\"\nif [ -d \"${SIMULATOR_SWIFT_MODULES_DIR}\" ]; then\ncp -R \"${SIMULATOR_SWIFT_MODULES_DIR}\" \"${UNIVERSAL_OUTPUTFOLDER}/${PROJECT_NAME}.framework/Modules/${PROJECT_NAME}.swiftmodule\"\nfi\n\n# Step 4. Create universal binary file using lipo and place the combined executable in the copied framework directory\nlipo -create -output \"${UNIVERSAL_OUTPUTFOLDER}/${PROJECT_NAME}.framework/${PROJECT_NAME}\" \"${BUILD_DIR}/${CONFIGURATION}-iphonesimulator/${PROJECT_NAME}.framework/${PROJECT_NAME}\" \"${BUILD_DIR}/${CONFIGURATION}-iphoneos/${PROJECT_NAME}.framework/${PROJECT_NAME}\"\n\n# Step 5. Convenience step to copy the framework to the project's directory\ncp -R \"${UNIVERSAL_OUTPUTFOLDER}/${PROJECT_NAME}.framework\" \"${PROJECT_DIR}${OUTPUT_FOLDER}/${PROJECT_NAME}.framework\"\n# Delete the build dir, which can cause git issues if left\nrm -rf \"${PROJECT_DIR}/build\"\n\n# Step 6. Convenience step to open the project's directory in Finder\nopen \"${PROJECT_DIR}${OUTPUT_FOLDER}\"\n";
+		};
+		9DA5F35EB564CFD25E0512B5 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-CICommonDeviceSDKTests-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		ADAAAE6C2313CED655C8C05C /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-CICommonDeviceSDK-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		18199917230316A4009D153F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3BC5F63227173B40007C24BE /* bcsdErrorEventRequestCharacteristic.swift in Sources */,
+				3BE124B02575D255004BEF1D /* waCommonService.swift in Sources */,
+				3BC5F62627173AE1007C24BE /* bcsdInjectionEventRequestCharacteristic.swift in Sources */,
+				3B88492527DACB6B002D791C /* bcsd_char_template.swift in Sources */,
+				3BC5F63027173B34007C24BE /* bcsdTraceEventCharacteristic.swift in Sources */,
+				3BF89DD823FF354C00221587 /* iHealthAuthorize.swift in Sources */,
+				3B757C9324D1CA8E001B50A6 /* adfB883.swift in Sources */,
+				3BABD6F924BE578D0057612B /* obc_battery_level.swift in Sources */,
+				3BC0F5452536758A00C8B655 /* obc_record_access_control_point.swift in Sources */,
+				3BF89DD623FF344A00221587 /* iHealthHS4.swift in Sources */,
+				187E0C1623578DD400C8388F /* ihMambo2.swift in Sources */,
+				18241F8523455C800074C445 /* CICommonDevice.swift in Sources */,
+				3B019E532644CF35003BD659 /* acNavViewController.swift in Sources */,
+				3BC5F66C2717525C007C24BE /* bcsdUtilities.swift in Sources */,
+				3BABD6E224BE43230057612B /* obc_temperature_type.swift in Sources */,
+				3BABD6DE24BE3F850057612B /* obs_health_thermometer.swift in Sources */,
+				3BABD6E724BE48970057612B /* adfB38A.swift in Sources */,
+				3BC5F6AC27179291007C24BE /* DataExtention.swift in Sources */,
+				3BC5F62227173ABB007C24BE /* bcsdSessionSeedCharacteristic.swift in Sources */,
+				18D389F02342A8260063C116 /* obc_date_time.swift in Sources */,
+				1889F1E02326AA65000594FD /* obs_pulse_oximeter.swift in Sources */,
+				188809D8230B6CC4009FFD50 /* waCommonDevice.swift in Sources */,
+				3B757C9724D1DA1D001B50A6 /* adfB883MeasurementCharacteristic.swift in Sources */,
+				3B019E0B26448F3D003BD659 /* acMonitor.swift in Sources */,
+				3BC5F65627174A02007C24BE /* ml800CmdService.swift in Sources */,
+				3B2A99E724C8A57700191B8E /* adfB06Measurement.swift in Sources */,
+				3BC5F6142717375C007C24BE /* bcsdPowerManagementService.swift in Sources */,
+				1889F1E32326AEB6000594FD /* nonin3230.swift in Sources */,
+				1819998523035B79009D153F /* Device.swift in Sources */,
+				3BD6E7AF25E6BAAB005F9D9E /* obc_reference_time_information.swift in Sources */,
+				3BF808CE27B193F800595493 /* bcsdConfigurationOrderCharacteristic.swift in Sources */,
+				3B757C9524D1D9CB001B50A6 /* adfB883CustomService.swift in Sources */,
+				3BC5F63427173B54007C24BE /* bcsdErrorEventCharacteristic.swift in Sources */,
+				3BABD62724ACE2F50057612B /* and352BLE.swift in Sources */,
+				3BC5F61A27173788007C24BE /* bcsdTraceEventsService.swift in Sources */,
+				187E0BFD235777CD00C8388F /* ci_obc_template.swift in Sources */,
+				3BD9C4F22541E4E700E23013 /* foraTNGScale.swift in Sources */,
+				3BC0F5C0253A55F100C8B655 /* foraP20BCharacteristic.swift in Sources */,
+				3BD9C4F62541E51400E23013 /* foraTNGScaleService.swift in Sources */,
+				3BE3AEF9265C1F130047F336 /* microlifeBP800.swift in Sources */,
+				3B2BE43D23DF5B0B0072E8D1 /* ptsUtilities.swift in Sources */,
+				18241F552343F7380074C445 /* obc_glucose_features.swift in Sources */,
+				3BC5F61C27173791007C24BE /* bcsdErrorEventsService.swift in Sources */,
+				3BF9416926025C8D00BC4558 /* iHealthHS2S.swift in Sources */,
+				18241F692344093C0074C445 /* obs_glucose.swift in Sources */,
+				3BC0F560253A1E2E00C8B655 /* foraTNGSPO2.swift in Sources */,
+				3BC0F54A2537A0A700C8B655 /* foraP20B.swift in Sources */,
+				3B62A67C2718A5E900A30376 /* bcsdDeviceInformationService.swift in Sources */,
+				3BE3AEFB265C303A0047F336 /* ml800OTAService.swift in Sources */,
+				3BC0F564253A1EBE00C8B655 /* foraTNGSPO2Service.swift in Sources */,
+				3B62A67E2718A61300A30376 /* bcsdDISCharacteristic.swift in Sources */,
+				3B6B00E82459D28300CFE13D /* omronBP.swift in Sources */,
+				1820141B231C5BC800B6BF2A /* obs_blood_pressure.swift in Sources */,
+				188809A9230B4350009FFD50 /* obs_device_information.swift in Sources */,
+				3BD6E7A525E6B99A005F9D9E /* beurer_by90.swift in Sources */,
+				3BFE423F28BA75550075DB6D /* bcsdDataStructures.swift in Sources */,
+				182013CD231774C700B6BF2A /* and651BLE.swift in Sources */,
+				1819997523034D22009D153F /* waRPMScale100.swift in Sources */,
+				3B549CDA243CE48C004E9680 /* iHealthBP5.swift in Sources */,
+				3B67E96A286A503C00638AD3 /* bcsdTimeService.swift in Sources */,
+				18D389C72342938E0063C116 /* waBatteryStatusCharacteristic.swift in Sources */,
+				3B67E96E286A6B8500638AD3 /* bcsdTimeCurrentDeviceTimeCharacteristic.swift in Sources */,
+				3BABD6E024BE42FF0057612B /* obc_temperature_measurement.swift in Sources */,
+				3B0D7C5D254223F80068BDF5 /* foraPremiumV10Service.swift in Sources */,
+				3BA3849224E3399600B5AC4D /* j1790RxCharacteristic.swift in Sources */,
+				3B2A99E924C8A71B00191B8E /* adfB06CustomService.swift in Sources */,
+				3B0D7C59254223E60068BDF5 /* foraPremiumV10.swift in Sources */,
+				3B757C7D24D084E3001B50A6 /* adfB102WMeasurementCharacteristic.swift in Sources */,
+				181999A52305C668009D153F /* ciUtilities.swift in Sources */,
+				3BE124FD25771440004BEF1D /* and651CustomService.swift in Sources */,
+				3B67E96C286A6B7600638AD3 /* bcsdTimeDeviceTimeRequestCharacteristic.swift in Sources */,
+				3BABD62524AC03EB0057612B /* obc_weight_measurement.swift in Sources */,
+				18D389E02342A2470063C116 /* obc_blood_pressure_feature.swift in Sources */,
+				1819996423032ABE009D153F /* Log.swift in Sources */,
+				1819997723034F3E009D153F /* Bluetooth.swift in Sources */,
+				3B67E970286A6B9400638AD3 /* bcsdTimeTimeServiceRequestCharacteristic.swift in Sources */,
+				3B0D7C3D2542069A0068BDF5 /* foraIR20Service.swift in Sources */,
+				3BE124B62576C5BC004BEF1D /* waCommonCharacteristic.swift in Sources */,
+				3BF89DD523FF344A00221587 /* iHealthPO3.swift in Sources */,
+				3BA3846E24E30EEE00B5AC4D /* obc_heart_rate_measurement.swift in Sources */,
+				3BA3847024E30EFA00B5AC4D /* obc_body_sensor_location.swift in Sources */,
+				3BC5F60E27173669007C24BE /* biocorp_smartdot.swift in Sources */,
+				185A0D6E233ACD56000C38A0 /* waXferAppToDeviceCharacteristic.swift in Sources */,
+				3BE3AF2B265C4E0A0047F336 /* ml800CmdCharacteristic.swift in Sources */,
+				3BABD62324AC03740057612B /* obc_weight_scale_feature.swift in Sources */,
+				185A0D88233ADCCE000C38A0 /* waXferDeviceToAppCharacteristic.swift in Sources */,
+				3B757C7B24D081D6001B50A6 /* adfB102WCustomService.swift in Sources */,
+				3BA3849024E3398900B5AC4D /* j1790TxCharacteristic.swift in Sources */,
+				3BC5F62027173AAD007C24BE /* bcsdRegistrationCharacteristic.swift in Sources */,
+				18D389DB23429E810063C116 /* obc_plx_spot_check_measurement.swift in Sources */,
+				3BABD62124AC02890057612B /* obs_weight_scale.swift in Sources */,
+				3B29C46F2644883E006BC11B /* AliveCorAuthorize.swift in Sources */,
+				3BC5F6182717377D007C24BE /* bcsdConfigurationService.swift in Sources */,
+				18D389D2234297A00063C116 /* waBloodPressureMeasurementCharacteristic.swift in Sources */,
+				18D389FF2342B14E0063C116 /* BluetoothIDs.swift in Sources */,
+				3BC5F62427173ACE007C24BE /* bcsdPowerManagementValuesCharacteristic.swift in Sources */,
+				3B0D7C61254224030068BDF5 /* foraPremiumV10Characteristic.swift in Sources */,
+				18241F7B23440F4E0074C445 /* obc_glucose_measurement.swift in Sources */,
+				3B0D7C392542068B0068BDF5 /* foraIR20.swift in Sources */,
+				182013FE231C423300B6BF2A /* obs_battery_service.swift in Sources */,
+				3B0411712486C288004E7857 /* ihMamboUtilities.swift in Sources */,
+				18D389F62342AAA50063C116 /* and651CustomCharacteristic.swift in Sources */,
+				3B2BE44323E1F56F0072E8D1 /* ptsVoltage.swift in Sources */,
+				1819993923031831009D153F /* Globals.swift in Sources */,
+				3BF808D327B195E000595493 /* bcsdStatusEasyLogCharacteristic.swift in Sources */,
+				3BC5F6122717374D007C24BE /* bcsdSessionSeedService.swift in Sources */,
+				3BFFC9D323E207B100CC89CF /* ptsSerialNumber.swift in Sources */,
+				3BF89DAD23F318A400221587 /* ptsTestResult.swift in Sources */,
+				3BC0F568253A1F6400C8B655 /* foraTNGSPO2Characteristic.swift in Sources */,
+				3BC5F61E27173A9E007C24BE /* bcsdConnectionStatusCharacteristic.swift in Sources */,
+				3B04138024A26790004E7857 /* ihMambo2NotificationPackage.swift in Sources */,
+				3BA5EC2B24205CBF001B6088 /* iHealthTS28B.swift in Sources */,
+				3BFFC9D123E2042A00CC89CF /* ptsDateTime.swift in Sources */,
+				3BC0F5B4253A4A6B00C8B655 /* foraCommonCharacteristic.swift in Sources */,
+				3B7A00DC2874D9BE00615D85 /* bcsdScanner.swift in Sources */,
+				3BA3846C24E30E6300B5AC4D /* obs_heart_rate.swift in Sources */,
+				3B88492727DACBE2002D791C /* bcsd_serv_template.swift in Sources */,
+				188809B1230B4DFC009FFD50 /* waSureBP.swift in Sources */,
+				3BF808D127B195A600595493 /* bcsdStatusService.swift in Sources */,
+				18D389C9234295130063C116 /* waWeightMeasurementCharacteristic.swift in Sources */,
+				3BC5F62827173B03007C24BE /* bcsdInjectionEventCharacteristic.swift in Sources */,
+				3BC5F61027173742007C24BE /* bcsdConnectionService.swift in Sources */,
+				3B0D7C41254206A60068BDF5 /* foraIR20Characteristic.swift in Sources */,
+				3BB690C323C653C500DE7EBB /* ptsA1CNowPlus.swift in Sources */,
+				3BA3847224E3101100B5AC4D /* j1790CustomService.swift in Sources */,
+				18D389D923429CB30063C116 /* obc_plx_features.swift in Sources */,
+				3BC5F6162717376E007C24BE /* bcsdInjectionEventsService.swift in Sources */,
+				3B04137024A17DA7004E7857 /* ihMambo2Measurements.swift in Sources */,
+				18D389DD23429FF30063C116 /* ob_date_time.swift in Sources */,
+				3B757C7924D08169001B50A6 /* adfB102W.swift in Sources */,
+				3B019E0726448E83003BD659 /* AliveCor.swift in Sources */,
+				3BABD6E424BE43540057612B /* obc_measurement_interval.swift in Sources */,
+				3BC0F53725366CC100C8B655 /* iHealthKN550BT.swift in Sources */,
+				3B2A99E124C8A0E200191B8E /* adfB06.swift in Sources */,
+				18199937230317B3009D153F /* CIDeviceSDK.swift in Sources */,
+				3BD9C4FA2541E51F00E23013 /* foraTNGScaleCharacteristic.swift in Sources */,
+				18D38A262343EE060063C116 /* rocheAccuChek.swift in Sources */,
+				3BC5F62E27173B2B007C24BE /* bcsdTraceEventRequestCharacteristic.swift in Sources */,
+				1889F1EB2326B99E000594FD /* obs_current_time.swift in Sources */,
+				3BC0F5BC253A55E600C8B655 /* foraP20BService.swift in Sources */,
+				187E0C102357882000C8388F /* ci_obs_template.swift in Sources */,
+				3B757CAD24D21E53001B50A6 /* adfCommon.swift in Sources */,
+				3BA3846A24E30DC000B5AC4D /* j1790.swift in Sources */,
+				18D389E62342A3F40063C116 /* obc_blood_pressure_measurement.swift in Sources */,
+				3BD6E7AB25E6BA5E005F9D9E /* obc_current_time.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		18199920230316A4009D153F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1819992A230316A4009D153F /* CICommonDeviceSDKTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		18199927230316A4009D153F /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 1819991A230316A4009D153F /* CICommonDeviceSDK */;
+			targetProxy = 18199926230316A4009D153F /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		1819992D230316A4009D153F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				"EXCLUDED_ARCHS[sdk=iphonesimulator*]" = arm64;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 10.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = NO;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		1819992E230316A4009D153F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				"EXCLUDED_ARCHS[sdk=iphonesimulator*]" = arm64;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 10.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		18199930230316A4009D153F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = E99DBFC782D0C0B81804B6A5 /* Pods-CICommonDeviceSDK.debug.xcconfig */;
+			buildSettings = {
+				BUILD_LIBRARY_FOR_DISTRIBUTION = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CODE_SIGN_IDENTITY = "";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 14;
+				DEFINES_MODULE = YES;
+				DEVELOPMENT_TEAM = PMXMJKJX56;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_BITCODE = NO;
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(PROJECT_DIR)/CICommonDeviceSDK/Source/AliveCorSDK",
+				);
+				HEADER_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(PROJECT_DIR)/CICommonDeviceSDK/Source/iHealthSDK",
+				);
+				INFOPLIST_FILE = CICommonDeviceSDK/Info.plist;
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 10.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				LIBRARY_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(PROJECT_DIR)/CICommonDeviceSDK/Source/iHealthSDK",
+				);
+				MARKETING_VERSION = 3.1;
+				ONLY_ACTIVE_ARCH = NO;
+				PRODUCT_BUNDLE_IDENTIFIER = com.careinnovations.CICommonDeviceSDK;
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SKIP_INSTALL = YES;
+				SWIFT_INSTALL_OBJC_HEADER = YES;
+				SWIFT_OBJC_BRIDGING_HEADER = "";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_PRECOMPILE_BRIDGING_HEADER = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TVOS_DEPLOYMENT_TARGET = 11.0;
+				WATCHOS_DEPLOYMENT_TARGET = 5.0;
+			};
+			name = Debug;
+		};
+		18199931230316A4009D153F /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 44FB32196619A001BC9FEF36 /* Pods-CICommonDeviceSDK.release.xcconfig */;
+			buildSettings = {
+				BUILD_LIBRARY_FOR_DISTRIBUTION = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CODE_SIGN_IDENTITY = "";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 14;
+				DEFINES_MODULE = YES;
+				DEVELOPMENT_TEAM = PMXMJKJX56;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_BITCODE = NO;
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(PROJECT_DIR)/CICommonDeviceSDK/Source/AliveCorSDK",
+				);
+				HEADER_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(PROJECT_DIR)/CICommonDeviceSDK/Source/iHealthSDK",
+				);
+				INFOPLIST_FILE = CICommonDeviceSDK/Info.plist;
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 10.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				LIBRARY_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(PROJECT_DIR)/CICommonDeviceSDK/Source/iHealthSDK",
+				);
+				MARKETING_VERSION = 3.1;
+				PRODUCT_BUNDLE_IDENTIFIER = com.careinnovations.CICommonDeviceSDK;
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SKIP_INSTALL = YES;
+				SWIFT_INSTALL_OBJC_HEADER = YES;
+				SWIFT_OBJC_BRIDGING_HEADER = "";
+				SWIFT_PRECOMPILE_BRIDGING_HEADER = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TVOS_DEPLOYMENT_TARGET = 11.0;
+				WATCHOS_DEPLOYMENT_TARGET = 5.0;
+			};
+			name = Release;
+		};
+		18199933230316A4009D153F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 4434973449516C727DADFE41 /* Pods-CICommonDeviceSDKTests.debug.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = 3KPJQRGZ4V;
+				INFOPLIST_FILE = CICommonDeviceSDKTests/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.careinnovations.CICommonDeviceSDKTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		18199934230316A4009D153F /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 36F18E8999F1DB46FA0F715A /* Pods-CICommonDeviceSDKTests.release.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = 3KPJQRGZ4V;
+				INFOPLIST_FILE = CICommonDeviceSDKTests/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.careinnovations.CICommonDeviceSDKTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		65160C81266A755F004B4F65 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = 3KPJQRGZ4V;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+			};
+			name = Debug;
+		};
+		65160C82266A755F004B4F65 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = 3KPJQRGZ4V;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		18199915230316A4009D153F /* Build configuration list for PBXProject "CICommonDeviceSDK" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1819992D230316A4009D153F /* Debug */,
+				1819992E230316A4009D153F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		1819992F230316A4009D153F /* Build configuration list for PBXNativeTarget "CICommonDeviceSDK" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				18199930230316A4009D153F /* Debug */,
+				18199931230316A4009D153F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		18199932230316A4009D153F /* Build configuration list for PBXNativeTarget "CICommonDeviceSDKTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				18199933230316A4009D153F /* Debug */,
+				18199934230316A4009D153F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		65160C83266A755F004B4F65 /* Build configuration list for PBXAggregateTarget "Universal" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				65160C81266A755F004B4F65 /* Debug */,
+				65160C82266A755F004B4F65 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 18199912230316A4009D153F /* Project object */;
+}

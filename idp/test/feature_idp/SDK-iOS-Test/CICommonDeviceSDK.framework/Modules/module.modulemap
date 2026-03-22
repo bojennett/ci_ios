@@ -1,0 +1,11 @@
+framework module CICommonDeviceSDK {
+  umbrella header "CICommonDeviceSDK.h"
+  export *
+
+  module * { export * }
+}
+
+module CICommonDeviceSDK.Swift {
+  header "CICommonDeviceSDK-Swift.h"
+  requires objc
+}

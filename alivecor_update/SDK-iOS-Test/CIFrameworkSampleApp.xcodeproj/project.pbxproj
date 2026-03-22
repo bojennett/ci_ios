@@ -1,0 +1,621 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 52;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		182013982315B3BD00B6BF2A /* Globals.swift in Sources */ = {isa = PBXBuildFile; fileRef = 182013972315B3BD00B6BF2A /* Globals.swift */; };
+		182013A52315C68D00B6BF2A /* Preferences.swift in Sources */ = {isa = PBXBuildFile; fileRef = 182013A42315C68D00B6BF2A /* Preferences.swift */; };
+		182013A72315C87B00B6BF2A /* ciBaseViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 182013A62315C87B00B6BF2A /* ciBaseViewController.swift */; };
+		182013A92315CBE900B6BF2A /* RootViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 182013A82315CBE900B6BF2A /* RootViewController.swift */; };
+		18842AF095D9F61A6455F805 /* Pods_CIFrameworkSampleApp.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = D1E685AD64A7625BFAC5EBBF /* Pods_CIFrameworkSampleApp.framework */; };
+		3B4CF3282791FF8B006D4796 /* SpirobankSmartKit.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = 3B4CF3262791FF88006D4796 /* SpirobankSmartKit.xcframework */; };
+		3B4CF3292791FF8B006D4796 /* SpirobankSmartKit.xcframework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 3B4CF3262791FF88006D4796 /* SpirobankSmartKit.xcframework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		3BB034E12A34E7EC005EEA48 /* AliveCorKitAssets.bundle in Resources */ = {isa = PBXBuildFile; fileRef = 3BB034DF2A34E7EA005EEA48 /* AliveCorKitAssets.bundle */; };
+		3BB034E32A34E7EF005EEA48 /* AliveCorKitLite.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 3BB034E02A34E7EC005EEA48 /* AliveCorKitLite.framework */; };
+		3BB034E42A34E7EF005EEA48 /* AliveCorKitLite.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 3BB034E02A34E7EC005EEA48 /* AliveCorKitLite.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		3BB9D2562AA6921800D9DBF0 /* CICommonDeviceSDK.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 3BB9D2542AA6920E00D9DBF0 /* CICommonDeviceSDK.framework */; };
+		3BB9D2572AA6921800D9DBF0 /* CICommonDeviceSDK.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 3BB9D2542AA6920E00D9DBF0 /* CICommonDeviceSDK.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		3BF941EE26027AB600BC4558 /* com_careinnovations_CIFrameworkSampleApp_ios.pem in Resources */ = {isa = PBXBuildFile; fileRef = 3BF941ED26027AB600BC4558 /* com_careinnovations_CIFrameworkSampleApp_ios.pem */; };
+		3BFA1DB723A958E6007B32DD /* Log.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BFA1DB623A958E5007B32DD /* Log.swift */; };
+		75C8482E003325862DD937B1 /* Pods_CIFrameworkSampleAppTests.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 692B6E193D8A7A30FE32C5F1 /* Pods_CIFrameworkSampleAppTests.framework */; };
+		D208FC9920374BB1008394C0 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = D208FC9820374BB1008394C0 /* AppDelegate.swift */; };
+		D208FC9B20374BB1008394C0 /* DeviceViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = D208FC9A20374BB1008394C0 /* DeviceViewController.swift */; };
+		D208FC9E20374BB1008394C0 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = D208FC9C20374BB1008394C0 /* Main.storyboard */; };
+		D208FCA020374BB1008394C0 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = D208FC9F20374BB1008394C0 /* Assets.xcassets */; };
+		D208FCA320374BB1008394C0 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = D208FCA120374BB1008394C0 /* LaunchScreen.storyboard */; };
+		D25E13CA20A4AACD00E730A0 /* SampleProvisioningProfiles.plist in Resources */ = {isa = PBXBuildFile; fileRef = D25E13C920A4AACD00E730A0 /* SampleProvisioningProfiles.plist */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		D208FCAA20374BB1008394C0 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D208FC8D20374BB1008394C0 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = D208FC9420374BB1008394C0;
+			remoteInfo = CIFrameworkSampleApp;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		3BF941EB26027A1E00BC4558 /* Embed Frameworks */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 10;
+			files = (
+				3B4CF3292791FF8B006D4796 /* SpirobankSmartKit.xcframework in Embed Frameworks */,
+				3BB9D2572AA6921800D9DBF0 /* CICommonDeviceSDK.framework in Embed Frameworks */,
+				3BB034E42A34E7EF005EEA48 /* AliveCorKitLite.framework in Embed Frameworks */,
+			);
+			name = "Embed Frameworks";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		00249D2025C8DCAA8581E605 /* Pods-CIFrameworkSampleApp.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-CIFrameworkSampleApp.debug.xcconfig"; path = "Pods/Target Support Files/Pods-CIFrameworkSampleApp/Pods-CIFrameworkSampleApp.debug.xcconfig"; sourceTree = "<group>"; };
+		0B2534063E7EC153C0902490 /* Pods-CIFrameworkSampleAppTests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-CIFrameworkSampleAppTests.debug.xcconfig"; path = "Pods/Target Support Files/Pods-CIFrameworkSampleAppTests/Pods-CIFrameworkSampleAppTests.debug.xcconfig"; sourceTree = "<group>"; };
+		182013972315B3BD00B6BF2A /* Globals.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Globals.swift; sourceTree = "<group>"; };
+		182013A42315C68D00B6BF2A /* Preferences.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = Preferences.swift; sourceTree = "<group>"; };
+		182013A62315C87B00B6BF2A /* ciBaseViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = ciBaseViewController.swift; sourceTree = "<group>"; };
+		182013A82315CBE900B6BF2A /* RootViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootViewController.swift; sourceTree = "<group>"; };
+		3B4CF3262791FF88006D4796 /* SpirobankSmartKit.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; path = SpirobankSmartKit.xcframework; sourceTree = "<group>"; };
+		3BB034DF2A34E7EA005EEA48 /* AliveCorKitAssets.bundle */ = {isa = PBXFileReference; lastKnownFileType = "wrapper.plug-in"; path = AliveCorKitAssets.bundle; sourceTree = "<group>"; };
+		3BB034E02A34E7EC005EEA48 /* AliveCorKitLite.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; path = AliveCorKitLite.framework; sourceTree = "<group>"; };
+		3BB9D2542AA6920E00D9DBF0 /* CICommonDeviceSDK.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; path = CICommonDeviceSDK.framework; sourceTree = "<group>"; };
+		3BEBCBFF264AF4EB0080DCD5 /* CIFrameworkSampleApp copy-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; name = "CIFrameworkSampleApp copy-Info.plist"; path = "/Users/jbennett/Development/ios/bluetoothtest/master/SDK-iOS-Test/CIFrameworkSampleApp copy-Info.plist"; sourceTree = "<absolute>"; };
+		3BF941ED26027AB600BC4558 /* com_careinnovations_CIFrameworkSampleApp_ios.pem */ = {isa = PBXFileReference; lastKnownFileType = file; path = com_careinnovations_CIFrameworkSampleApp_ios.pem; sourceTree = "<group>"; };
+		3BFA1DB623A958E5007B32DD /* Log.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = Log.swift; sourceTree = "<group>"; };
+		692B6E193D8A7A30FE32C5F1 /* Pods_CIFrameworkSampleAppTests.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_CIFrameworkSampleAppTests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		7CD23DF52BFBF86D4800A48B /* Pods-CIFrameworkSampleAppTests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-CIFrameworkSampleAppTests.release.xcconfig"; path = "Pods/Target Support Files/Pods-CIFrameworkSampleAppTests/Pods-CIFrameworkSampleAppTests.release.xcconfig"; sourceTree = "<group>"; };
+		AD010C42A7EA8739F9395606 /* Pods-CIFrameworkSampleApp.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-CIFrameworkSampleApp.release.xcconfig"; path = "Pods/Target Support Files/Pods-CIFrameworkSampleApp/Pods-CIFrameworkSampleApp.release.xcconfig"; sourceTree = "<group>"; };
+		D1E685AD64A7625BFAC5EBBF /* Pods_CIFrameworkSampleApp.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_CIFrameworkSampleApp.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		D208FC9520374BB1008394C0 /* CIFrameworkSampleApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = CIFrameworkSampleApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		D208FC9820374BB1008394C0 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		D208FC9A20374BB1008394C0 /* DeviceViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeviceViewController.swift; sourceTree = "<group>"; };
+		D208FC9D20374BB1008394C0 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		D208FC9F20374BB1008394C0 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		D208FCA220374BB1008394C0 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		D208FCA420374BB1008394C0 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		D208FCA920374BB1008394C0 /* CIFrameworkSampleAppTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = CIFrameworkSampleAppTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		D25E13C920A4AACD00E730A0 /* SampleProvisioningProfiles.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = SampleProvisioningProfiles.plist; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		D208FC9220374BB1008394C0 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3BB034E32A34E7EF005EEA48 /* AliveCorKitLite.framework in Frameworks */,
+				3B4CF3282791FF8B006D4796 /* SpirobankSmartKit.xcframework in Frameworks */,
+				3BB9D2562AA6921800D9DBF0 /* CICommonDeviceSDK.framework in Frameworks */,
+				18842AF095D9F61A6455F805 /* Pods_CIFrameworkSampleApp.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D208FCA620374BB1008394C0 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				75C8482E003325862DD937B1 /* Pods_CIFrameworkSampleAppTests.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		4D4F32171DCFD6E0B1C51341 /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				00249D2025C8DCAA8581E605 /* Pods-CIFrameworkSampleApp.debug.xcconfig */,
+				AD010C42A7EA8739F9395606 /* Pods-CIFrameworkSampleApp.release.xcconfig */,
+				0B2534063E7EC153C0902490 /* Pods-CIFrameworkSampleAppTests.debug.xcconfig */,
+				7CD23DF52BFBF86D4800A48B /* Pods-CIFrameworkSampleAppTests.release.xcconfig */,
+			);
+			name = Pods;
+			sourceTree = "<group>";
+		};
+		7B685A051F3AA7C887BF9623 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				D1E685AD64A7625BFAC5EBBF /* Pods_CIFrameworkSampleApp.framework */,
+				692B6E193D8A7A30FE32C5F1 /* Pods_CIFrameworkSampleAppTests.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		D208FC8C20374BB1008394C0 = {
+			isa = PBXGroup;
+			children = (
+				3BB9D2542AA6920E00D9DBF0 /* CICommonDeviceSDK.framework */,
+				3BB034DF2A34E7EA005EEA48 /* AliveCorKitAssets.bundle */,
+				3BB034E02A34E7EC005EEA48 /* AliveCorKitLite.framework */,
+				3BF941ED26027AB600BC4558 /* com_careinnovations_CIFrameworkSampleApp_ios.pem */,
+				3B4CF3262791FF88006D4796 /* SpirobankSmartKit.xcframework */,
+				D208FC9720374BB1008394C0 /* CIFrameworkSampleApp */,
+				D208FC9620374BB1008394C0 /* Products */,
+				4D4F32171DCFD6E0B1C51341 /* Pods */,
+				7B685A051F3AA7C887BF9623 /* Frameworks */,
+				3BEBCBFF264AF4EB0080DCD5 /* CIFrameworkSampleApp copy-Info.plist */,
+			);
+			sourceTree = "<group>";
+		};
+		D208FC9620374BB1008394C0 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				D208FC9520374BB1008394C0 /* CIFrameworkSampleApp.app */,
+				D208FCA920374BB1008394C0 /* CIFrameworkSampleAppTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		D208FC9720374BB1008394C0 /* CIFrameworkSampleApp */ = {
+			isa = PBXGroup;
+			children = (
+				182013A42315C68D00B6BF2A /* Preferences.swift */,
+				D208FC9820374BB1008394C0 /* AppDelegate.swift */,
+				182013972315B3BD00B6BF2A /* Globals.swift */,
+				3BFA1DB623A958E5007B32DD /* Log.swift */,
+				182013A62315C87B00B6BF2A /* ciBaseViewController.swift */,
+				D208FC9A20374BB1008394C0 /* DeviceViewController.swift */,
+				182013A82315CBE900B6BF2A /* RootViewController.swift */,
+				D208FC9C20374BB1008394C0 /* Main.storyboard */,
+				D208FC9F20374BB1008394C0 /* Assets.xcassets */,
+				D208FCA120374BB1008394C0 /* LaunchScreen.storyboard */,
+				D208FCA420374BB1008394C0 /* Info.plist */,
+				D25E13C920A4AACD00E730A0 /* SampleProvisioningProfiles.plist */,
+			);
+			path = CIFrameworkSampleApp;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		D208FC9420374BB1008394C0 /* CIFrameworkSampleApp */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D208FCB220374BB1008394C0 /* Build configuration list for PBXNativeTarget "CIFrameworkSampleApp" */;
+			buildPhases = (
+				0A35071F6AA2C7F547F66343 /* [CP] Check Pods Manifest.lock */,
+				D208FC9120374BB1008394C0 /* Sources */,
+				D208FC9220374BB1008394C0 /* Frameworks */,
+				D208FC9320374BB1008394C0 /* Resources */,
+				3BF941EB26027A1E00BC4558 /* Embed Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = CIFrameworkSampleApp;
+			productName = CIFrameworkSampleApp;
+			productReference = D208FC9520374BB1008394C0 /* CIFrameworkSampleApp.app */;
+			productType = "com.apple.product-type.application";
+		};
+		D208FCA820374BB1008394C0 /* CIFrameworkSampleAppTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D208FCB520374BB1008394C0 /* Build configuration list for PBXNativeTarget "CIFrameworkSampleAppTests" */;
+			buildPhases = (
+				CFFEA19417C43BF0D8771571 /* [CP] Check Pods Manifest.lock */,
+				D208FCA520374BB1008394C0 /* Sources */,
+				D208FCA620374BB1008394C0 /* Frameworks */,
+				D208FCA720374BB1008394C0 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				D208FCAB20374BB1008394C0 /* PBXTargetDependency */,
+			);
+			name = CIFrameworkSampleAppTests;
+			productName = CIFrameworkSampleAppTests;
+			productReference = D208FCA920374BB1008394C0 /* CIFrameworkSampleAppTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		D208FC8D20374BB1008394C0 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 0920;
+				LastUpgradeCheck = 0920;
+				ORGANIZATIONNAME = CareInnovations;
+				TargetAttributes = {
+					D208FC9420374BB1008394C0 = {
+						CreatedOnToolsVersion = 9.2;
+						ProvisioningStyle = Automatic;
+					};
+					D208FCA820374BB1008394C0 = {
+						CreatedOnToolsVersion = 9.2;
+						ProvisioningStyle = Automatic;
+						TestTargetID = D208FC9420374BB1008394C0;
+					};
+				};
+			};
+			buildConfigurationList = D208FC9020374BB1008394C0 /* Build configuration list for PBXProject "CIFrameworkSampleApp" */;
+			compatibilityVersion = "Xcode 8.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = D208FC8C20374BB1008394C0;
+			productRefGroup = D208FC9620374BB1008394C0 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				D208FC9420374BB1008394C0 /* CIFrameworkSampleApp */,
+				D208FCA820374BB1008394C0 /* CIFrameworkSampleAppTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		D208FC9320374BB1008394C0 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3BB034E12A34E7EC005EEA48 /* AliveCorKitAssets.bundle in Resources */,
+				D208FCA320374BB1008394C0 /* LaunchScreen.storyboard in Resources */,
+				D208FCA020374BB1008394C0 /* Assets.xcassets in Resources */,
+				D25E13CA20A4AACD00E730A0 /* SampleProvisioningProfiles.plist in Resources */,
+				D208FC9E20374BB1008394C0 /* Main.storyboard in Resources */,
+				3BF941EE26027AB600BC4558 /* com_careinnovations_CIFrameworkSampleApp_ios.pem in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D208FCA720374BB1008394C0 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		0A35071F6AA2C7F547F66343 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-CIFrameworkSampleApp-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		CFFEA19417C43BF0D8771571 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-CIFrameworkSampleAppTests-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		D208FC9120374BB1008394C0 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D208FC9B20374BB1008394C0 /* DeviceViewController.swift in Sources */,
+				182013A72315C87B00B6BF2A /* ciBaseViewController.swift in Sources */,
+				182013A92315CBE900B6BF2A /* RootViewController.swift in Sources */,
+				D208FC9920374BB1008394C0 /* AppDelegate.swift in Sources */,
+				182013A52315C68D00B6BF2A /* Preferences.swift in Sources */,
+				3BFA1DB723A958E6007B32DD /* Log.swift in Sources */,
+				182013982315B3BD00B6BF2A /* Globals.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D208FCA520374BB1008394C0 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		D208FCAB20374BB1008394C0 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = D208FC9420374BB1008394C0 /* CIFrameworkSampleApp */;
+			targetProxy = D208FCAA20374BB1008394C0 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin PBXVariantGroup section */
+		D208FC9C20374BB1008394C0 /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				D208FC9D20374BB1008394C0 /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+		D208FCA120374BB1008394C0 /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				D208FCA220374BB1008394C0 /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		D208FCB020374BB1008394C0 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				MTL_ENABLE_DEBUG_INFO = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		D208FCB120374BB1008394C0 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		D208FCB320374BB1008394C0 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 00249D2025C8DCAA8581E605 /* Pods-CIFrameworkSampleApp.debug.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 12;
+				DEFINES_MODULE = NO;
+				DEVELOPMENT_TEAM = N4NLKKZETE;
+				ENABLE_BITCODE = NO;
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(PROJECT_DIR)",
+					"$(PROJECT_DIR)/CIFrameworkSampleApp",
+				);
+				INFOPLIST_FILE = CIFrameworkSampleApp/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 0.2;
+				PRODUCT_BUNDLE_IDENTIFIER = com.careinnovations.CIFrameworkSampleApp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 4.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_WORKSPACE = YES;
+			};
+			name = Debug;
+		};
+		D208FCB420374BB1008394C0 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = AD010C42A7EA8739F9395606 /* Pods-CIFrameworkSampleApp.release.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 12;
+				DEFINES_MODULE = NO;
+				DEVELOPMENT_TEAM = N4NLKKZETE;
+				ENABLE_BITCODE = NO;
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(PROJECT_DIR)",
+					"$(PROJECT_DIR)/CIFrameworkSampleApp",
+				);
+				INFOPLIST_FILE = CIFrameworkSampleApp/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 0.2;
+				PRODUCT_BUNDLE_IDENTIFIER = com.careinnovations.CIFrameworkSampleApp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 4.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_WORKSPACE = YES;
+			};
+			name = Release;
+		};
+		D208FCB620374BB1008394C0 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 0B2534063E7EC153C0902490 /* Pods-CIFrameworkSampleAppTests.debug.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = 3KPJQRGZ4V;
+				INFOPLIST_FILE = CIFrameworkSampleAppTests/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.careinnovations.CIFrameworkSampleAppTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 4.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/CIFrameworkSampleApp.app/CIFrameworkSampleApp";
+			};
+			name = Debug;
+		};
+		D208FCB720374BB1008394C0 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 7CD23DF52BFBF86D4800A48B /* Pods-CIFrameworkSampleAppTests.release.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = 3KPJQRGZ4V;
+				INFOPLIST_FILE = CIFrameworkSampleAppTests/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.careinnovations.CIFrameworkSampleAppTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 4.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/CIFrameworkSampleApp.app/CIFrameworkSampleApp";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		D208FC9020374BB1008394C0 /* Build configuration list for PBXProject "CIFrameworkSampleApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D208FCB020374BB1008394C0 /* Debug */,
+				D208FCB120374BB1008394C0 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D208FCB220374BB1008394C0 /* Build configuration list for PBXNativeTarget "CIFrameworkSampleApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D208FCB320374BB1008394C0 /* Debug */,
+				D208FCB420374BB1008394C0 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D208FCB520374BB1008394C0 /* Build configuration list for PBXNativeTarget "CIFrameworkSampleAppTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D208FCB620374BB1008394C0 /* Debug */,
+				D208FCB720374BB1008394C0 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = D208FC8D20374BB1008394C0 /* Project object */;
+}

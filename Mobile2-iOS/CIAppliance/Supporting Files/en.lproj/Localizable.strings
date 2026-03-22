@@ -1,0 +1,525 @@
+/* No comment provided by engineer. */
+" at" = "à";
+
+/* No comment provided by engineer. */
+"%@ All data in this app will be deleted." = "%@ Toutes les données de cette application seront supprimées.";
+
+/* No comment provided by engineer. */
+"%i Failed Passcode Attempts" = "%i échec des tentatives de code d'accès";
+
+/* format */
+"%i of %i" = "%1$i de %2$i";
+
+/* No comment provided by engineer. */
+"1 Failed Passcode Attempt" = "1 échec de tentative de code d'accès";
+
+/* No comment provided by engineer. */
+"All data in this app will be erased after %d failed passcode attempts." = "Toutes les données de cette application seront effacées après que %d ait échoué.";
+
+/* No comment provided by engineer. */
+"BLOOD SUGAR (mg/dL)" = "SUCRE SANGUIN (mg / dL)";
+
+/* No comment provided by engineer. */
+"Back" = "Arrière";
+
+/* No comment provided by engineer. */
+"Blood Pressure" = "Tension artérielle";
+
+/* No comment provided by engineer. */
+"Blood Pressure History" = "Histoire de la tension artérielle";
+
+/* No comment provided by engineer. */
+"Blood Sugar" = "Sucre dans le sang";
+
+/* No comment provided by engineer. */
+"Blood Sugar History" = "Histoire du sucre dans le sang";
+
+/* No comment provided by engineer. */
+"Blood pressure is measured in two numbers - the systolic first, followed by the diastolic. It may be read as 120 over 80 or written as 120/80.  Readings are usually taken from the left arm." = "La pression artérielle est mesurée en deux nombres - la systolique d'abord, suivie par la diastolique. Il peut être lu comme 120 sur 80 ou écrit comme 120/80. Les lectures sont généralement prises à partir du bras gauche";
+
+/* No comment provided by engineer. */
+"Blow out as hard as you can." = "Soufflez aussi fort que vous pouvez.";
+
+/* No comment provided by engineer. */
+"Browse the %@" = "Parcourez le %@";
+
+/* No comment provided by engineer. */
+"Cancel" = "Annuler";
+
+/* No comment provided by engineer. */
+"Caring Note" = "Note de bienveillance";
+
+/* No comment provided by engineer. */
+"Change Passcode" = "Changer le mot de passe";
+
+/* No comment provided by engineer. */
+"Chart" = "Graphique";
+
+/* No comment provided by engineer. */
+"Completed" = "Terminé";
+
+/* No comment provided by engineer. */
+"Connected" = "Connecté";
+
+/* No comment provided by engineer. */
+"Connecting..." = "De liaison...";
+
+/* No comment provided by engineer. */
+"DATE & TIME" = "DATE TEMPS";
+
+/* No comment provided by engineer. */
+"Day" = "journée";
+
+/* No comment provided by engineer. */
+"Decommission..." = "Désaffectation ...";
+
+/* No comment provided by engineer. */
+"Device Connected" = "Appareil connecté";
+
+/* No comment provided by engineer. */
+"Device found, attempting to connect" = "Dispositif détecté, tentative de connexion";
+
+/* No comment provided by engineer. */
+"Device is locked. Please contact support to get your PIN." = "Le périphérique est verrouillé. Veuillez contacter l'assistance pour obtenir votre NIP.";
+
+/* No comment provided by engineer. */
+"Diastolic" = "Diastolique";
+
+/* No comment provided by engineer. */
+"Dismiss" = "Rejeter";
+
+/* button */
+"Done" = "Terminé";
+
+/* No comment provided by engineer. */
+"Enable" = "Activer";
+
+/* No comment provided by engineer. */
+"Enter Manually" = "Entrer manuellement";
+
+/* No comment provided by engineer. */
+"Enter Passcode" = "Entrer le mot de passe";
+
+/* No comment provided by engineer. */
+"Enter a different passcode. Cannot re-use the same passcode." = "Saisissez un code d'accès différent. Impossible de réutiliser le même code d'accès.";
+
+/* No comment provided by engineer. */
+"Enter a different passcode. You cannot re-use the same passcode." = "Saisissez un code d'accès différent. Vous ne pouvez pas réutiliser le même code d'accès.";
+
+/* No comment provided by engineer. */
+"Enter a passcode" = "Entrez un mot de passe";
+
+/* No comment provided by engineer. */
+"Enter your new passcode" = "Entrez votre nouveau mot de passe";
+
+/* No comment provided by engineer. */
+"Enter your old passcode" = "Entrez votre ancien mot de passe";
+
+/* No comment provided by engineer. */
+"Enter your passcode" = "Entrez votre code d'accès";
+
+/* No comment provided by engineer. */
+"Erase Data" = "Efface les données";
+
+/* No comment provided by engineer. */
+"Erase all content in the app after %d failed passcode attempts." = "Effacez tout le contenu de l'application après que% d ait échoué.";
+
+/* No comment provided by engineer. */
+"Exited single access mode" = "Mode d'accès unique sorti";
+
+/* No comment provided by engineer. */
+"FEV1 (L)" = "FEV1 (L)";
+
+/* No comment provided by engineer. */
+"FEV1/FVC (%)" = "VEMS / CVF (%)";
+
+/* No comment provided by engineer. */
+"FEV1/FVC Ratio" = "Ratio FEV1 / FVC";
+
+/* No comment provided by engineer. */
+"FVC (L)" = "FVC (L)";
+
+/* No comment provided by engineer. */
+"Failed" = "Échoué";
+
+/* No comment provided by engineer. */
+"Failed to register for Push Notification Service" = "Impossible d'enregistrer pour le service de notification Push";
+
+/* No comment provided by engineer. */
+"Failed to register for Push Notification Service. Error details: %@ %@" = "Échec de l'enregistrement pour Push Notification Service. Détails de l'erreur:%1$@ %2$@";
+
+/* No comment provided by engineer. */
+"Forced Expiratory Volume (FEV1)" = "Volume expiratoire forcé (VEMS)";
+
+/* No comment provided by engineer. */
+"Forced Vital Capacity (FVC)" = "Capacité vitale forcée (CVF)";
+
+/* No comment provided by engineer. */
+"Glucose" = "Glucose";
+
+/* No comment provided by engineer. */
+"Good Afternoon" = "Bonne après-midi";
+
+/* No comment provided by engineer. */
+"Good Evening" = "Bonsoir";
+
+/* No comment provided by engineer. */
+"Good Morning" = "Bonjour";
+
+/* No comment provided by engineer. */
+"HOME" = "MAISON";
+
+/* No comment provided by engineer. */
+"How do you wish to take your measurement?" = "Comment voulez-vous prendre votre mesure?";
+
+/* No comment provided by engineer. */
+"If you receive this message again, please contact support." = "Si vous recevez de nouveau ce message, veuillez contacter le support technique.";
+
+/* No comment provided by engineer. */
+"Incoming Call" = "Appel entrant";
+
+/* No comment provided by engineer. */
+"Insert the mouthpiece in your mouth beyond your teeth, and close your lips tightly over it so that the air you breath has to pass only through the mouthpiece." = "Insérez l'embout buccal dans votre bouche au-delà de vos dents, et fermez vos lèvres serrés sur elle de sorte que l'air que vous respirez doit passer que par l'embouchure.";
+
+/* No comment provided by engineer. */
+"Invalid Entry" = "Entrée invalide";
+
+/* No comment provided by engineer. */
+"It is best to do the test standing or seeting upright." = "Il est préférable de faire le test debout ou seeting debout.";
+
+/* No comment provided by engineer. */
+"Just a moment while the assignment" = "Juste un moment pendant que la mission";
+
+/* No comment provided by engineer. */
+"Last Read at %@" = "Dernière lecture à %@";
+
+/* No comment provided by engineer. */
+"Last Reading (%@)" = "Dernière lecture (%@)";
+
+/* No comment provided by engineer. */
+"Library >" = "Bibliothèque >";
+
+/* No comment provided by engineer. */
+"List" = "liste";
+
+/* No comment provided by engineer. */
+"Month" = "Mois";
+
+/* No comment provided by engineer. */
+"My next %@
+ is not yet scheduled." = "Mon prochain %@
+            N'est pas encore planifiée.";
+
+/* No comment provided by engineer. */
+"My next %@ will be
+ available at %@" = "Mon prochain %1$@ sera
+            Disponible à %2$@";
+
+/* No comment provided by engineer. */
+"My next %@ will be
+ available now" = "Mon prochain %@ sera
+            disponible dès maintenant";
+
+/* No comment provided by engineer. */
+"My upcoming %@s have not yet been scheduled." = "Mes prochains %@s n'ont pas encore été programmés.";
+
+/* No comment provided by engineer. */
+"N/A" = "N/A";
+
+/* No comment provided by engineer. */
+"Next" = "Prochain";
+
+/* No comment provided by engineer. */
+"Next Step" = "L'étape suivante";
+
+/* No comment provided by engineer. */
+"No %@ Reading was recorded. Would you like to try taking your %@ Measurement again?" = "Non %1$@ La lecture a été enregistrée. Voulez-vous essayer à nouveau votre mesure de %2$@?";
+
+/* No comment provided by engineer. */
+"No Network Connection" = "Pas de connexion réseau";
+
+/* No comment provided by engineer. */
+"No Reading" = "Pas de lecture";
+
+/* No comment provided by engineer. */
+"No Reading." = "Pas de lecture";
+
+/* No comment provided by engineer. */
+"Notice" = "Avis";
+
+/* No comment provided by engineer. */
+"OK" = "D'accord";
+
+/* No comment provided by engineer. */
+"OXYGEN % " = "OXYGÈNE%";
+
+/* No comment provided by engineer. */
+"Oxygen" = "Oxygène";
+
+/* No comment provided by engineer. */
+"Oxygen %" = "Oxygène%";
+
+/* No comment provided by engineer. */
+"Oxygen % History" = "Oxygène% Histoire";
+
+/* No comment provided by engineer. */
+"PEAK FLOW (L/min)" = "PEAK FLOW (L / min)";
+
+/* No comment provided by engineer. */
+"PULSE (BPM)" = "PULSE (BPM)";
+
+/* No comment provided by engineer. */
+"Passcode Lock" = "Code de verrouillage";
+
+/* No comment provided by engineer. */
+"Passcodes did not match. Try again." = "Les codes de passage ne correspondent pas. Réessayer.";
+
+/* No comment provided by engineer. */
+"Peak Expiratory Flow (PEF)" = "Débit expiratoire maximal (PEF)";
+
+/* No comment provided by engineer. */
+"Peak Flow" = "Débit maximal";
+
+/* No comment provided by engineer. */
+"Peak Flow Test" = "Test de débit maximal";
+
+/* No comment provided by engineer. */
+"Pedometer" = "Pédomètre";
+
+/* No comment provided by engineer. */
+"Pedometer (steps/day)" = "Podomètre (étapes / jour)";
+
+/* No comment provided by engineer. */
+"Pedometer History" = "Histoire de podomètre";
+
+/* No comment provided by engineer. */
+"Play" = "Jouer";
+
+/* No comment provided by engineer. */
+"Please check your Activation Code and re-enter your Birthdate." = "Veuillez vérifier votre code d'activation et saisir à nouveau votre date de naissance.";
+
+/* No comment provided by engineer. */
+"Please check your internet connection and try again.
+If you receive this message again, please contact support." = "S'il vous plaît, vérifiez votre connexion à internet et réessayez.
+            Si vous recevez de nouveau ce message, veuillez contacter le support technique.";
+
+/* No comment provided by engineer. */
+"Please complete your %@." = "Veuillez remplir votre %@.";
+
+/* No comment provided by engineer. */
+"Please enter a valid activation code and try again." = "Veuillez saisir un code d'activation valide et réessayer.";
+
+/* No comment provided by engineer. */
+"Please enter a valid date and try again." = "Veuillez saisir une date valide et réessayer.";
+
+/* No comment provided by engineer. */
+"Please enter your Configuration PIN" = "Entrez votre NIP de configuration";
+
+/* No comment provided by engineer. */
+"Pounds" = "Livres sterling";
+
+/* No comment provided by engineer. */
+"Preparing for first time use. Please wait..." = "Préparation pour une première utilisation. S'il vous plaît, attendez...";
+
+/* No comment provided by engineer. */
+"Product Info" = "Information sur le produit";
+
+/* No comment provided by engineer. */
+"Pulse" = "Impulsion";
+
+/* No comment provided by engineer. */
+"Pulse oximetry, or reflectance pulse oximetry, measures the body’s oxygen (O2) saturation (level). Measuring your oxygenation status helps your care team to monitor your overall health." = "L'oxymétrie de pouls, ou l'oxymétrie de pouls de réflectance, mesure la saturation (niveau) de l'oxygène (O2) du corps. La mesure de votre état d'oxygénation aide votre équipe soignante à surveiller votre santé globale.";
+
+/* No comment provided by engineer. */
+"Push Notifications" = "Notifications push";
+
+/* No comment provided by engineer. */
+"Re-enter your new passcode" = "Entrez à nouveau votre nouveau mot de passe";
+
+/* No comment provided by engineer. */
+"Re-enter your passcode" = "Entrez à nouveau votre code d'accès";
+
+/* No comment provided by engineer. */
+"Record" = "Record";
+
+/* No comment provided by engineer. */
+"Recording finished! Press Done, or Back to try again." = "Enregistrement terminé! Appuyez sur Terminé ou sur Retour pour réessayer.";
+
+/* No comment provided by engineer. */
+"Recording..." = "Enregistrement...";
+
+/* No comment provided by engineer. */
+"Reminder Interval must be greater than zero. Please try again." = "L'intervalle de rappel doit être supérieur à zéro. Veuillez réessayer.";
+
+/* No comment provided by engineer. */
+"Retry" = "Recommencez";
+
+/* No comment provided by engineer. */
+"Review History" = "Historique de l'examen";
+
+/* No comment provided by engineer. */
+"Running" = "Fonctionnement";
+
+/* No comment provided by engineer. */
+"Running (steps/day)" = "Courir (étapes / jour)";
+
+/* No comment provided by engineer. */
+"Running Steps" = "Marche à suivre";
+
+/* No comment provided by engineer. */
+"SYSTOLIC/DIASTOLIC (mmHg)" = "SYSTOLIQUE / DIASTOLIQUE (mmHg)";
+
+/* No comment provided by engineer. */
+"Searching for Compatible Device" = "Recherche d'appareils compatibles";
+
+/* No comment provided by engineer. */
+"Searching..." = "Recherche...";
+
+/* No comment provided by engineer. */
+"Set Passcode" = "Définir le mot de passe";
+
+/* No comment provided by engineer. */
+"Someone is calling you." = "Quelqu'un vous appelle.";
+
+/* No comment provided by engineer. */
+"Spirometer" = "Spiromètre";
+
+/* No comment provided by engineer. */
+"Spirometer measures the amount of air inhaled and exhaled from the lungs. The numbers obtained are Peak Expiratory Flow (PEF), displayed in L/min; and Forced Vital Capacity (FVC) and Forced Expiratory Volume (FEV1), both displayed in liters. An FEV1/FVC ratio is calculated from these readings." = "Spiromètre mesure la quantité d'air inhalé et expiré des poumons. Les nombres obtenus sont le débit expiratoire maximal (PEF), affiché en L / min; Et la capacité vitale forcée (CVF) et le volume expiratoire forcé (VEMS), tous deux exprimés en litres. Un rapport FEV1 / CVF est calculé à partir de ces lectures.";
+
+/* No comment provided by engineer. */
+"Spirometry History" = "Histoire de la spirométrie";
+
+/* No comment provided by engineer. */
+"Start My %@ Now" = "Démarrer My %@ Now";
+
+/* No comment provided by engineer. */
+"Start My Default Session %@ Now" = "Démarrer ma session par défaut %@ Now";
+
+/* No comment provided by engineer. */
+"Stop" = "Arrêtez";
+
+/* No comment provided by engineer. */
+"Systolic" = "Systolique";
+
+/* No comment provided by engineer. */
+"TEMPERATURE (°F)" = "TEMPERATURE (° F)";
+
+/* No comment provided by engineer. */
+"Temperature" = "Température";
+
+/* No comment provided by engineer. */
+"Temperature History" = "Historique des températures";
+
+/* No comment provided by engineer. */
+"Temperature is an indication of the body's ability to both shed and generate heat, rated in degrees of Fahrenheit or Celsius. Body temperatures can be taken in several locations, including: the mouth, the forehead, and the armpits." = "La température est une indication de la capacité du corps à la fois verser et générer de la chaleur, évalué en degrés de Fahrenheit ou Celsius. La température du corps peut être prise à plusieurs endroits, y compris: la bouche, le front et les aisselles.";
+
+/* No comment provided by engineer. */
+"The blood sugar concentration or blood glucose level is the amount of glucose (sugar) in the blood. Its measurement is important for health management, especially for people with diabetes." = "La concentration de sucre dans le sang ou de glycémie est la quantité de glucose (sucre) dans le sang. Sa mesure est importante pour la gestion de la santé, en particulier pour les personnes atteintes de diabète.";
+
+/* No comment provided by engineer. */
+"The iHealth account for this device is not available" = "Le compte iHealth pour cet appareil n'est pas disponible";
+
+/* No comment provided by engineer. */
+"The mouthpiece must be properly located behind the teeth as shown." = "L'embout buccal doit être placé correctement derrière les dents, comme indiqué.";
+
+/* No comment provided by engineer. */
+"The software for this wireless device is not installed." = "Le logiciel de ce périphérique sans fil n'est pas installé.";
+
+/* No comment provided by engineer. */
+"The system was unable to confirm Activation." = "Le système n'a pas pu confirmer l'activation.";
+
+/* No comment provided by engineer. */
+"This %@ will not be available until %@." = "Ce %1$@ ne sera pas disponible jusqu'à %2$@.";
+
+/* No comment provided by engineer. */
+"Today at" = "Aujourd'hui à";
+
+/* No comment provided by engineer. */
+"Tomorrow at" = "Demain à";
+
+/* No comment provided by engineer. */
+"Turn Passcode Off" = "Désactiver le code d'accès";
+
+/* No comment provided by engineer. */
+"Turn Passcode On" = "Activer le code d'accès";
+
+/* No comment provided by engineer. */
+"Turn off Passcode" = "Désactiver le mot de passe";
+
+/* No comment provided by engineer. */
+"Unable to get the meeting service." = "Impossible d'obtenir le service de réunion.";
+
+/* No comment provided by engineer. */
+"Upcoming %@s" = "Prochains %@s";
+
+/* No comment provided by engineer. */
+"Use Device" = "Utiliser l'appareil";
+
+/* No comment provided by engineer. */
+"VIEW >" = "VUE >";
+
+/* No comment provided by engineer. */
+"Values in red must fall between [%g-%g]. Please check the numbers entered and try again." = "Les valeurs en rouge doivent être comprises entre [XXX-XXX]. Veuillez vérifier les numéros saisis et réessayer.";
+
+/* No comment provided by engineer. */
+"View My Upcoming %@s" = "Voir mes prochains %@s";
+
+/* No comment provided by engineer. */
+"WEIGHT (Lbs)" = "Poids en livres)";
+
+/* No comment provided by engineer. */
+"Walking" = "En marchant";
+
+/* No comment provided by engineer. */
+"Walking Steps" = "Marches";
+
+/* No comment provided by engineer. */
+"Weight" = "Poids";
+
+/* No comment provided by engineer. */
+"Weight History" = "Poids";
+
+/* No comment provided by engineer. */
+"Weight can be related to the overall health of the body. Each person has an optimal target weight range, and tracking possible weight changes is used as part of overall health monitoring." = "Le poids peut être lié à la santé globale du corps. Chaque personne a une fourchette de poids cible optimale, et le suivi des changements de poids possibles est utilisé dans le cadre de la surveillance globale de la santé.";
+
+/* No comment provided by engineer. */
+"Welcome to" = "Bienvenue à";
+
+/* No comment provided by engineer. */
+"Year" = "An";
+
+/* No comment provided by engineer. */
+"You have entered an incorrect passcode too many times." = "Vous avez entré un code d'accès incorrect trop souvent.";
+
+/* No comment provided by engineer. */
+"You have no pending %@" = "Vous n'avez pas de compte %@";
+
+/* No comment provided by engineer. */
+"Your %@ failed to launch!" = "Votre %@ n'a pas réussi à lancer!";
+
+/* No comment provided by engineer. */
+"Your %@ is available." = "Votre %@ est disponible.";
+
+/* No comment provided by engineer. */
+"Your %@ is completed!" = "Votre %@ est terminé!";
+
+/* No comment provided by engineer. */
+"Your %@ reading was:
+" = "Votre lecture %@ était:";
+
+/* No comment provided by engineer. */
+"Your Results" = "Vos résultats";
+
+/* No comment provided by engineer. */
+"Your pedometer records the number of steps you have taken in a 24 hour period.  The time starts at midnight every night, so this number is the number of steps you took yesterday.  A goal for a healthy person is to take 10,000 steps everyday." = "Votre podomètre enregistre le nombre d'étapes que vous avez prises dans une période de 24 heures. Le temps commence à minuit chaque nuit, donc ce nombre est le nombre d'étapes que vous avez prises hier. Un objectif pour une personne en bonne santé est de prendre 10 000 pas tous les jours.";
+
+/* No comment provided by engineer. */
+"activated. tap to decomission." = "Activé. Touche à la décomission";
+
+/* No comment provided by engineer. */
+"clean activation" = "Activation propre";
+
+/* No comment provided by engineer. */
+"steps/day" = "Étapes / jour";
+

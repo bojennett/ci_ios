@@ -1,0 +1,6 @@
+framework module Pods_CIFrameworkSampleApp {
+  umbrella header "Pods-CIFrameworkSampleApp-umbrella.h"
+
+  export *
+  module * { export * }
+}

@@ -1,0 +1,11 @@
+framework module CIMaestroSDK {
+  umbrella header "CIMaestroSDK.h"
+
+  export *
+  module * { export * }
+}
+
+module CIMaestroSDK.Swift {
+    header "CIMaestroSDK-Swift.h"
+    requires objc
+}

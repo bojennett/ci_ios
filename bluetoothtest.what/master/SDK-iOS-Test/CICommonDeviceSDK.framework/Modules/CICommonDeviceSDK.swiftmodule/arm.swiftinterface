@@ -1,0 +1,132 @@
+// swift-interface-format-version: 1.0
+// swift-compiler-version: Apple Swift version 5.1.2 (swiftlang-1100.0.278 clang-1100.0.33.9)
+// swift-module-flags: -target armv7-apple-ios10.0 -enable-objc-interop -enable-library-evolution -swift-version 5 -enforce-exclusivity=checked -Onone -module-name CICommonDeviceSDK
+@_exported import CICommonDeviceSDK
+import CoreBluetooth
+import Foundation
+import Swift
+@objc public class Log : ObjectiveC.NSObject {
+  @objc override dynamic public init()
+  public func v(_ value: Swift.String, _ file: Swift.String = #file, _ function: Swift.String = #function, _ line: Swift.Int = #line)
+  public func d(_ value: Swift.String, _ file: Swift.String = #file, _ function: Swift.String = #function, _ line: Swift.Int = #line)
+  public func i(_ value: Swift.String, _ file: Swift.String = #file, _ function: Swift.String = #function, _ line: Swift.Int = #line)
+  public func w(_ value: Swift.String, _ file: Swift.String = #file, _ function: Swift.String = #function, _ line: Swift.Int = #line)
+  public func e(_ value: Swift.String, _ file: Swift.String = #file, _ function: Swift.String = #function, _ line: Swift.Int = #line)
+  @objc deinit
+}
+@objc public enum CIProgressCode : Swift.Int, Swift.CaseIterable {
+  case idle = 1000
+  case searching = 1001
+  case connecting = 1002
+  case configuring = 1003
+  case measuring = 1004
+  case wrongAddress = 1005
+  case cancelled = 1006
+  public var name: Swift.String {
+    get
+  }
+  public typealias RawValue = Swift.Int
+  public init?(rawValue: Swift.Int)
+  public var rawValue: Swift.Int {
+    get
+  }
+  public typealias AllCases = [CICommonDeviceSDK.CIProgressCode]
+  public static var allCases: [CICommonDeviceSDK.CIProgressCode] {
+    get
+  }
+}
+@objc public enum CIErrorCode : Swift.Int, Swift.CaseIterable {
+  case none = 2000
+  case initializationError = 2001
+  case sdkNotInitialized = 2002
+  case peripheralNotSupported = 2003
+  case peripheralConfigError = 2004
+  case peripheralTokenUnreadable = 2005
+  case pairingAlreadyInProgress = 2006
+  case measurementAlreadyInProgress = 2007
+  case deviceTimedOut = 2008
+  case bluetoothCommunicationError = 2009
+  case noMeasurement = 2010
+  public var name: Swift.String {
+    get
+  }
+  public typealias RawValue = Swift.Int
+  public init?(rawValue: Swift.Int)
+  public var rawValue: Swift.Int {
+    get
+  }
+  public typealias AllCases = [CICommonDeviceSDK.CIErrorCode]
+  public static var allCases: [CICommonDeviceSDK.CIErrorCode] {
+    get
+  }
+}
+@objc public enum CIDeviceStatus : Swift.Int, Swift.CaseIterable {
+  case ready = 3000
+  case connecting = 3001
+  case pairingInProgress = 3002
+  case transferringData = 3003
+  case verifyPairing = 3004
+  case pairingComplete = 3005
+  public typealias RawValue = Swift.Int
+  public init?(rawValue: Swift.Int)
+  public var rawValue: Swift.Int {
+    get
+  }
+  public typealias AllCases = [CICommonDeviceSDK.CIDeviceStatus]
+  public static var allCases: [CICommonDeviceSDK.CIDeviceStatus] {
+    get
+  }
+}
+@objc public enum CIDeviceType : Swift.Int, Swift.CaseIterable {
+  case none = 10000
+  case weightscale_welchallyn_rpmscale100 = 10100
+  case weightscale_ihealth_hs4 = 10101
+  case bpcuff_welchallyn_surebp = 10200
+  case bpcuff_and_bp4 = 10201
+  case pulseox_nonin_3230 = 10300
+  case pulseox_ihealth_po3 = 10301
+  case glucose_roche_accuchekguide = 10400
+  case glucose_pts_ac1nowplus = 10401
+  case activity_indiehealth_mambo2 = 10500
+  case thermometer_ihealth_ts28b = 10600
+  public var name: Swift.String {
+    get
+  }
+  public var measurementType: Swift.String {
+    get
+  }
+  public var bondRequired: Swift.Bool {
+    get
+  }
+  public typealias RawValue = Swift.Int
+  public init?(rawValue: Swift.Int)
+  public var rawValue: Swift.Int {
+    get
+  }
+  public typealias AllCases = [CICommonDeviceSDK.CIDeviceType]
+  public static var allCases: [CICommonDeviceSDK.CIDeviceType] {
+    get
+  }
+}
+public class CIDeviceSDK {
+  public static var shared: CICommonDeviceSDK.CIDeviceSDK
+  public var v: ((Swift.String?, Swift.String, Swift.String, Swift.Int) -> ())?
+  public var d: ((Swift.String?, Swift.String, Swift.String, Swift.Int) -> ())?
+  public var i: ((Swift.String?, Swift.String, Swift.String, Swift.Int) -> ())?
+  public var w: ((Swift.String?, Swift.String, Swift.String, Swift.Int) -> ())?
+  public var e: ((Swift.String?, Swift.String, Swift.String, Swift.Int) -> ())?
+  public var iHealthAuthorizeSuccess: (() -> ())?
+  public var iHealthAuthorizeFailure: ((Swift.String) -> ())?
+  public var progress: ((CICommonDeviceSDK.CIDeviceType, CICommonDeviceSDK.CIProgressCode) -> ())?
+  public var pairingFailure: ((CICommonDeviceSDK.CIDeviceType, CICommonDeviceSDK.CIErrorCode) -> ())?
+  public var pairingSuccess: ((CICommonDeviceSDK.CIDeviceType, Swift.String) -> ())?
+  public var measurementSuccess: ((CICommonDeviceSDK.CIDeviceType, Swift.String) -> ())?
+  public var measurementFailure: ((CICommonDeviceSDK.CIDeviceType, CICommonDeviceSDK.CIErrorCode) -> ())?
+  public init()
+  public func iHealthAuthorize(_ filePath: Swift.String)
+  public func pair(_ deviceType: CICommonDeviceSDK.CIDeviceType)
+  public func measure(_ deviceType: CICommonDeviceSDK.CIDeviceType, attributes: Swift.String)
+  public func cdCancelDiscovery()
+  public func cdCancelMeasurement()
+  @objc deinit
+}

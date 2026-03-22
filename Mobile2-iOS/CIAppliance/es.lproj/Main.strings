@@ -1,0 +1,258 @@
+/* Class = "UILabel"; text = "Set Custom Session Label"; ObjectID = "0gi-Cr-OLn"; */
+"0gi-Cr-OLn.text" = "Establecer la etiqueta de sesión personalizada";
+
+/* Class = "UIButton"; normalTitle = "View My Upcoming Health Sessions"; ObjectID = "0nh-8r-PTn"; */
+"0nh-8r-PTn.normalTitle" = "Ver mis próximas sesiones de salud";
+
+/* Class = "UILabel"; text = "201"; ObjectID = "1KC-QE-uI0"; */
+"1KC-QE-uI0.text" = "201";
+
+/* Class = "UITextField"; text = "Health Session"; ObjectID = "2sl-bN-gyT"; */
+"2sl-bN-gyT.text" = "Sesión de salud";
+
+/* Class = "UITextField"; text = "123.4"; ObjectID = "3Iz-nx-Xx5"; */
+"3Iz-nx-Xx5.text" = "123.4";
+
+/* Class = "UILabel"; text = "from"; ObjectID = "3Rz-P1-cnD"; */
+"3Rz-P1-cnD.text" = "de";
+
+/* Class = "UILabel"; text = "Hide Text Following this Prefix"; ObjectID = "3WH-wo-3RL"; */
+"3WH-wo-3RL.text" = "Esconder el texto que sigue a este prefijo";
+
+/* Class = "UIButton"; normalTitle = "View My Upcoming Health Sessions"; ObjectID = "3dO-Ak-lRK"; */
+"3dO-Ak-lRK.normalTitle" = "Ver mis próximas sesiones de salud";
+
+/* Class = "UIButton"; normalTitle = "Next"; ObjectID = "4AW-e6-PMo"; */
+"4AW-e6-PMo.normalTitle" = "Siguiente";
+
+/* Class = "UILabel"; text = "Library URL"; ObjectID = "4Wc-dl-ykH"; */
+"4Wc-dl-ykH.text" = "URL de la biblioteca";
+
+/* Class = "UILabel"; text = "9-18-2014 6:12 PM"; ObjectID = "7y2-J6-WZf"; */
+"7y2-J6-WZf.text" = "9-18-2014 6:12 PM";
+
+/* Class = "UIButton"; normalTitle = "Browse Library"; ObjectID = "9VR-wN-N3G"; */
+"9VR-wN-N3G.normalTitle" = "Navegar la biblioteca";
+
+/* Class = "UIButton"; normalTitle = "Cancel"; ObjectID = "27N-dA-jkj"; */
+"27N-dA-jkj.normalTitle" = "Cancelar";
+
+/* Class = "UILabel"; text = "What are these numbers?"; ObjectID = "B63-Kq-D46"; */
+"B63-Kq-D46.text" = "¿Qué son estos números?";
+
+/* Class = "UILabel"; text = "-"; ObjectID = "CNn-St-cr5"; */
+"CNn-St-cr5.text" = "-";
+
+/* Class = "UILabel"; text = "201"; ObjectID = "CP8-Mb-S7W"; */
+"CP8-Mb-S7W.text" = "201";
+
+/* Class = "UILabel"; text = "Enter Manually"; ObjectID = "DVb-VA-Xax"; */
+"DVb-VA-Xax.text" = "Ingresar manualmente";
+
+/* Class = "UILabel"; text = "Show Measurements"; ObjectID = "EFE-tU-CdU"; */
+"EFE-tU-CdU.text" = "Mostrar medidas";
+
+/* Class = "UIButton"; normalTitle = "Set Time"; ObjectID = "Erj-69-gug"; */
+"Erj-69-gug.normalTitle" = "Establecer hora";
+
+/* Class = "UILabel"; text = "Show Library"; ObjectID = "Evq-8K-ZTu"; */
+"Evq-8K-ZTu.text" = "Mostrar biblioteca";
+
+/* Class = "UILabel"; text = "To begin, please enter your Activation Code."; ObjectID = "FB4-c9-zaA"; */
+"FB4-c9-zaA.text" = "Para comenzar, ingrese su código de activación.";
+
+/* Class = "UILabel"; text = "Set Start Reminder Interval"; ObjectID = "GRY-fc-4ss"; */
+"GRY-fc-4ss.text" = "Establecer intervalo de recordatorio de inicio";
+
+/* Class = "UILabel"; text = "Notification Configuration"; ObjectID = "GcW-Se-diX"; */
+"GcW-Se-diX.text" = "Configuración de notificaciones";
+
+/* Class = "UILabel"; text = "This device is now assigned to you."; ObjectID = "HxU-KS-gDP"; */
+"HxU-KS-gDP.text" = "Este dispositivo se le asigna ahora.";
+
+/* Class = "UILabel"; text = "Enjoy it in good health!"; ObjectID = "I9H-Gf-jLg"; */
+"I9H-Gf-jLg.text" = "¡Disfrútalo en buena salud!";
+
+/* Class = "UILabel"; text = "Oxygen"; ObjectID = "Ig2-es-mPf"; */
+"Ig2-es-mPf.text" = "Oxígeno";
+
+/* Class = "UITextField"; text = "|||"; ObjectID = "KKY-j7-yux"; */
+"KKY-j7-yux.text" = "|||";
+
+/* Class = "UILabel"; text = "Living with Diabetes"; ObjectID = "LbZ-Jx-Xdk"; */
+"LbZ-Jx-Xdk.text" = "Viviendo con Diabetes";
+
+/* Class = "UILabel"; text = "Dashboard Configuration"; ObjectID = "MIg-YJ-SFx"; */
+"MIg-YJ-SFx.text" = "Configuración del tablero";
+
+/* Class = "UILabel"; text = "Show Upcoming Sessions"; ObjectID = "Mjo-Ze-PSF"; */
+"Mjo-Ze-PSF.text" = "Mostrar Próximas Sesiones";
+
+/* Class = "UITextField"; text = "https://cimicrositeprd1.azurewebsites.net/index.html"; ObjectID = "Mxu-Iv-TaD"; */
+"Mxu-Iv-TaD.text" = "https://cimicrositeprd1.azurewebsites.net/index.html";
+
+/* Class = "UILabel"; text = " process completes."; ObjectID = "NMj-aN-FnR"; */
+"NMj-aN-FnR.text" = " Proceso completo.";
+
+/* Class = "UILabel"; text = "Set Completion Reminder Interval"; ObjectID = "OVi-qN-c2X"; */
+"OVi-qN-c2X.text" = "Establecer intervalo de recordatorio de finalización";
+
+/* Class = "UILabel"; text = "Just a moment while the assignment"; ObjectID = "OhA-qh-b8U"; */
+"OhA-qh-b8U.text" = "Sólo un momento mientras la asignación";
+
+/* Class = "UIButton"; normalTitle = "Activate"; ObjectID = "PEM-YC-Ujq"; */
+"PEM-YC-Ujq.normalTitle" = "Activar";
+
+/* Class = "UILabel"; text = "Caring Note"; ObjectID = "PSz-07-o0v"; */
+"PSz-07-o0v.text" = "Nota de cuidado";
+
+/* Class = "UITextField"; text = "80"; ObjectID = "QUw-ky-RjZ"; */
+"QUw-ky-RjZ.text" = "80";
+
+/* Class = "UITextField"; text = "75"; ObjectID = "RVq-4u-gmo"; */
+"RVq-4u-gmo.text" = "75";
+
+/* Class = "UILabel"; text = "min"; ObjectID = "SQU-fg-RR5"; */
+"SQU-fg-RR5.text" = "Min";
+
+/* Class = "UIButton"; normalTitle = "Let's Begin!"; ObjectID = "T0k-OJ-Gpy"; */
+"T0k-OJ-Gpy.normalTitle" = "¡Vamos a empezar!";
+
+/* Class = "UILabel"; text = "Values in red must fall between [XXX-XXX]. Please check the numbers entered and try again."; ObjectID = "TJv-aR-U2b"; */
+"TJv-aR-U2b.text" = "Los valores en rojo deben estar entre [XXX-XXX]. Compruebe los números introducidos y vuelva a intentarlo.";
+
+/* Class = "UIButton"; normalTitle = "Next"; ObjectID = "TXv-lJ-2tT"; */
+"TXv-lJ-2tT.normalTitle" = "Siguiente";
+
+/* Class = "UINavigationItem"; title = "Liftstyle Library"; ObjectID = "Tw3-9K-w3l"; */
+"Tw3-9K-w3l.title" = "Biblioteca Liftstil";
+
+/* Class = "UITextField"; text = "Browse the Library"; ObjectID = "Uk3-zH-PUD"; */
+"Uk3-zH-PUD.text" = "Navegar la biblioteca";
+
+/* Class = "UILabel"; text = "to"; ObjectID = "VKl-ZZ-aU2"; */
+"VKl-ZZ-aU2.text" = "a";
+
+/* Class = "UILabel"; text = "201"; ObjectID = "X01-j2-Fjd"; */
+"X01-j2-Fjd.text" = "201";
+
+/* Class = "UILabel"; text = "Sally,"; ObjectID = "X6P-pe-ikj"; */
+"X6P-pe-ikj.text" = "Salida,";
+
+/* Class = "UIButton"; normalTitle = "Dismiss"; ObjectID = "Y8i-kI-X2G"; */
+"Y8i-kI-X2G.normalTitle" = "Descartar";
+
+/* Class = "UILabel"; text = "Temperature"; ObjectID = "YDj-AI-p3S"; */
+"YDj-AI-p3S.text" = "Temperatura";
+
+/* Class = "UITextField"; text = "75"; ObjectID = "a0e-NY-BvM"; */
+"a0e-NY-BvM.text" = "75";
+
+/* Class = "UIButton"; normalTitle = "Save"; ObjectID = "aws-TH-Khe"; */
+"aws-TH-Khe.normalTitle" = "Guardar";
+
+/* Class = "UILabel"; text = "Use Device"; ObjectID = "bTA-hk-UHM"; */
+"bTA-hk-UHM.text" = "Usar dispositivo";
+
+/* Class = "UILabel"; text = "201"; ObjectID = "d4v-YH-Nct"; */
+"d4v-YH-Nct.text" = "201";
+
+/* Class = "UILabel"; text = "Blood Sugar"; ObjectID = "dSq-oI-pCk"; */
+"dSq-oI-pCk.text" = "Azúcar en la sangre";
+
+/* Class = "UILabel"; text = "201"; ObjectID = "dnX-BC-sjR"; */
+"dnX-BC-sjR.text" = "201";
+
+/* Class = "UIButton"; normalTitle = "Chart"; ObjectID = "e3J-xy-lUf"; */
+"e3J-xy-lUf.normalTitle" = "Gráfico";
+
+/* Class = "UILabel"; text = "Blood Pressure"; ObjectID = "e43-yd-RGr"; */
+"e43-yd-RGr.text" = "Presión sanguínea";
+
+/* Class = "UIButton"; normalTitle = "Next"; ObjectID = "feA-zo-wBc"; */
+"feA-zo-wBc.normalTitle" = "Siguiente";
+
+/* Class = "UIButton"; normalTitle = "Browse the Library >"; ObjectID = "fqT-Bz-SdV"; */
+"fqT-Bz-SdV.normalTitle" = "Navegar la biblioteca >";
+
+/* Class = "UILabel"; text = "min"; ObjectID = "gqA-So-9ij"; */
+"gqA-So-9ij.text" = "min";
+
+/* Class = "UILabel"; text = "Thank you."; ObjectID = "i3q-BK-xqr"; */
+"i3q-BK-xqr.text" = "Gracias.";
+
+/* Class = "UILabel"; text = "Set Silent Period"; ObjectID = "lLb-9V-Iex"; */
+"lLb-9V-Iex.text" = "Establecer período de silencioso";
+
+/* Class = "UILabel"; text = "9-18-2014 6:12 PM"; ObjectID = "lNL-4r-IwS"; */
+"lNL-4r-IwS.text" = "9-18-2014 6:12 PM";
+
+/* Class = "UITextField"; text = "3"; ObjectID = "mQU-la-1Sk"; */
+"mQU-la-1Sk.text" = "3";
+
+/* Class = "UILabel"; text = "(BPM)"; ObjectID = "mUI-Mx-Fw0"; */
+"mUI-Mx-Fw0.text" = "(LPM)";
+
+/* Class = "UINavigationItem"; title = "Blood Pressure"; ObjectID = "mpW-QM-afM"; */
+"mpW-QM-afM.title" = "Presión sanguínea";
+
+/* Class = "UILabel"; text = "(mm/hg)"; ObjectID = "nTf-tO-JKZ"; */
+"nTf-tO-JKZ.text" = "(Mm / hg)";
+
+/* Class = "UITextField"; text = "10"; ObjectID = "neK-lv-Ggy"; */
+"neK-lv-Ggy.text" = "10";
+
+/* Class = "UIButton"; normalTitle = "Next"; ObjectID = "nq9-Ph-Ehq"; */
+"nq9-Ph-Ehq.normalTitle" = "Siguiente";
+
+/* Class = "UILabel"; text = "Pulse"; ObjectID = "pJ7-OR-F3f"; */
+"pJ7-OR-F3f.text" = "Pulso";
+
+/* Class = "UILabel"; text = "Pulse"; ObjectID = "ref-3l-1Zp"; */
+"ref-3l-1Zp.text" = "Pulso";
+
+/* Class = "UINavigationItem"; title = "Good Afternoon, Sally"; ObjectID = "rt8-fm-4fY"; */
+"rt8-fm-4fY.title" = "Buenas tardes, Sally";
+
+/* Class = "UILabel"; text = "Spirometer"; ObjectID = "sYw-v0-bnq"; */
+"sYw-v0-bnq.text" = "Espirómetro";
+
+/* Class = "UILabel"; text = "Show Session Start Time"; ObjectID = "sZf-aE-axM"; */
+"sZf-aE-axM.text" = "Mostrar hora de inicio de la sesión";
+
+/* Class = "UILabel"; text = "(mm/hg)"; ObjectID = "svj-1g-pqZ"; */
+"svj-1g-pqZ.text" = "(Mm / hg)";
+
+/* Class = "UILabel"; text = "Vitals Configuration"; ObjectID = "t62-ni-zoB"; */
+"t62-ni-zoB.text" = "Configuración de Vitals";
+
+/* Class = "UILabel"; text = "Weight"; ObjectID = "upA-NF-khG"; */
+"upA-NF-khG.text" = "Peso";
+
+/* Class = "UILabel"; text = "Diastolic"; ObjectID = "uuC-hU-wmM"; */
+"uuC-hU-wmM.text" = "Diastólica";
+
+/* Class = "UILabel"; text = "201"; ObjectID = "uxq-Yt-uQD"; */
+"uxq-Yt-uQD.text" = "201";
+
+/* Class = "UILabel"; text = "Next, please enter your birthdate."; ObjectID = "v2G-w0-ras"; */
+"v2G-w0-ras.text" = "A continuación, ingrese tu fecha de nacimiento.";
+
+/* Class = "UIButton"; normalTitle = "Retry"; ObjectID = "w5X-mm-sEp"; */
+"w5X-mm-sEp.normalTitle" = "Intentar de nuevo";
+
+/* Class = "UILabel"; text = "Set Custom Library Label"; ObjectID = "waA-f2-Qb3"; */
+"waA-f2-Qb3.text" = "Establecer la etiqueta personalizada de";
+
+/* Class = "UILabel"; text = "201"; ObjectID = "wod-tx-hQq"; */
+"wod-tx-hQq.text" = "201";
+
+/* Class = "UILabel"; text = "Today at 5 pm"; ObjectID = "yQc-8d-4FG"; */
+"yQc-8d-4FG.text" = "Hoy a las 5 pm";
+
+/* Class = "UILabel"; text = "(BPM)"; ObjectID = "yfz-DH-1DD"; */
+"yfz-DH-1DD.text" = "(LPM)";
+
+/* Class = "UILabel"; text = "Systolic"; ObjectID = "zby-qC-QsB"; */
+"zby-qC-QsB.text" = "Sistólica";
+

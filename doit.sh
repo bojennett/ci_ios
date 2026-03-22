@@ -1,0 +1,14 @@
+rm -rf alivecor_update/SDK-iOS-Test/.git
+rm -rf alivecor_update/SDK-iOS/.git
+rm -rf biocorp_btsdk/.git
+rm -rf biocorp_btsdktest/master/.git
+rm -rf bluetoothsdk/feature_merck/SDK-iOS/.git
+rm -rf bluetoothsdk/feature_merck_real/SDK-iOS/.git
+rm -rf bluetoothsdk/idp/SDK-iOS/.git
+rm -rf bluetoothsdk/master/SDK-iOS/.git
+rm -rf bluetoothtest.what/master/SDK-iOS-Test/.git
+rm -rf bluetoothtest/master/SDK-iOS-Test/.git
+rm -rf idp/feature_idp/SDK-iOS/.git
+rm -rf idp/test/feature_idp/SDK-iOS-Test/.git
+rm -rf maestrosdk/master/MaestroSDK-iOS/.git
+rm -rf maestrotest/master/MaestroSDK-iOS-Test/.git

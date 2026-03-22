@@ -1,0 +1,151 @@
+// swift-interface-format-version: 1.0
+// swift-compiler-version: Apple Swift version 5.10 (swiftlang-5.10.0.13 clang-1500.3.9.4)
+// swift-module-flags: -target arm64-apple-ios12.0 -enable-objc-interop -enable-library-evolution -swift-version 5 -enforce-exclusivity=checked -Onone -enable-bare-slash-regex -module-name biocorp_btsdk
+import CommonCrypto
+import CoreBluetooth
+import Foundation
+import Swift
+import _Concurrency
+import _StringProcessing
+import _SwiftConcurrencyShims
+public struct bcsdIndexes : Swift.Codable {
+  public var error_duid: Swift.Int
+  public var trace_duid: Swift.Int
+  public var injection_duid: Swift.Int
+  public var rtc_id: Swift.Int
+  public var offset: Swift.Int
+  public func encode(to encoder: any Swift.Encoder) throws
+  public init(from decoder: any Swift.Decoder) throws
+}
+public struct bcsdRawTimeDatum : Swift.Codable {
+  public var timestamp_GL: Swift.Int
+  public var rid: Swift.Int
+  public var rtc_id: Swift.Int
+  public var offset: Swift.Int
+  public func encode(to encoder: any Swift.Encoder) throws
+  public init(from decoder: any Swift.Decoder) throws
+}
+public struct bcsdRawDatum : Swift.Codable {
+  public var timestamp_GL: Swift.Int
+  public var raw_data: Swift.String
+  public func encode(to encoder: any Swift.Encoder) throws
+  public init(from decoder: any Swift.Decoder) throws
+}
+public struct bcsdDeviceInformation : Swift.Codable {
+  public var timestamp_GL: Swift.Int
+  public var manufacturerName: Swift.String
+  public var modelNumber: Swift.String
+  public var serialNumber: Swift.String
+  public var hardwareRevision: Swift.String
+  public var firmwareRevision: Swift.String
+  public var softwareRevision: Swift.String
+  public var hardwareSerialNumber: Swift.String
+  public func encode(to encoder: any Swift.Encoder) throws
+  public init(from decoder: any Swift.Decoder) throws
+}
+public struct bcsdAttributes : Swift.Codable {
+  public var key: Swift.String
+  public var rID: Swift.Int
+  public func encode(to encoder: any Swift.Encoder) throws
+  public init(from decoder: any Swift.Decoder) throws
+}
+@objc @_inheritsConvenienceInitializers public class Log : ObjectiveC.NSObject {
+  @objc override dynamic public init()
+  public func v(_ value: Swift.String, _ file: Swift.String = #file, _ function: Swift.String = #function, _ line: Swift.Int = #line)
+  public func d(_ value: Swift.String, _ file: Swift.String = #file, _ function: Swift.String = #function, _ line: Swift.Int = #line)
+  public func i(_ value: Swift.String, _ file: Swift.String = #file, _ function: Swift.String = #function, _ line: Swift.Int = #line)
+  public func w(_ value: Swift.String, _ file: Swift.String = #file, _ function: Swift.String = #function, _ line: Swift.Int = #line)
+  public func e(_ value: Swift.String, _ file: Swift.String = #file, _ function: Swift.String = #function, _ line: Swift.Int = #line)
+  @objc deinit
+}
+public enum CIProgressCode : Swift.String, Swift.CaseIterable {
+  case idle
+  case connecting
+  case configuring
+  case receiving
+  case waiting
+  case cancelled
+  case removing
+  case removed
+  case removeNotConnected
+  case removeNotFound
+  public var name: Swift.String {
+    get
+  }
+  public init?(rawValue: Swift.String)
+  public typealias AllCases = [biocorp_btsdk.CIProgressCode]
+  public typealias RawValue = Swift.String
+  public static var allCases: [biocorp_btsdk.CIProgressCode] {
+    get
+  }
+  public var rawValue: Swift.String {
+    get
+  }
+}
+public enum CIErrorCode : Swift.String, Swift.CaseIterable {
+  case none
+  case initializationError
+  case sdkNotInitialized
+  case peripheralNotSupported
+  case peripheralConfigError
+  case peripheralTokenUnreadable
+  case pairingAlreadyInProgress
+  case measurementAlreadyInProgress
+  case deviceTimedOut
+  case bluetoothCommunicationError
+  case noMeasurement
+  case cancelled
+  case bluetoothNotReady
+  public var name: Swift.String {
+    get
+  }
+  public init?(rawValue: Swift.String)
+  public typealias AllCases = [biocorp_btsdk.CIErrorCode]
+  public typealias RawValue = Swift.String
+  public static var allCases: [biocorp_btsdk.CIErrorCode] {
+    get
+  }
+  public var rawValue: Swift.String {
+    get
+  }
+}
+public class biocorp_btsdk {
+  public static let shared: biocorp_btsdk.biocorp_btsdk
+  public var v: ((_ value: Swift.String?, _ file: Swift.String, _ function: Swift.String, _ line: Swift.Int) -> ())?
+  public var d: ((_ value: Swift.String?, _ file: Swift.String, _ function: Swift.String, _ line: Swift.Int) -> ())?
+  public var i: ((_ value: Swift.String?, _ file: Swift.String, _ function: Swift.String, _ line: Swift.Int) -> ())?
+  public var w: ((_ value: Swift.String?, _ file: Swift.String, _ function: Swift.String, _ line: Swift.Int) -> ())?
+  public var e: ((_ value: Swift.String?, _ file: Swift.String, _ function: Swift.String, _ line: Swift.Int) -> ())?
+  public var ready: ((_ isReady: Swift.Bool) -> ())?
+  public var progress: ((_ uid: Swift.String, _ code: biocorp_btsdk.CIProgressCode) -> ())?
+  public var pairingFailure: ((_ uid: Swift.String, _ error: biocorp_btsdk.CIErrorCode) -> ())?
+  public var pairingSuccess: ((_ uid: Swift.String, _ deviceInfo: Swift.String, _ attributes: Swift.String, _ indexes: Swift.String) -> ())?
+  public var injections: ((_ uid: Swift.String, _ raw_data: Swift.String) -> ())?
+  public var traces: ((_ uid: Swift.String, _ raw_data: Swift.String) -> ())?
+  public var errors: ((_ uid: Swift.String, _ raw_data: Swift.String) -> ())?
+  public var error: ((_ uid: Swift.String, _ timeStamp: Swift.Int, _ eventCode: Swift.Int) -> ())?
+  public var time_info: ((_ uid: Swift.String, _ raw_data: Swift.String) -> ())?
+  public var status: ((_ uid: Swift.String, _ mounted: Swift.Bool) -> ())?
+  public var battery: ((_ uid: Swift.String, _ raw_data: Swift.String, _ charger_plugged: Swift.Bool, _ charging: Swift.Bool, _ low_battery: Swift.Bool, _ full_battery: Swift.Bool) -> ())?
+  public var indexes: ((_ uid: Swift.String, _ indexes: Swift.String) -> ())?
+  public var easylog_status: ((_ uid: Swift.String, _ raw_data: Swift.String) -> ())?
+  public var connection_status: ((_ uid: Swift.String, _ raw_data: Swift.String) -> ())?
+  public var disconnected: ((_ uid: Swift.String) -> ())?
+  public init()
+  @objc public func addPairedDevice(_ id: Swift.String, attributes: Swift.String, indexes: Swift.String)
+  @objc public func removePairedDevice(_ id: Swift.String)
+  @objc public func clearPairedDevices()
+  public func pair()
+  public func scan()
+  public func stop()
+  @objc deinit
+}
+extension biocorp_btsdk.biocorp_btsdk {
+  public func version() -> Swift.String
+}
+extension biocorp_btsdk.CIProgressCode : Swift.Equatable {}
+extension biocorp_btsdk.CIProgressCode : Swift.Hashable {}
+extension biocorp_btsdk.CIProgressCode : Swift.RawRepresentable {}
+extension biocorp_btsdk.CIErrorCode : Swift.Equatable {}
+extension biocorp_btsdk.CIErrorCode : Swift.Hashable {}
+extension biocorp_btsdk.CIErrorCode : Swift.RawRepresentable {}
